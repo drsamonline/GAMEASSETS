@@ -1,0 +1,1119 @@
+{
+ "slug": "quaternius-weapon-attachments",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "drive-download-20261202T091426Z-1-001",
+ "file_count": 222,
+ "total_bytes": 36013786,
+ "files": [
+  {
+   "path": "License.txt",
+   "bytes": 364,
+   "sha256": "83d8959f9fc56353ed571fbe2dc52e4bcd64508e2399501cd45ac2ce3df0bf8c"
+  },
+  {
+   "path": "Preview.jpg",
+   "bytes": 302224,
+   "sha256": "0c5314434caaefe6949aeb02502a6e3be76a547ce559afae180d6559b23302f1"
+  },
+  {
+   "path": "Blends/AssaultRifle2_1.blend",
+   "bytes": 672240,
+   "sha256": "8d6c8750932573f28a17b49cfcb990a230e29725d593593b261a80199b31dd67"
+  },
+  {
+   "path": "Blends/AssaultRifle2_2.blend",
+   "bytes": 659972,
+   "sha256": "b47e15d847142cc50456de6d37041bea7c8cf07a7067a18c93705e0b8cd3abbc"
+  },
+  {
+   "path": "Blends/AssaultRifle2_3.blend",
+   "bytes": 649452,
+   "sha256": "2d87b84fa7773d5c521782c9850563717d1f2f8260595e1bf21aa7daf0ba5af9"
+  },
+  {
+   "path": "Blends/AssaultRifle2_4.blend",
+   "bytes": 623724,
+   "sha256": "663b22d08b94f7249b805613a83e6552d2968b120741767e8e8586c57913f147"
+  },
+  {
+   "path": "Blends/AssaultRifle_1.blend",
+   "bytes": 576376,
+   "sha256": "f2ba5fc57776661d237734959c7972f3b5962ed698de6a2af6e6c172048d4e69"
+  },
+  {
+   "path": "Blends/AssaultRifle_2.blend",
+   "bytes": 578748,
+   "sha256": "44bf15e444a0119be6de6ba16560c3179a5586f57858bdd3edf6d0fd70c478db"
+  },
+  {
+   "path": "Blends/AssaultRifle_3.blend",
+   "bytes": 574896,
+   "sha256": "efa03189540b48a9ea6ee0f108d46cdedb066d1c007d147b76005fb76dcabc5c"
+  },
+  {
+   "path": "Blends/AssaultRifle_4.blend",
+   "bytes": 582420,
+   "sha256": "2dfa2b3022dee99777dde8372131416c9aeee2b8e9684c77d8d2894e659d0002"
+  },
+  {
+   "path": "Blends/AssaultRifle_5.blend",
+   "bytes": 572648,
+   "sha256": "987bcc35275499d9dbd5af52f9820b07cb2ade22ab9f0cb6ba4ed959173fcce1"
+  },
+  {
+   "path": "Blends/Bullpup_1.blend",
+   "bytes": 625496,
+   "sha256": "cedac41f1084ee708c7dc1761a3e593232d5744f2e9662ec33822fb0eab9e117"
+  },
+  {
+   "path": "Blends/Bullpup_2.blend",
+   "bytes": 616340,
+   "sha256": "60a0aaa523990480e68084e529ffbc6111a7e6585e26fc792a4430c315008c57"
+  },
+  {
+   "path": "Blends/Bullpup_3.blend",
+   "bytes": 614504,
+   "sha256": "0b14e43cbf26746af350edb314ea41b023d804e4e17fdf212d188fadf2fbeca0"
+  },
+  {
+   "path": "Blends/Pistol_1.blend",
+   "bytes": 573992,
+   "sha256": "1b3932f219113677e712a05c20162e0f4e9ba92bd8adc53a04ab032820663968"
+  },
+  {
+   "path": "Blends/Pistol_2.blend",
+   "bytes": 574936,
+   "sha256": "1bcd5cffad1156b7dea7246c5b53dadf6a70f3ab6d73d19bedec2b8490af719c"
+  },
+  {
+   "path": "Blends/Pistol_3.blend",
+   "bytes": 585148,
+   "sha256": "1a3a78b9d39cebc52f8781b6785714dd1b9ebf43a5bdbfeda9f8c3dffada7c19"
+  },
+  {
+   "path": "Blends/Pistol_4.blend",
+   "bytes": 566808,
+   "sha256": "68cbcdc1e1d700f8203b5533191e0efbb1362b1c6d0fee57c3d8f45085357d2c"
+  },
+  {
+   "path": "Blends/Pistol_5.blend",
+   "bytes": 551692,
+   "sha256": "9963201c6fc90f94cebb85fa2d3df76edb521cfa5cdb74c9ec5c0d1a4e8c5c82"
+  },
+  {
+   "path": "Blends/Pistol_6.blend",
+   "bytes": 595684,
+   "sha256": "594cf79f75fa82450ac116a0bf6fa40ea75d7c5eb5e1ea335719e5fc338a4d4c"
+  },
+  {
+   "path": "Blends/Revolver_1.blend",
+   "bytes": 555136,
+   "sha256": "c288bf7fafae12be1d3823436d2154d1aa6789ce5a261d3c0c31c6d2fa43a67d"
+  },
+  {
+   "path": "Blends/Revolver_2.blend",
+   "bytes": 572132,
+   "sha256": "f65ac33681a78a76ddaa24c62a1d24507b78e429b311fd3fca71d1aee8376665"
+  },
+  {
+   "path": "Blends/Revolver_3.blend",
+   "bytes": 580320,
+   "sha256": "5e7841ac83b249fdd2306aaa8d639b4ccffbd300b65048194711018e82a3d765"
+  },
+  {
+   "path": "Blends/Revolver_4.blend",
+   "bytes": 552892,
+   "sha256": "0dd203b109edc9b5177bcac4bf987af22db3f9a394ca51f12383edbefb3546b5"
+  },
+  {
+   "path": "Blends/Revolver_5.blend",
+   "bytes": 569724,
+   "sha256": "41852834c8befea4eb47caac17c3075cc6643bfe5d4bfa23c9504567de5e2135"
+  },
+  {
+   "path": "Blends/Shotgun_1.blend",
+   "bytes": 571188,
+   "sha256": "442eda63e8f2529f6879df711d7949e181a86c39613434cacd86a456bddb4801"
+  },
+  {
+   "path": "Blends/Shotgun_2.blend",
+   "bytes": 553832,
+   "sha256": "77302549dff954324c14f6139cea29ed1086a159c4dd5f07f5bf50d089387578"
+  },
+  {
+   "path": "Blends/Shotgun_3.blend",
+   "bytes": 564440,
+   "sha256": "1ec6448042548ee6b966083c33f7599441dd1881200a3861f54c9961f76b96d0"
+  },
+  {
+   "path": "Blends/Shotgun_4.blend",
+   "bytes": 551028,
+   "sha256": "9eb96d2e373a77ba83deb50fab6d7ace451b78ca1c99edee4fa56a53266585a4"
+  },
+  {
+   "path": "Blends/Shotgun_SawedOff.blend",
+   "bytes": 563476,
+   "sha256": "858c40a5199d21d1f883dc5229cecf52229250c40e95d779f9d49c4925362b93"
+  },
+  {
+   "path": "Blends/Shotgun_ShortStock.blend",
+   "bytes": 591216,
+   "sha256": "1f3469c8d07d4fe38e8abcfa73ba27f7b293485bd8cad956d43a562de56025c8"
+  },
+  {
+   "path": "Blends/SniperRifle_1.blend",
+   "bytes": 588272,
+   "sha256": "6b0c5982558b97e32c63b2bb70f1a250811acd6c68d17f3e4af5c792d232c764"
+  },
+  {
+   "path": "Blends/SniperRifle_2.blend",
+   "bytes": 597284,
+   "sha256": "d6d150f129ed77b1dfbdd164fc1ac81606009b7416f65eb64a9aab1b671f951e"
+  },
+  {
+   "path": "Blends/SniperRifle_3.blend",
+   "bytes": 596896,
+   "sha256": "232689f60c6a12b124cee864fef30bac64510a902453c26fee4c5a5ae3e4ad68"
+  },
+  {
+   "path": "Blends/SniperRifle_4.blend",
+   "bytes": 580812,
+   "sha256": "4cb2962cfecce5d3b88827d3a545b261c829f433e602bdcd4d8fb971fac53d57"
+  },
+  {
+   "path": "Blends/SniperRifle_5.blend",
+   "bytes": 601380,
+   "sha256": "434a5dda7f0ee2ec53e5d71e5fc429ec6c1c3f21f3c7a1d9b1b59de48344ba41"
+  },
+  {
+   "path": "Blends/SniperRifle_6.blend",
+   "bytes": 581608,
+   "sha256": "bc870d98e1c5eed8bf01e74a2ab5f5d4cac5b0d9ffb735473024e44408a8536d"
+  },
+  {
+   "path": "Blends/SubmachineGun_1.blend",
+   "bytes": 564696,
+   "sha256": "b0547980843ac1d5e68790029ddfd34cba85bc66c88b9005fa7397d6354f0185"
+  },
+  {
+   "path": "Blends/SubmachineGun_2.blend",
+   "bytes": 574256,
+   "sha256": "426eb5b8a709bc82ad01d87929c98daa32e02b9493cf1eb0d306956932043ce6"
+  },
+  {
+   "path": "Blends/SubmachineGun_3.blend",
+   "bytes": 584572,
+   "sha256": "caf601b35d109eb7f6a726fcc50b920cc21f348ebd80840d16ee8162886c8eac"
+  },
+  {
+   "path": "Blends/SubmachineGun_4.blend",
+   "bytes": 558864,
+   "sha256": "f65dbb7f97dea87e22c8f7393006dea4b5ff6ab6db1df6182ea571d24ebf960a"
+  },
+  {
+   "path": "Blends/SubmachineGun_5.blend",
+   "bytes": 578796,
+   "sha256": "d67fdc9451dd483996558af8ef9b8a8eb421e14ed3370ab0cc5cb7a7373d84d1"
+  },
+  {
+   "path": "Blends/Accessories/Bayonet.blend",
+   "bytes": 526496,
+   "sha256": "b74cdc09ec0c8b5cc0c78fb187c3dfa2d43b32986446755a6a806d26ef0be7a4"
+  },
+  {
+   "path": "Blends/Accessories/Bayonet_2.blend",
+   "bytes": 531968,
+   "sha256": "6a7f4d191a3685c1e34e1997e32b0dc21f1758c718925fd0d083416fc9be7969"
+  },
+  {
+   "path": "Blends/Accessories/Bipod.blend",
+   "bytes": 523928,
+   "sha256": "8e6df0d2560ae724b98d10e4c6eca9c939e83c15f571fdb591eb4686849dae18"
+  },
+  {
+   "path": "Blends/Accessories/Flashlight.blend",
+   "bytes": 510400,
+   "sha256": "6f4e314685a36fcc62709861c7c3cc5327540cfece7b3c0d0fc706c218f209ad"
+  },
+  {
+   "path": "Blends/Accessories/Grip.blend",
+   "bytes": 532392,
+   "sha256": "377167f99333a9ff92245fdfee657d9e4773c3794be9bb6b01aabaf9449eb136"
+  },
+  {
+   "path": "Blends/Accessories/Scope_1.blend",
+   "bytes": 533880,
+   "sha256": "a2318411b689db5b5adb3bf58fca0d6ba5f5659d80503295552a5fddf5dcec76"
+  },
+  {
+   "path": "Blends/Accessories/Scope_2.blend",
+   "bytes": 529992,
+   "sha256": "057aa22f4d51bed19083096dea2a08984cf578527511dc17e07f05f64ca9c96d"
+  },
+  {
+   "path": "Blends/Accessories/Scope_3.blend",
+   "bytes": 528472,
+   "sha256": "0f874d7ded3e29bb01322a56a214601d0137647d67c8d410368dfe2f72528b2f"
+  },
+  {
+   "path": "Blends/Accessories/Silencer_1.blend",
+   "bytes": 508540,
+   "sha256": "8d4c52dd94fd8daeb215583e19561bcab5ce07e1fc1bbb1ff63bdf5e3b12caa0"
+  },
+  {
+   "path": "Blends/Accessories/Silencer_2.blend",
+   "bytes": 524380,
+   "sha256": "3b4fad2048a18c7c1783a93bac60e900fa23121dbf2e3a453a0fe0a0c1c4b75b"
+  },
+  {
+   "path": "Blends/Accessories/Silencer_3.blend",
+   "bytes": 529116,
+   "sha256": "4a3d07607e156114186778d5a7b7000d3239abe1c11ea499b17cbefa4ad60ad5"
+  },
+  {
+   "path": "Blends/Accessories/Silencer_Short.blend",
+   "bytes": 508540,
+   "sha256": "d88fad55237d18aa0584a45c4cab5ab6b789321a0a430229b1032983399abc76"
+  },
+  {
+   "path": "Blends/Accessories/Silencer_long.blend",
+   "bytes": 508540,
+   "sha256": "e1a820f8347b4e30e6ebaeb451a32305710bc71b2e9dfe2d910781540476a16f"
+  },
+  {
+   "path": "Blends/Accessories/Stock.blend",
+   "bytes": 505092,
+   "sha256": "e3e02a526c24dbff4921d285a839441b0901d55cc4f0a92f3aa0498b79dcd930"
+  },
+  {
+   "path": "Blends/Accessories/Tripod.blend",
+   "bytes": 531376,
+   "sha256": "12233255c39dee770610a1e5c7f1eaa26e223af55b3a72cab9703050c2325742"
+  },
+  {
+   "path": "FBX/AssaultRifle2_1.fbx",
+   "bytes": 52108,
+   "sha256": "4cd8e8258dcb84c534e201345e4a41c39c9bec948fa6537adbf0217d2b42fd2e"
+  },
+  {
+   "path": "FBX/AssaultRifle2_2.fbx",
+   "bytes": 48476,
+   "sha256": "a1af783f62b468d7fbaf7a0899371a6b3e821339963027a85b86c533d29f848b"
+  },
+  {
+   "path": "FBX/AssaultRifle2_3.fbx",
+   "bytes": 46940,
+   "sha256": "9b0bac68c4d632395cc98174f922bd982a0833ec1ac6072613581ae15f8445b7"
+  },
+  {
+   "path": "FBX/AssaultRifle2_4.fbx",
+   "bytes": 40892,
+   "sha256": "eb0e68278f0ecf0a85aefed47083ae135f206d110600b706df2994d3be03bafd"
+  },
+  {
+   "path": "FBX/AssaultRifle_1.fbx",
+   "bytes": 36748,
+   "sha256": "a972c9aa37fb15b0905c2f61f8163c45dc98bac63b7c0a17fa5e8f0659b929a5"
+  },
+  {
+   "path": "FBX/AssaultRifle_2.fbx",
+   "bytes": 39388,
+   "sha256": "07ed8143b8007a7913d1f8636da8d3436863baa48dcc0cccf13bfe419d658208"
+  },
+  {
+   "path": "FBX/AssaultRifle_3.fbx",
+   "bytes": 37820,
+   "sha256": "2d940c2aa2b43416c329cce68c2d61e3b9c0480d2389357885c5f2cc1b6d501f"
+  },
+  {
+   "path": "FBX/AssaultRifle_4.fbx",
+   "bytes": 40220,
+   "sha256": "4a6bea8302410c357ae3774b50351134d405d89f12d9bc2b4167ed41adb60523"
+  },
+  {
+   "path": "FBX/AssaultRifle_5.fbx",
+   "bytes": 38188,
+   "sha256": "1d58baf899e8a73b3a0f8de37940d698f5f589951b041d482549454a460dd677"
+  },
+  {
+   "path": "FBX/Bullpup_1.fbx",
+   "bytes": 48748,
+   "sha256": "3f00d21059fccd4e69c88e9cf63366f0efbea67d41e3d97512e515877fdef851"
+  },
+  {
+   "path": "FBX/Bullpup_2.fbx",
+   "bytes": 47196,
+   "sha256": "81ef44890611ecc7ab27365fc3fb2a2f89fcb20b27e2c5e730bd8f6fdbfe520c"
+  },
+  {
+   "path": "FBX/Bullpup_3.fbx",
+   "bytes": 49852,
+   "sha256": "69e62cb4f96660bacaa5b2a75b69191389bc21b31db708c483ee9c8c25cd1774"
+  },
+  {
+   "path": "FBX/Pistol_1.fbx",
+   "bytes": 36428,
+   "sha256": "4a1f77b488f23e1758a4e9a5289cf076c876e3455a176dc8e0f4abea613aae1d"
+  },
+  {
+   "path": "FBX/Pistol_2.fbx",
+   "bytes": 37356,
+   "sha256": "9fef892fd24d4ac08f5799d91bff8e7299e35d24ae5c0207261d540a5fab1556"
+  },
+  {
+   "path": "FBX/Pistol_3.fbx",
+   "bytes": 40956,
+   "sha256": "5636e7fa949c12e07f38bddf7dd3fb0a70b394e7c653b9089558f88219a69c50"
+  },
+  {
+   "path": "FBX/Pistol_4.fbx",
+   "bytes": 37628,
+   "sha256": "062ce044d96bbef475e0cb0eeb50c39aa85674308d1932d9273a213b6442e96a"
+  },
+  {
+   "path": "FBX/Pistol_5.fbx",
+   "bytes": 31724,
+   "sha256": "57e794c1a895919578be9e922f1b00e3449c0822e251d439a9d17b3ac2adefac"
+  },
+  {
+   "path": "FBX/Pistol_6.fbx",
+   "bytes": 42348,
+   "sha256": "c4b96b0ada34b3076220c0547fccff71ff8d6960d048ff523dcd8c7aedee527b"
+  },
+  {
+   "path": "FBX/Revolver_1.fbx",
+   "bytes": 32700,
+   "sha256": "2a510aef860b4bb1452aa433322424b8ccae064da95db3a05632e3c29bcf8988"
+  },
+  {
+   "path": "FBX/Revolver_2.fbx",
+   "bytes": 37868,
+   "sha256": "ae42f8f82b318e654f816cbd79d0174bd021e2a4eafd577ddaa9e46e4485d584"
+  },
+  {
+   "path": "FBX/Revolver_3.fbx",
+   "bytes": 39612,
+   "sha256": "6cc7adeb3b7ee96a867befd29242d1dbc85bb50f93694841e038837afa9910d9"
+  },
+  {
+   "path": "FBX/Revolver_4.fbx",
+   "bytes": 31676,
+   "sha256": "a3fd9b0e40fbdf038c0395969d3be76dea89157f69c49983f41f56decb69b3d8"
+  },
+  {
+   "path": "FBX/Revolver_5.fbx",
+   "bytes": 38044,
+   "sha256": "ba6c28fb621a42eddefe19213785b4a6c8e88ae135e79583802e51e4fcca0734"
+  },
+  {
+   "path": "FBX/Shotgun_1.fbx",
+   "bytes": 36876,
+   "sha256": "af7d88bb19ab533cb763516ff06b6c355336dcf4b2987f9c378d291ea12ab501"
+  },
+  {
+   "path": "FBX/Shotgun_2.fbx",
+   "bytes": 30012,
+   "sha256": "114db08427ce97e0d6f0221d0e9abb8ea0625318976e2e2bdd7cff2d1cd581b4"
+  },
+  {
+   "path": "FBX/Shotgun_3.fbx",
+   "bytes": 33564,
+   "sha256": "384c3c70fe949ca32b8cf82f0488335b0aefb1bd581586a9d71b2d2bce3901b5"
+  },
+  {
+   "path": "FBX/Shotgun_4.fbx",
+   "bytes": 28988,
+   "sha256": "8737a99b1861bb55f3881fd338954a1ea2740bc3c78b29f0a1f947893ecf51b1"
+  },
+  {
+   "path": "FBX/Shotgun_SawedOff.fbx",
+   "bytes": 33948,
+   "sha256": "0cf769d40f8b669077e0070030afc5168d6e4394f66470551f6774b61fa7d9a5"
+  },
+  {
+   "path": "FBX/Shotgun_ShortStock.fbx",
+   "bytes": 39756,
+   "sha256": "f306d09637a3bc4edc9114265bc765bedf4780e5115c69342392f0aedb6e1b4a"
+  },
+  {
+   "path": "FBX/SniperRifle_1.fbx",
+   "bytes": 40332,
+   "sha256": "d2191ecfe672362d20faaaed90639f34ea6c4ac6332c96d3b90e13518515d4a5"
+  },
+  {
+   "path": "FBX/SniperRifle_2.fbx",
+   "bytes": 46588,
+   "sha256": "1e8fbf93d78c0ed0189cd4c1d15c67a3beed0d315d95c63eb7359b2e65ec22ed"
+  },
+  {
+   "path": "FBX/SniperRifle_3.fbx",
+   "bytes": 45756,
+   "sha256": "e07b223618f7c31d8f14a423f244fdd9b8d80531abbb5c94d4cb47087ae822a7"
+  },
+  {
+   "path": "FBX/SniperRifle_4.fbx",
+   "bytes": 38236,
+   "sha256": "9c39e2a2e37cca5093907a0d6cd73f7221486b367313be810ea44eac735f4349"
+  },
+  {
+   "path": "FBX/SniperRifle_5.fbx",
+   "bytes": 46284,
+   "sha256": "d33fa53fd6fc9bf31dc19c35813e6fd43cb5bd5a053b04ca2083ca989054c42e"
+  },
+  {
+   "path": "FBX/SniperRifle_6.fbx",
+   "bytes": 38860,
+   "sha256": "40d057f954be908a6de266eee26731eeb355211f3c4cfad9709d6002011fbd8b"
+  },
+  {
+   "path": "FBX/SubmachineGun_1.fbx",
+   "bytes": 31964,
+   "sha256": "f003b6904eac13e65863f8afb9495c81e83d4b4ce055484082f5b9c87fe83f53"
+  },
+  {
+   "path": "FBX/SubmachineGun_2.fbx",
+   "bytes": 34204,
+   "sha256": "56bb2484a2122efe39a0c8e3099918cab10e474be662d42f8d494dcca261e7cf"
+  },
+  {
+   "path": "FBX/SubmachineGun_3.fbx",
+   "bytes": 37612,
+   "sha256": "e032556c061824fd522b191dd35e5e3d5560c97a7bc5e04624fa1e8979980931"
+  },
+  {
+   "path": "FBX/SubmachineGun_4.fbx",
+   "bytes": 30956,
+   "sha256": "50dab04a9df39288f9b449e22eeda040690891e003b4bc5c2aa73d05dc80bbdd"
+  },
+  {
+   "path": "FBX/SubmachineGun_5.fbx",
+   "bytes": 34988,
+   "sha256": "be79db78c2f03869ff56cbe3e92980441171aacea3f9b935a2f8722f160effd4"
+  },
+  {
+   "path": "FBX/Accessories/Bayonet.fbx",
+   "bytes": 21548,
+   "sha256": "3caf4314deafa70ee36d5b2acf3b13d88c12f64906ad6a39e9c2bd10200f2853"
+  },
+  {
+   "path": "FBX/Accessories/Bayonet_2.fbx",
+   "bytes": 22860,
+   "sha256": "5ee150fb1439fb275961b765d6f3524727143072e172a565e44cd637a7f7aec5"
+  },
+  {
+   "path": "FBX/Accessories/Bipod.fbx",
+   "bytes": 22748,
+   "sha256": "4f24f0452f0b37fb8133a92445fba3e322015891b503662a573ee13ea96c2d89"
+  },
+  {
+   "path": "FBX/Accessories/Flashlight.fbx",
+   "bytes": 17708,
+   "sha256": "de5d4e0012fbe1d00776ee3e62f23e574ae531332434c7e1a0ad89c109641368"
+  },
+  {
+   "path": "FBX/Accessories/Grip.fbx",
+   "bytes": 23916,
+   "sha256": "499ee6095322c624fb54e8b89cf34e4252c50db6a88e6aa7195da53dfec5636b"
+  },
+  {
+   "path": "FBX/Accessories/Scope_1.fbx",
+   "bytes": 22636,
+   "sha256": "ad03b2d1f15f5d1d66d3b8521a2d6a792b1b830b5a7a38b4294f6acea895534a"
+  },
+  {
+   "path": "FBX/Accessories/Scope_2.fbx",
+   "bytes": 24348,
+   "sha256": "b29f6600f9cc911e191f5df05a506ab4fd8bf8b814040c1948920a3ac65de7e0"
+  },
+  {
+   "path": "FBX/Accessories/Scope_3.fbx",
+   "bytes": 22940,
+   "sha256": "e51474c8ea0cd5d9f9de73d7b111792962d82f9a4a4f98dc098209f73e98cbbd"
+  },
+  {
+   "path": "FBX/Accessories/Silencer_1.fbx",
+   "bytes": 18316,
+   "sha256": "8ac7c6b0780eb484fa3ef59dbe95c9b8d12077e9a6015d889835ee63c9df0111"
+  },
+  {
+   "path": "FBX/Accessories/Silencer_2.fbx",
+   "bytes": 23724,
+   "sha256": "9e0c486e89bcf3c72f19be2600a2a79b95649c6b040080b56362a2b4395bf8fd"
+  },
+  {
+   "path": "FBX/Accessories/Silencer_3.fbx",
+   "bytes": 24972,
+   "sha256": "d3aa69b1b3ffbb48cf29ca61708e2b0feb634bf3852a316d97cbd6ad0ae01a4c"
+  },
+  {
+   "path": "FBX/Accessories/Silencer_Short.fbx",
+   "bytes": 18476,
+   "sha256": "5127d50d9a0d7893c0cf2c4114d17741b2f601f5fb74b03006b687a0c9db3b3d"
+  },
+  {
+   "path": "FBX/Accessories/Silencer_long.fbx",
+   "bytes": 18444,
+   "sha256": "c8aee0f2a154c2d9844f8d60878976e29fe51568f432d54b26ab1f1ffb7a64af"
+  },
+  {
+   "path": "FBX/Accessories/Stock.fbx",
+   "bytes": 16956,
+   "sha256": "2d3b0fbd4bed2ea39d59ac0e935bc7757545cd78093541f6ff61f4d14bc1d817"
+  },
+  {
+   "path": "FBX/Accessories/Tripod.fbx",
+   "bytes": 26652,
+   "sha256": "83ff6479d41fe46d129aab483d37b72505074398e019d33b25fe8f53a42f6e7a"
+  },
+  {
+   "path": "OBJ/AssaultRifle2_1.mtl",
+   "bytes": 604,
+   "sha256": "31b5b73b699b77a23bf4f686c3c1fe1b5596b6dd419e8e229a9c583b2d6dda22"
+  },
+  {
+   "path": "OBJ/AssaultRifle2_1.obj",
+   "bytes": 109316,
+   "sha256": "bddb03e49ea71517865028b1f06cdc8b1c6ffbc854b15369db66599f973a4d2f"
+  },
+  {
+   "path": "OBJ/AssaultRifle2_2.mtl",
+   "bytes": 604,
+   "sha256": "eaded1ea765a58c84e6b1402b474cf9b373472b59b82d2b5cad7e3f7f3741797"
+  },
+  {
+   "path": "OBJ/AssaultRifle2_2.obj",
+   "bytes": 97949,
+   "sha256": "ea405c7c3de98e255bc7c8ca3876ff5e2f2c8bd67e1a0984e185354bbab6c7f2"
+  },
+  {
+   "path": "OBJ/AssaultRifle2_3.mtl",
+   "bytes": 604,
+   "sha256": "7c3addb1d325a9f8fff1d713a3f4459c5fe0ec9f5b6f186f9fb34f48a5b35ceb"
+  },
+  {
+   "path": "OBJ/AssaultRifle2_3.obj",
+   "bytes": 90244,
+   "sha256": "2c9d258c8699d3483713326e3616b0e26a3729146471be0a61253f7b0408feb6"
+  },
+  {
+   "path": "OBJ/AssaultRifle2_4.mtl",
+   "bytes": 604,
+   "sha256": "fa24bcc087a7d56094b8ccecd857e284c00a9b39a85807e0df9f85d3f278b25d"
+  },
+  {
+   "path": "OBJ/AssaultRifle2_4.obj",
+   "bytes": 76487,
+   "sha256": "2a5dc05152c0c6d1ee6642bf22f9c6f6872f5497e058032be5ccebee57499837"
+  },
+  {
+   "path": "OBJ/AssaultRifle_1.mtl",
+   "bytes": 782,
+   "sha256": "a4a2037eb1ca1e3047d4d510c50d36d18a9e975f24392009e2ef83019644ebb1"
+  },
+  {
+   "path": "OBJ/AssaultRifle_1.obj",
+   "bytes": 45902,
+   "sha256": "2a755393626052558165d180b04b0d39a1e3c8a3b608cfe6bf2aa832ad4c656a"
+  },
+  {
+   "path": "OBJ/AssaultRifle_2.mtl",
+   "bytes": 959,
+   "sha256": "b9e0429254528b93ce6134e513fbb114a8ee40872778f05e91ca1fccb320b1c2"
+  },
+  {
+   "path": "OBJ/AssaultRifle_2.obj",
+   "bytes": 50466,
+   "sha256": "095ab814defe0855ae23c7111c9fdac260a49dc093272077c39863fdc868251d"
+  },
+  {
+   "path": "OBJ/AssaultRifle_3.mtl",
+   "bytes": 959,
+   "sha256": "39521470c75a30bda25c0879b13b1bbed86acd3a4a1f2ca99698f6bf9af730cf"
+  },
+  {
+   "path": "OBJ/AssaultRifle_3.obj",
+   "bytes": 46725,
+   "sha256": "4a90e8ed5c0efc0a65f403fa9943ed55707e12a044fca6e67a301583278c0a38"
+  },
+  {
+   "path": "OBJ/AssaultRifle_4.mtl",
+   "bytes": 959,
+   "sha256": "34e7250e4c0a620d35f1f868d49a2d86d0121d7fe4feed75b5414465a11de77a"
+  },
+  {
+   "path": "OBJ/AssaultRifle_4.obj",
+   "bytes": 52515,
+   "sha256": "cd5bcff8b8bd44141fc16f85cdada1d1fd811f5374480d4d4fa2cf2823051151"
+  },
+  {
+   "path": "OBJ/AssaultRifle_5.mtl",
+   "bytes": 601,
+   "sha256": "93eadf0d5f8330ca723d095ce220285b071ef2cfd96969adf948a3854b76e568"
+  },
+  {
+   "path": "OBJ/AssaultRifle_5.obj",
+   "bytes": 50532,
+   "sha256": "6f4791178205cafdb364b827815a5e607945c3fdc18f6eea035e9d9fb420153e"
+  },
+  {
+   "path": "OBJ/Bullpup_1.mtl",
+   "bytes": 598,
+   "sha256": "a4999ae6f9e82abaccc1fed4e79c0037cc43571c6b49b0c2af159c2482c8be23"
+  },
+  {
+   "path": "OBJ/Bullpup_1.obj",
+   "bytes": 96648,
+   "sha256": "6ac189d35c1e7372f6350d8d16d6d1c2fedc3b323142f1aa8420a147f2b4d8cf"
+  },
+  {
+   "path": "OBJ/Bullpup_2.mtl",
+   "bytes": 598,
+   "sha256": "e5d900b99a2c556d58e146a4632133e1092fb613c5198d723beaee87b66e08a3"
+  },
+  {
+   "path": "OBJ/Bullpup_2.obj",
+   "bytes": 88702,
+   "sha256": "eaa33163082b19025b12514126199b1f9f86cbb64f45b3bf13bee7291b7f0afd"
+  },
+  {
+   "path": "OBJ/Bullpup_3.mtl",
+   "bytes": 776,
+   "sha256": "fea794839b81fffe3b371fc716abcbd204230de03fbf4d6a9b1380c5952d71dc"
+  },
+  {
+   "path": "OBJ/Bullpup_3.obj",
+   "bytes": 85788,
+   "sha256": "1df1687fc81feab009983e21eb9248a8041eddf3a31aba1be55dfa5c64eb74be"
+  },
+  {
+   "path": "OBJ/Pistol_1.mtl",
+   "bytes": 955,
+   "sha256": "ad9563d1719544e1eb47286e609c803ee46feb6def24a33ed92ba57c3eaa65c2"
+  },
+  {
+   "path": "OBJ/Pistol_1.obj",
+   "bytes": 44993,
+   "sha256": "2e22bcc00873de5dda983e38ccaced8681a4af36c677e7ffce8838f8022185f8"
+  },
+  {
+   "path": "OBJ/Pistol_2.mtl",
+   "bytes": 773,
+   "sha256": "9ffd9bb32ca0e44b758b13df29fb5a0d3305da15cab5a16d421cbf6b5b0912c6"
+  },
+  {
+   "path": "OBJ/Pistol_2.obj",
+   "bytes": 50279,
+   "sha256": "ab5d4150082cca3085a07010525c77fafa3d12fd123b52878aa73e0fb9583e49"
+  },
+  {
+   "path": "OBJ/Pistol_3.mtl",
+   "bytes": 773,
+   "sha256": "235b8ff7f9da8f63231e89613aa33ac79dafa155f1e4cb921e2f854a364c9825"
+  },
+  {
+   "path": "OBJ/Pistol_3.obj",
+   "bytes": 59989,
+   "sha256": "f31f890bb6e52f6a57c4f3bf049ae0b9eecfd40720cf3ac8ee8b7b638597fc6f"
+  },
+  {
+   "path": "OBJ/Pistol_4.mtl",
+   "bytes": 596,
+   "sha256": "31d361d9203b2e1985bd4168dac25ab1866b3d252d98dbc6146567c12b16357c"
+  },
+  {
+   "path": "OBJ/Pistol_4.obj",
+   "bytes": 55571,
+   "sha256": "d3da98ad51a63a8b6f8b698e4091fd7341f844d2cbdf70ce02578af5ef50440b"
+  },
+  {
+   "path": "OBJ/Pistol_5.mtl",
+   "bytes": 596,
+   "sha256": "3f8cf685578a2b87699884673a609992a74fdc93fa25987204439c6ecd7ce7b9"
+  },
+  {
+   "path": "OBJ/Pistol_5.obj",
+   "bytes": 40015,
+   "sha256": "ad6d2f852807f7f39a36bd73a09e51ba7dc7e0dd2a5f90c04200fd199a5da07f"
+  },
+  {
+   "path": "OBJ/Pistol_6.mtl",
+   "bytes": 596,
+   "sha256": "a7ca6f5d472a1f36aee949d804275be5e0172a58d12a91ab2741ffec0f8cb790"
+  },
+  {
+   "path": "OBJ/Pistol_6.obj",
+   "bytes": 74257,
+   "sha256": "a1b2dd35e07ac8c040c0e533322ce0c8504479e57a508f0d072921ee9a0a4aa0"
+  },
+  {
+   "path": "OBJ/Revolver_1.mtl",
+   "bytes": 597,
+   "sha256": "9735ce4b989c46761734201b2794445a72681976cccd5971e770c960b8b6e61b"
+  },
+  {
+   "path": "OBJ/Revolver_1.obj",
+   "bytes": 39367,
+   "sha256": "48096f6624d807ecbea5a1fd14b205ad424c4a10a7b490e32c5b93c7798c97f0"
+  },
+  {
+   "path": "OBJ/Revolver_2.mtl",
+   "bytes": 778,
+   "sha256": "7cb1dd5c37aa2768baee9ca567f7f60185d075ac88e069becdb8c813a54434ee"
+  },
+  {
+   "path": "OBJ/Revolver_2.obj",
+   "bytes": 51280,
+   "sha256": "54b28916648ad8f4c577aab4167843ae36041deb07f46025f28745b6e612f95d"
+  },
+  {
+   "path": "OBJ/Revolver_3.mtl",
+   "bytes": 778,
+   "sha256": "6f4b831bde8578609ac54f5ceee3543a6b7c6d20726221cea0401ce8ce6e45be"
+  },
+  {
+   "path": "OBJ/Revolver_3.obj",
+   "bytes": 58061,
+   "sha256": "443699ca1c54d2d014df254a095e8d37cd063eddbe825f767b1cce58dd815349"
+  },
+  {
+   "path": "OBJ/Revolver_4.mtl",
+   "bytes": 601,
+   "sha256": "52803d8dd9b52eba633599cd7dde833425e8a7d7b3d614d53951ef1d796225f6"
+  },
+  {
+   "path": "OBJ/Revolver_4.obj",
+   "bytes": 37190,
+   "sha256": "35e217c5d62d160673984f1d7aa17c224d43b1a2ca9942b7c7e7d9bf0c94b6c2"
+  },
+  {
+   "path": "OBJ/Revolver_5.mtl",
+   "bytes": 597,
+   "sha256": "e80b482e3486d4e019c8238c0d66703babd7105ea7819042ad39ef6977972bf8"
+  },
+  {
+   "path": "OBJ/Revolver_5.obj",
+   "bytes": 53022,
+   "sha256": "433f2c8595c1642906419228be0bd36a35759329ce4a11357cea80c8f1a48dd4"
+  },
+  {
+   "path": "OBJ/Shotgun_1.mtl",
+   "bytes": 779,
+   "sha256": "5495c9abbff06b9a6da8fbaf8f7eabdb20702487105ba41d596fc26dcb3cfc3d"
+  },
+  {
+   "path": "OBJ/Shotgun_1.obj",
+   "bytes": 49702,
+   "sha256": "5a4bddb00e00dd101bfcba0466ee4b8b46b95076cb5da1f7fecdb3065d499cc2"
+  },
+  {
+   "path": "OBJ/Shotgun_2.mtl",
+   "bytes": 954,
+   "sha256": "a0c5b0e3d23149f1f60b82b0f10ebd3c5976339369548fd720da9ddbb1477eaf"
+  },
+  {
+   "path": "OBJ/Shotgun_2.obj",
+   "bytes": 29288,
+   "sha256": "39e027bacc2fd453be822420b6cb0dd21364e82dd634c06fb5dbc35ba1254ae7"
+  },
+  {
+   "path": "OBJ/Shotgun_3.mtl",
+   "bytes": 773,
+   "sha256": "748f6e8752bec9cf2080910330e4975fae7265a3ecdfea63214d0d8dd864fd6d"
+  },
+  {
+   "path": "OBJ/Shotgun_3.obj",
+   "bytes": 38187,
+   "sha256": "fd7d443f7504c34766d504e05cbbbbcfa6062104c192d40f0487e9ddf3ee4c81"
+  },
+  {
+   "path": "OBJ/Shotgun_4.mtl",
+   "bytes": 954,
+   "sha256": "31836067fd807b45650d7e70676935d215f68cdd30b6414bc00775d8d3801b95"
+  },
+  {
+   "path": "OBJ/Shotgun_4.obj",
+   "bytes": 26674,
+   "sha256": "baecd131436ee48576607178bdda38ed2c85ccebf09ef593cdc64b295969cdf4"
+  },
+  {
+   "path": "OBJ/Shotgun_SawedOff.mtl",
+   "bytes": 961,
+   "sha256": "956f705a2783ecfff4b22d4e63af1a963f237a81a0d09b04779d0bdf3456c219"
+  },
+  {
+   "path": "OBJ/Shotgun_SawedOff.obj",
+   "bytes": 38910,
+   "sha256": "7143c4de0e500e480f9842bdd82fbcf20344f7b7657d95f86b9bcdfd781d5d89"
+  },
+  {
+   "path": "OBJ/Shotgun_ShortStock.mtl",
+   "bytes": 782,
+   "sha256": "d5f2a29199928a9c825fb967fd1b8282b73e1dda0d538fa8324db37f18df81b1"
+  },
+  {
+   "path": "OBJ/Shotgun_ShortStock.obj",
+   "bytes": 57254,
+   "sha256": "b150a46a43cf9e67d587d84d69858b343bc1f56cf50253663931768d4a86ae2c"
+  },
+  {
+   "path": "OBJ/SniperRifle_1.mtl",
+   "bytes": 955,
+   "sha256": "3d91a0d98c9a9a3b019a1c4d65d801a866d146d206271d3c80b4a667e7250e4a"
+  },
+  {
+   "path": "OBJ/SniperRifle_1.obj",
+   "bytes": 53444,
+   "sha256": "6d9ba49106fcd690bb0328ad177cdee2a68327e69e72801cf230b62978d456eb"
+  },
+  {
+   "path": "OBJ/SniperRifle_2.mtl",
+   "bytes": 960,
+   "sha256": "7af440580580afc8073bf6745b44d77daa860d01237f095a5ea2dbf5c2b2b254"
+  },
+  {
+   "path": "OBJ/SniperRifle_2.obj",
+   "bytes": 69877,
+   "sha256": "aa4af1172717495ea3bebf32cdb6474432d42430f3d62a1cccdd8b911c7435e8"
+  },
+  {
+   "path": "OBJ/SniperRifle_3.mtl",
+   "bytes": 955,
+   "sha256": "875fb3daddc4c3aad5a32e5c04267ff2dabf356aaf4551984b80f472e0dd25b8"
+  },
+  {
+   "path": "OBJ/SniperRifle_3.obj",
+   "bytes": 67258,
+   "sha256": "eb06a96601c2ca124a8230fc9d97c98d15dc37c5cf257b1b2425a5620732af7c"
+  },
+  {
+   "path": "OBJ/SniperRifle_4.mtl",
+   "bytes": 955,
+   "sha256": "deecd4556c31612cd66641f223f346ea878bc647a1787d09ef36ec5e13c59a26"
+  },
+  {
+   "path": "OBJ/SniperRifle_4.obj",
+   "bytes": 50980,
+   "sha256": "d0aaeb89b6e26dda76496459842c044d834563ac74ad188064eb4a4784796fd3"
+  },
+  {
+   "path": "OBJ/SniperRifle_5.mtl",
+   "bytes": 1138,
+   "sha256": "c58f2a7d80b5a7d59b20778316f0d0d3005f58cf7b379245377049f552cff6a8"
+  },
+  {
+   "path": "OBJ/SniperRifle_5.obj",
+   "bytes": 68766,
+   "sha256": "abb10e4c8f963dc4674087dcc6c3f47fb16cece06cbbd918bb0469808e97fe26"
+  },
+  {
+   "path": "OBJ/SniperRifle_6.mtl",
+   "bytes": 958,
+   "sha256": "9e90c92e0fceabbe2493e17f780c7ea7151f49e05b4c52687c7f77fce3ab2989"
+  },
+  {
+   "path": "OBJ/SniperRifle_6.obj",
+   "bytes": 53237,
+   "sha256": "4443de0a39820158a8e490918f6843ac0de59a05a471d5fd30332fac336fa636"
+  },
+  {
+   "path": "OBJ/SubmachineGun_1.mtl",
+   "bytes": 779,
+   "sha256": "1e1f6e3d21b39b81a7c248ba3dc257b1bbf5e86bd7cf38444ba50776ae3b45e3"
+  },
+  {
+   "path": "OBJ/SubmachineGun_1.obj",
+   "bytes": 39635,
+   "sha256": "a1f47f2a256290906adc78c2b924add8d9b88f76f8d4c93e402b5bad4e5b9ad5"
+  },
+  {
+   "path": "OBJ/SubmachineGun_2.mtl",
+   "bytes": 779,
+   "sha256": "59924f80496cdcfdd7840dd8b3bb89e2858420b7426ace54b0ee3021ff177507"
+  },
+  {
+   "path": "OBJ/SubmachineGun_2.obj",
+   "bytes": 46641,
+   "sha256": "2c38841de7c8ece0ba0183ab13c290a9202bfdb9d1c4cfc80b748fa965e34cfb"
+  },
+  {
+   "path": "OBJ/SubmachineGun_3.mtl",
+   "bytes": 779,
+   "sha256": "7df8ef73c3df2107acdc0b4f653f6a091c999655a1a3fbd1d37952355cda40b5"
+  },
+  {
+   "path": "OBJ/SubmachineGun_3.obj",
+   "bytes": 56152,
+   "sha256": "6f05a2465dad783ac0f0b04506ae14d6c6832794e8ba76ce5add78ad758a0efd"
+  },
+  {
+   "path": "OBJ/SubmachineGun_4.mtl",
+   "bytes": 779,
+   "sha256": "f10ee7e584d80d5f6a6f3d9562669e95336996da1e7a21f0f6b6a39ee0bdabc8"
+  },
+  {
+   "path": "OBJ/SubmachineGun_4.obj",
+   "bytes": 35620,
+   "sha256": "1a4219757da7449fb39e33b35e939ef4a209d0b18b2938a1fc2c3a039bf948ed"
+  },
+  {
+   "path": "OBJ/SubmachineGun_5.mtl",
+   "bytes": 779,
+   "sha256": "483af5f5aaf9264c9e02310825869cf4ba00d0acc95cd3ea37cd0131aedbebac"
+  },
+  {
+   "path": "OBJ/SubmachineGun_5.obj",
+   "bytes": 50060,
+   "sha256": "c31ef6a80868fd7c7e0349fd9e971d0bae7eb33c7ec873555afc32c3c35675b5"
+  },
+  {
+   "path": "OBJ/Accessories/Bayonet.mtl",
+   "bytes": 783,
+   "sha256": "25127fbf2e2723d361ca736371d874b0cfb63123b1e28508aa84e644e1798753"
+  },
+  {
+   "path": "OBJ/Accessories/Bayonet.obj",
+   "bytes": 9871,
+   "sha256": "98475d89e4f6ffb603cec686bb0d96dfb1d768ae00cd14c0d48580418391ac80"
+  },
+  {
+   "path": "OBJ/Accessories/Bayonet_2.mtl",
+   "bytes": 781,
+   "sha256": "4708ce29d66333b41b14acb44e919ff429be6a73043e0ee6030843d45b7ce656"
+  },
+  {
+   "path": "OBJ/Accessories/Bayonet_2.obj",
+   "bytes": 13931,
+   "sha256": "32a938d94f59470fd1053d6971ffda78d3f6e8f5b621913f466d15b2912deaed"
+  },
+  {
+   "path": "OBJ/Accessories/Bipod.mtl",
+   "bytes": 414,
+   "sha256": "776168c3dd6907e492956a651355e75d23478422644aa5c3c7e25931809bf64b"
+  },
+  {
+   "path": "OBJ/Accessories/Bipod.obj",
+   "bytes": 20789,
+   "sha256": "a4ae3a744e1b62dab61431668d349dc2abead53856ab12c73e294863764ae738"
+  },
+  {
+   "path": "OBJ/Accessories/Flashlight.mtl",
+   "bytes": 415,
+   "sha256": "70658a7097938db58bbfac658a57c3b2d3e8473eb2158d74f074a9f904c69d9c"
+  },
+  {
+   "path": "OBJ/Accessories/Flashlight.obj",
+   "bytes": 5250,
+   "sha256": "4822bf3fe96e5a18083d7dfffd33996e45f0705c54d0a8f2308c3dadadb37b75"
+  },
+  {
+   "path": "OBJ/Accessories/Grip.mtl",
+   "bytes": 230,
+   "sha256": "94c204b230b107d841f86093419d6a0f4e9687f39955564efc55bdc9590f6405"
+  },
+  {
+   "path": "OBJ/Accessories/Grip.obj",
+   "bytes": 27162,
+   "sha256": "9deb75ccc00b78c1bc43abdd14114542c9888bf16c4911694866691cf4110cf2"
+  },
+  {
+   "path": "OBJ/Accessories/Scope_1.mtl",
+   "bytes": 594,
+   "sha256": "c95c07849afa9805fb25b5410f0eca8acdd247bc93523201262f9d12eac77691"
+  },
+  {
+   "path": "OBJ/Accessories/Scope_1.obj",
+   "bytes": 14583,
+   "sha256": "a395e84a87ffad10df5ca2ac4785baa87a4bbe3ebcb4a8f44642e7e88665c7b0"
+  },
+  {
+   "path": "OBJ/Accessories/Scope_2.mtl",
+   "bytes": 594,
+   "sha256": "e33a73e911d1349acf87c7ad584fa0dac701db7da254c54bc02f9452112d83ee"
+  },
+  {
+   "path": "OBJ/Accessories/Scope_2.obj",
+   "bytes": 19781,
+   "sha256": "272966423a5229d3f6e7a10bb4d486a233bf8a9bf29171c3ed31c21908cd07c2"
+  },
+  {
+   "path": "OBJ/Accessories/Scope_3.mtl",
+   "bytes": 594,
+   "sha256": "f94dbb01e44eadba5bb701a5c0cb5aff93ed7e26f304ca374c0b046ce63b3eb9"
+  },
+  {
+   "path": "OBJ/Accessories/Scope_3.obj",
+   "bytes": 15506,
+   "sha256": "0b173d025b15db7d886785b9be8a1e9f43944ac1bdd555dff29e4f30aa89d081"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_1.mtl",
+   "bytes": 237,
+   "sha256": "bce26776396a9e09dc33bf6dec3a3737abfee7340e4da22de9a38a2251b3f574"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_1.obj",
+   "bytes": 9018,
+   "sha256": "ea08e64ceaadb4d5501a363ef5bc664ee4ed6b07e6e2891546d1716ec1a77f18"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_2.mtl",
+   "bytes": 237,
+   "sha256": "2daa284cfee02c03a3cb4487fdbf237f0c02b0027b0f83823d79596c4a077b1c"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_2.obj",
+   "bytes": 23355,
+   "sha256": "2a43a904060ac56c93fc837e03901e7c540b9f06ccc18903557bc1f16e960d0b"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_3.mtl",
+   "bytes": 237,
+   "sha256": "dffe581237ad0e6aded1bcbe0533508d01284c1c5b7bf45a4292ec809405ad9d"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_3.obj",
+   "bytes": 25944,
+   "sha256": "ca7db5b5a5330583da60513090af1847e9239995c1b293c9ddf9b5baecc3f07c"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_Short.mtl",
+   "bytes": 241,
+   "sha256": "18811ace19cb9c069f653a7da5382fe4d45b8bcfa04644de074cf4f7a696b15e"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_Short.obj",
+   "bytes": 9030,
+   "sha256": "681358498788529e61b4876b99a5918804e6b7f553a5ec64e5f320bd66b8739b"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_long.mtl",
+   "bytes": 240,
+   "sha256": "3558a7aae2df435c879652b920f1987117d9dc2b7033d5652caa21f74bb18ecb"
+  },
+  {
+   "path": "OBJ/Accessories/Silencer_long.obj",
+   "bytes": 9026,
+   "sha256": "61aae846a68c0715b7eedf04c697bdf0be17a39e1724261eec44485f948f3e54"
+  },
+  {
+   "path": "OBJ/Accessories/Stock.mtl",
+   "bytes": 232,
+   "sha256": "79238ed9fe137c4c40e546f76623f3f7bdb77735b2db08efb4bdb01c0828134b"
+  },
+  {
+   "path": "OBJ/Accessories/Stock.obj",
+   "bytes": 5537,
+   "sha256": "edb4e6e920a67907e1c750007c9268d15c013fef74402434a07c1ab82390fdbc"
+  },
+  {
+   "path": "OBJ/Accessories/Tripod.mtl",
+   "bytes": 415,
+   "sha256": "22c91e2d8d30534c30669ccb4532fd7b28caab16aaf1374c62473716eb1a1db0"
+  },
+  {
+   "path": "OBJ/Accessories/Tripod.obj",
+   "bytes": 28789,
+   "sha256": "8bda089d611f2867c50d4ba5a617baa18f41027080f16fc02540b80501a09755"
+  }
+ ]
+}
