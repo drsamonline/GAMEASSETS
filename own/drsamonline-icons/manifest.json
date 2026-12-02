@@ -1,0 +1,104 @@
+{
+ "slug": "drsamonline-icons",
+ "source_repo": "https://github.com/drsamonline/drsamonline",
+ "file_count": 16,
+ "total_bytes": 7720,
+ "files": [
+  {
+   "path": "audio.svg",
+   "bytes": 270,
+   "sha256": "324e61d37aed34886974e83e438595c64056cfabbb12e5874cbff9d8c3cdf51b",
+   "origin": "drsamonline/assets/icons/audio.svg"
+  },
+  {
+   "path": "business.svg",
+   "bytes": 264,
+   "sha256": "4484ce7719fea20fd43022735d2b7c650f7c40a3899e121c237bd82b17961397",
+   "origin": "drsamonline/assets/icons/business.svg"
+  },
+  {
+   "path": "chce.svg",
+   "bytes": 304,
+   "sha256": "9bc60d00143bce5684a315398396d5470c08fb37b1cb119e7661ff9608ca8d85",
+   "origin": "drsamonline/assets/icons/chce.svg"
+  },
+  {
+   "path": "desktop.svg",
+   "bytes": 299,
+   "sha256": "12c6883d507f355bfd0fcae77a6a955a7741cbe0d7ca33bb9ad3843b89ff8591",
+   "origin": "drsamonline/assets/icons/desktop.svg"
+  },
+  {
+   "path": "games.svg",
+   "bytes": 436,
+   "sha256": "13ee189cab98ce8ce788e06c9c33c486f3dbb7837f60e8b431782a7b35abfa28",
+   "origin": "drsamonline/assets/icons/games.svg"
+  },
+  {
+   "path": "health.svg",
+   "bytes": 282,
+   "sha256": "1b54f9240fba610e959bcbca75692e84cf60887affa04b40c6ba2af45bfefa1f",
+   "origin": "drsamonline/assets/icons/health.svg"
+  },
+  {
+   "path": "infra.svg",
+   "bytes": 451,
+   "sha256": "9843a60d93b444d856b8329793040b094372ac4659fc175223d650eb35b090c6",
+   "origin": "drsamonline/assets/icons/infra.svg"
+  },
+  {
+   "path": "kits.svg",
+   "bytes": 303,
+   "sha256": "227b0f993509675ee53e013705fdef326d3d0ff2bcd66a78dee6c4089e741dcb",
+   "origin": "drsamonline/assets/icons/kits.svg"
+  },
+  {
+   "path": "learning.svg",
+   "bytes": 356,
+   "sha256": "34404e72a6d6dd9f0fbeb52a1fc3edd314b7f5b570f7fadd0df0c37604353f0f",
+   "origin": "drsamonline/assets/icons/learning.svg"
+  },
+  {
+   "path": "mind.svg",
+   "bytes": 354,
+   "sha256": "0e4462a4ff590b54a494d9a154e68c9809a9bd1f5709566b4d3f1710d561261a",
+   "origin": "drsamonline/assets/icons/mind.svg"
+  },
+  {
+   "path": "other.svg",
+   "bytes": 315,
+   "sha256": "4ed5a9d22e4b463920c43d1655103edbcbbdd94909be89cb074c9f2c1519e0e0",
+   "origin": "drsamonline/assets/icons/other.svg"
+  },
+  {
+   "path": "weft.svg",
+   "bytes": 324,
+   "sha256": "2e1d0299a8ea10731eb3fefaf6419680e9c9f74262d434bf01d81c6a4c9f3514",
+   "origin": "drsamonline/assets/icons/weft.svg"
+  },
+  {
+   "path": "pair-extraordinaire.svg",
+   "bytes": 953,
+   "sha256": "5d34e1292eca4daeaedd3d4d2bc22b9fe6d8bcb466a7b2b739827e0a9936200c",
+   "origin": "drsamonline/assets/achievements/pair-extraordinaire.svg"
+  },
+  {
+   "path": "pull-shark.svg",
+   "bytes": 953,
+   "sha256": "81307179542b22ed5f76dc9623925f4bbd59fb53034365eefe785b7b5d9e5530",
+   "origin": "drsamonline/assets/achievements/pull-shark.svg"
+  },
+  {
+   "path": "quickdraw.svg",
+   "bytes": 933,
+   "sha256": "7c2318dcc2c023805f33d34b6d2033f3af35c5e0010f9704bfd872bb1b4f41a3",
+   "origin": "drsamonline/assets/achievements/quickdraw.svg"
+  },
+  {
+   "path": "yolo.svg",
+   "bytes": 923,
+   "sha256": "c6e791a819cfdef20b37c9b3203c844143c117a4fb045e703ea2ffcca278c98d",
+   "origin": "drsamonline/assets/achievements/yolo.svg"
+  }
+ ]
+}
