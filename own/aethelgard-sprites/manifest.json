@@ -1,0 +1,1724 @@
+{
+ "slug": "aethelgard-sprites",
+ "source_repo": "https://github.com/drsamonline/aethelgard-games",
+ "file_count": 286,
+ "total_bytes": 9196734,
+ "files": [
+  {
+   "path": "achievements/ach_abyss.webp",
+   "bytes": 23556,
+   "sha256": "14ef9d8f58167e3af20311d2847bbe122efd60de89cbdcce944b8f026d036631",
+   "origin": "aethelgard-games/books/assets/sprites/ach_abyss.webp"
+  },
+  {
+   "path": "achievements/ach_allpaths.webp",
+   "bytes": 17354,
+   "sha256": "e7a4601aa463adef1cd001eee31605528a077f40dfc9a0957cfb7722f3f05344",
+   "origin": "aethelgard-games/books/assets/sprites/ach_allpaths.webp"
+  },
+  {
+   "path": "achievements/ach_angler.webp",
+   "bytes": 28682,
+   "sha256": "ca6fb18cf37067683e263c3808a2346d69be5802279eb7d75c2605f7c1f6b51b",
+   "origin": "aethelgard-games/books/assets/sprites/ach_angler.webp"
+  },
+  {
+   "path": "achievements/ach_architect.webp",
+   "bytes": 24336,
+   "sha256": "09619331609440da6f4ebcb89f73e5e916a4d871f7d933bdc1960fb0db6ea481",
+   "origin": "aethelgard-games/books/assets/sprites/ach_architect.webp"
+  },
+  {
+   "path": "achievements/ach_ascend.webp",
+   "bytes": 15136,
+   "sha256": "8462d802c0bbccf5047de81fad0b18c2a03191bde877c366a3df0f3479166777",
+   "origin": "aethelgard-games/books/assets/sprites/ach_ascend.webp"
+  },
+  {
+   "path": "achievements/ach_ascend3.webp",
+   "bytes": 19518,
+   "sha256": "67e455033029446a34042ee6da1a9ac5c91a276ba5e193940486a67ac79855c5",
+   "origin": "aethelgard-games/books/assets/sprites/ach_ascend3.webp"
+  },
+  {
+   "path": "achievements/ach_bestiary.webp",
+   "bytes": 22728,
+   "sha256": "2b35d2dd7e2b21d16ca2338d7c7daa91ad98155a1251e1d30dd769c1841b4078",
+   "origin": "aethelgard-games/books/assets/sprites/ach_bestiary.webp"
+  },
+  {
+   "path": "achievements/ach_boss_slayer.webp",
+   "bytes": 27838,
+   "sha256": "67d5a793e9cc3766575b9b3fbf618cbf535730a129025c07b873de9ac605bf78",
+   "origin": "aethelgard-games/books/assets/sprites/ach_boss_slayer.webp"
+  },
+  {
+   "path": "achievements/ach_bounty.webp",
+   "bytes": 17270,
+   "sha256": "de75b837aede8ab4473257c29706c5b2e625473fad15f411f2f80a7ba0c20432",
+   "origin": "aethelgard-games/books/assets/sprites/ach_bounty.webp"
+  },
+  {
+   "path": "achievements/ach_builder.webp",
+   "bytes": 22204,
+   "sha256": "d4af3fda2ccab0cfc27aafd892b59c05293b3770affc93ebfbfb160dc623fafe",
+   "origin": "aethelgard-games/books/assets/sprites/ach_builder.webp"
+  },
+  {
+   "path": "achievements/ach_champion.webp",
+   "bytes": 26494,
+   "sha256": "ce74d79b9585d038025b757ca1eb4995e37db8455957830ac61280258fc1d928",
+   "origin": "aethelgard-games/books/assets/sprites/ach_champion.webp"
+  },
+  {
+   "path": "achievements/ach_chef.webp",
+   "bytes": 19364,
+   "sha256": "91406f0f47d245916ec39b72c018c705fe53ada6d50673530fb06e27d8829317",
+   "origin": "aethelgard-games/books/assets/sprites/ach_chef.webp"
+  },
+  {
+   "path": "achievements/ach_choice.webp",
+   "bytes": 21936,
+   "sha256": "c7ecf9d25d3d2740af8690b06f5707d72b78720f0c349e6489232a810bc71f4b",
+   "origin": "aethelgard-games/books/assets/sprites/ach_choice.webp"
+  },
+  {
+   "path": "achievements/ach_classdone.webp",
+   "bytes": 25044,
+   "sha256": "a0110c49855ac3c3375db4081ad93c69f3b1aeb0aab28756c01fe9dd7b5403c6",
+   "origin": "aethelgard-games/books/assets/sprites/ach_classdone.webp"
+  },
+  {
+   "path": "achievements/ach_coven_bane.webp",
+   "bytes": 16854,
+   "sha256": "6d9a44ecfbdb7ed5a39e9fac9a1d9b2005bcfc221fc592827b5eb93198301628",
+   "origin": "aethelgard-games/books/assets/sprites/ach_coven_bane.webp"
+  },
+  {
+   "path": "achievements/ach_criminal.webp",
+   "bytes": 24768,
+   "sha256": "ce692cea790314042b356a04e5647a234760907dd152672c1c6e37856dbe003e",
+   "origin": "aethelgard-games/books/assets/sprites/ach_criminal.webp"
+  },
+  {
+   "path": "achievements/ach_deep_diver.webp",
+   "bytes": 25380,
+   "sha256": "09c38b75cc37f22920782e53546c03ef7e742bb8eed3def6be5e0486785b8516",
+   "origin": "aethelgard-games/books/assets/sprites/ach_deep_diver.webp"
+  },
+  {
+   "path": "achievements/ach_explorer.webp",
+   "bytes": 22306,
+   "sha256": "7c51a7779b3d043bd1fbd3c93d638f86c7609002bae2897f337bdc627fd001d7",
+   "origin": "aethelgard-games/books/assets/sprites/ach_explorer.webp"
+  },
+  {
+   "path": "achievements/ach_farmer.webp",
+   "bytes": 24362,
+   "sha256": "7cecc3ce8e0b1a68badbddbae30d4a019ea6fd96bbe0762328deb683b16c09d4",
+   "origin": "aethelgard-games/books/assets/sprites/ach_farmer.webp"
+  },
+  {
+   "path": "achievements/ach_first_blood.webp",
+   "bytes": 15176,
+   "sha256": "496648b4a15bba7af5ea8c1c93256628d913f1469a85d8c09fbce8073a24cde6",
+   "origin": "aethelgard-games/books/assets/sprites/ach_first_blood.webp"
+  },
+  {
+   "path": "achievements/ach_gambler.webp",
+   "bytes": 19394,
+   "sha256": "cc28a2c3ce6be6998bdf94dd4ffdb2af476b004303a278a6ea22074d24062064",
+   "origin": "aethelgard-games/books/assets/sprites/ach_gambler.webp"
+  },
+  {
+   "path": "achievements/ach_ghost.webp",
+   "bytes": 28992,
+   "sha256": "bb77b364705812bcf57bbda2d471feca73c61a8d6aed45ecbce94d771e82e6dd",
+   "origin": "aethelgard-games/books/assets/sprites/ach_ghost.webp"
+  },
+  {
+   "path": "achievements/ach_gladiator.webp",
+   "bytes": 26774,
+   "sha256": "dc294e090693f093f7a0e9f7bf42de50791a1210a6cd456e4d764fa9ec7878c2",
+   "origin": "aethelgard-games/books/assets/sprites/ach_gladiator.webp"
+  },
+  {
+   "path": "achievements/ach_goblin_bane.webp",
+   "bytes": 24130,
+   "sha256": "7b91142b4ef6260df5a5393a12f6afd734904c895104cade429f8e1e3bdf573b",
+   "origin": "aethelgard-games/books/assets/sprites/ach_goblin_bane.webp"
+  },
+  {
+   "path": "achievements/ach_heister.webp",
+   "bytes": 28222,
+   "sha256": "258f620024cb16a40af748677861059ade02a348a72034d946b9c4057a6cd46b",
+   "origin": "aethelgard-games/books/assets/sprites/ach_heister.webp"
+  },
+  {
+   "path": "achievements/ach_legendary.webp",
+   "bytes": 23448,
+   "sha256": "133a1451898d15df5effd5655159a2c5872824202a049cd22775e94fda0cece7",
+   "origin": "aethelgard-games/books/assets/sprites/ach_legendary.webp"
+  },
+  {
+   "path": "achievements/ach_maxskill.webp",
+   "bytes": 25246,
+   "sha256": "17ac13351b39fc972270d0e247512ecea84dcf5d5eb9f4bfb64cc8756064df8e",
+   "origin": "aethelgard-games/books/assets/sprites/ach_maxskill.webp"
+  },
+  {
+   "path": "achievements/ach_metropolis.webp",
+   "bytes": 19468,
+   "sha256": "eb043d301aaa5514594be0b14b6d030625881459a57cdd72d52c218d90aa19bd",
+   "origin": "aethelgard-games/books/assets/sprites/ach_metropolis.webp"
+  },
+  {
+   "path": "achievements/ach_mythic.webp",
+   "bytes": 27928,
+   "sha256": "98701d1b8282e5e75f8d1384b540b2932eb6ca2a861415dc546fe695d9704032",
+   "origin": "aethelgard-games/books/assets/sprites/ach_mythic.webp"
+  },
+  {
+   "path": "achievements/ach_pacifist.webp",
+   "bytes": 17636,
+   "sha256": "a0273b7c4e15aab57ab131df9ddf4a632cc389791ae5d2493235811acb4508e9",
+   "origin": "aethelgard-games/books/assets/sprites/ach_pacifist.webp"
+  },
+  {
+   "path": "achievements/ach_paragon.webp",
+   "bytes": 18778,
+   "sha256": "9a74dc05edddb4f5ad44362539857dd371ea44443eb93e8b71a3e4ae490405e4",
+   "origin": "aethelgard-games/books/assets/sprites/ach_paragon.webp"
+  },
+  {
+   "path": "achievements/ach_quests.webp",
+   "bytes": 22080,
+   "sha256": "fc23e351b5b9157f3adc862745319dc10b1c7a5680f84efc0a4d7e8c67003435",
+   "origin": "aethelgard-games/books/assets/sprites/ach_quests.webp"
+  },
+  {
+   "path": "achievements/ach_rep.webp",
+   "bytes": 14146,
+   "sha256": "865979d4b9f88960a793d48a912cfe5104b6cafe8071afd67f03a7434efca316",
+   "origin": "aethelgard-games/books/assets/sprites/ach_rep.webp"
+  },
+  {
+   "path": "achievements/ach_rich.webp",
+   "bytes": 20554,
+   "sha256": "e50562bdfa08316cbb295e55fc1fef7f52cf340e248fc0066f2bfbf6ce06656d",
+   "origin": "aethelgard-games/books/assets/sprites/ach_rich.webp"
+  },
+  {
+   "path": "achievements/ach_scholar.webp",
+   "bytes": 22250,
+   "sha256": "fa5c0d08961fd5e991b422392712c5ec5a117b779a5af2fce687702f74ee5513",
+   "origin": "aethelgard-games/books/assets/sprites/ach_scholar.webp"
+  },
+  {
+   "path": "achievements/ach_smith.webp",
+   "bytes": 23308,
+   "sha256": "6ee8e639c2163b9aecad8f6f3542d356831b0a0a6be2427c87592d421ca6b989",
+   "origin": "aethelgard-games/books/assets/sprites/ach_smith.webp"
+  },
+  {
+   "path": "achievements/ach_tycoon.webp",
+   "bytes": 27986,
+   "sha256": "13cdafa1a47f7f13ff87bf1f67bcbd4e4acac2a48291c7a44ab8d09bd9d6206a",
+   "origin": "aethelgard-games/books/assets/sprites/ach_tycoon.webp"
+  },
+  {
+   "path": "achievements/ach_warden.webp",
+   "bytes": 23718,
+   "sha256": "b18b5de283c182f5b3bdca971458addb2e93232143ed9d90a8ad75373ef9dbb3",
+   "origin": "aethelgard-games/books/assets/sprites/ach_warden.webp"
+  },
+  {
+   "path": "achievements/ach_wolf_slayer.webp",
+   "bytes": 25554,
+   "sha256": "f68eaadd0b11aea4fbccf8be7b84bf05a5d75c2e52989297786207cf3086f697",
+   "origin": "aethelgard-games/books/assets/sprites/ach_wolf_slayer.webp"
+  },
+  {
+   "path": "sprites/amethyst.webp",
+   "bytes": 17598,
+   "sha256": "f0be9428c25068b3ee7f104d3a003d9f1b693b25489f4e6ea1859bfb3113c9d7",
+   "origin": "aethelgard-games/books/assets/sprites/amethyst.webp"
+  },
+  {
+   "path": "sprites/antidote.webp",
+   "bytes": 12272,
+   "sha256": "4d9ff7239264c199e29754cd06c6c9d7e8cf8eccd881af70102fc547a0bba91a",
+   "origin": "aethelgard-games/books/assets/sprites/antidote.webp"
+  },
+  {
+   "path": "sprites/apprentice_staff.webp",
+   "bytes": 8092,
+   "sha256": "90978bca73ca97b019606782fd493733f3ebb72840869101c06949956c9ea53e",
+   "origin": "aethelgard-games/books/assets/sprites/apprentice_staff.webp"
+  },
+  {
+   "path": "sprites/arcane_amulet.webp",
+   "bytes": 13132,
+   "sha256": "cc44a6cdad1962c13a3203d5ff3d8c96e7b4cfe920c2fadc8b7adc1379ab9e80",
+   "origin": "aethelgard-games/books/assets/sprites/arcane_amulet.webp"
+  },
+  {
+   "path": "sprites/arcane_staff.webp",
+   "bytes": 9620,
+   "sha256": "f2a7013ec773d6d538197060d9b2e5be1d3c5cb1878dc55cf15a8a59ff78d956",
+   "origin": "aethelgard-games/books/assets/sprites/arcane_staff.webp"
+  },
+  {
+   "path": "sprites/archer.webp",
+   "bytes": 14794,
+   "sha256": "7698fc806cb10fd3fad37a4a6f47be9f5db374a7541b63435bd55d8e140035c7",
+   "origin": "aethelgard-games/books/assets/sprites/archer.webp"
+  },
+  {
+   "path": "sprites/artifact.webp",
+   "bytes": 32674,
+   "sha256": "37445808b078e7e1823bb6212a5ebd220e1c5ee0da2dffca97e64f03a1997ce1",
+   "origin": "aethelgard-games/books/assets/sprites/artifact.webp"
+  },
+  {
+   "path": "sprites/assassin.webp",
+   "bytes": 9334,
+   "sha256": "ca8d4d5e9403f427b6bd3d9a0bf8fb2e3fe72af62c42d68496952d5f25210bdf",
+   "origin": "aethelgard-games/books/assets/sprites/assassin.webp"
+  },
+  {
+   "path": "atlases/atlas-characters.webp",
+   "bytes": 686276,
+   "sha256": "3b16a4483417e7e8b99df259cb656416e60b2601eed3caea79f7e06803fbe41e",
+   "origin": "aethelgard-games/books/assets/sprites/atlas-characters.webp"
+  },
+  {
+   "path": "atlases/atlas-items.webp",
+   "bytes": 772686,
+   "sha256": "9660ecfad2a766983955479264670e92968cabc8735caebff2688afb25dc417d",
+   "origin": "aethelgard-games/books/assets/sprites/atlas-items.webp"
+  },
+  {
+   "path": "sprites/bandit.webp",
+   "bytes": 13240,
+   "sha256": "b8013e042ffca3985622f561faa11b5ee00738844d155050b5bb4862b48b053d",
+   "origin": "aethelgard-games/books/assets/sprites/bandit.webp"
+  },
+  {
+   "path": "sprites/bat.webp",
+   "bytes": 12208,
+   "sha256": "bb47955bcc5886befdb2bcafe59e86edf419405883530404b9046402c337830b",
+   "origin": "aethelgard-games/books/assets/sprites/bat.webp"
+  },
+  {
+   "path": "sprites/beastkin.webp",
+   "bytes": 16022,
+   "sha256": "16916d09e2ec21c15e84317944f8b0b9c2c65745a97878571e8b1e8f221b72be",
+   "origin": "aethelgard-games/books/assets/sprites/beastkin.webp"
+  },
+  {
+   "path": "sprites/berserker.webp",
+   "bytes": 24456,
+   "sha256": "db4db7cc0a8c68a33009a78863a19e0ba738cafed734ed46b11c0fbdcff9e005",
+   "origin": "aethelgard-games/books/assets/sprites/berserker.webp"
+  },
+  {
+   "path": "backgrounds/bg_ashford.webp",
+   "bytes": 126294,
+   "sha256": "3f536e3bccd57551e0bf01e757272b405c317129b181128fa0953512282da6af",
+   "origin": "aethelgard-games/books/assets/sprites/bg_ashford.webp"
+  },
+  {
+   "path": "backgrounds/bg_banditcamp.webp",
+   "bytes": 105188,
+   "sha256": "170cc0068726fca450bd17ceda793fa369912250be94f53cedd8d2c72d5406af",
+   "origin": "aethelgard-games/books/assets/sprites/bg_banditcamp.webp"
+  },
+  {
+   "path": "backgrounds/bg_blackhouse.webp",
+   "bytes": 99236,
+   "sha256": "8ae8ef11d7ead04ef1100efc148ac3527e748ce7a6e82c64d81b3c72c29e8164",
+   "origin": "aethelgard-games/books/assets/sprites/bg_blackhouse.webp"
+  },
+  {
+   "path": "backgrounds/bg_cave.webp",
+   "bytes": 77662,
+   "sha256": "1528216840e094d3d40c11e71c32c58cbe0b50e978837c74743d65067a8f6fe1",
+   "origin": "aethelgard-games/books/assets/sprites/bg_cave.webp"
+  },
+  {
+   "path": "backgrounds/bg_combat.webp",
+   "bytes": 73036,
+   "sha256": "73b46fcb839433671ddcef98b83b0342e25a783386001d5ac99e3c06960b9f33",
+   "origin": "aethelgard-games/books/assets/sprites/bg_combat.webp"
+  },
+  {
+   "path": "backgrounds/bg_cottage.webp",
+   "bytes": 96800,
+   "sha256": "f3016afbb1d5050a584cd3d5e2251257f9ff64e24e51a2ca7d6881faa320385f",
+   "origin": "aethelgard-games/books/assets/sprites/bg_cottage.webp"
+  },
+  {
+   "path": "backgrounds/bg_crossing.webp",
+   "bytes": 93598,
+   "sha256": "ceb66e765d66b06780621808de84ea8d5d21dc76421624aa1f6787f11e657d6b",
+   "origin": "aethelgard-games/books/assets/sprites/bg_crossing.webp"
+  },
+  {
+   "path": "backgrounds/bg_deep.webp",
+   "bytes": 139452,
+   "sha256": "8588e635fac0ae89dbc28aba076a27cc37cacb35c56e16c9075a926d99579d7f",
+   "origin": "aethelgard-games/books/assets/sprites/bg_deep.webp"
+  },
+  {
+   "path": "backgrounds/bg_depths.webp",
+   "bytes": 62392,
+   "sha256": "e93f49f73f2f0ebcc938703b3b8aef4f6dd5d60283ba8e87ee251caf704842ee",
+   "origin": "aethelgard-games/books/assets/sprites/bg_depths.webp"
+  },
+  {
+   "path": "backgrounds/bg_eastline.webp",
+   "bytes": 91080,
+   "sha256": "c433027e8e04ed85c7843c618473ba4de544fe98562d722b9c09066dd0b230bf",
+   "origin": "aethelgard-games/books/assets/sprites/bg_eastline.webp"
+  },
+  {
+   "path": "backgrounds/bg_field.webp",
+   "bytes": 95186,
+   "sha256": "c6d73975d046226ebc2ce7691dd34586050e19fa259cd824baf005164a26d86a",
+   "origin": "aethelgard-games/books/assets/sprites/bg_field.webp"
+  },
+  {
+   "path": "backgrounds/bg_hollow.webp",
+   "bytes": 86086,
+   "sha256": "cc07374c1b5b3392ede645666a238d2a7322b7f676f698292b06e90e3aad350d",
+   "origin": "aethelgard-games/books/assets/sprites/bg_hollow.webp"
+  },
+  {
+   "path": "backgrounds/bg_kestrel.webp",
+   "bytes": 114276,
+   "sha256": "f6ee37f2f6efe842b04535d69e2f4caa827a5021516b32534a86b85f58eb302f",
+   "origin": "aethelgard-games/books/assets/sprites/bg_kestrel.webp"
+  },
+  {
+   "path": "backgrounds/bg_mire.webp",
+   "bytes": 61472,
+   "sha256": "c61bd85d4b726235f1cf42634d429d258dc8e44a44095b24fcc86073e140535f",
+   "origin": "aethelgard-games/books/assets/sprites/bg_mire.webp"
+  },
+  {
+   "path": "backgrounds/bg_mountains.webp",
+   "bytes": 85230,
+   "sha256": "d9a690fc2d1247a28fb4f397047154ffe48428863d5e01e999216c496d034fc4",
+   "origin": "aethelgard-games/books/assets/sprites/bg_mountains.webp"
+  },
+  {
+   "path": "backgrounds/bg_oakhaven.webp",
+   "bytes": 112902,
+   "sha256": "b042e4bb2169b5857b0636cacaf495b974a0ba985be57de9d5dd3982a951f17f",
+   "origin": "aethelgard-games/books/assets/sprites/bg_oakhaven.webp"
+  },
+  {
+   "path": "backgrounds/bg_ruins.webp",
+   "bytes": 71524,
+   "sha256": "0a9a9faccf060b241d83330f460edb926eb9506c1431c9aa94733d0e4b341f78",
+   "origin": "aethelgard-games/books/assets/sprites/bg_ruins.webp"
+  },
+  {
+   "path": "backgrounds/bg_shrine.webp",
+   "bytes": 119466,
+   "sha256": "ebd22a1ec8c9f2d26ae87e6362f3d7fb4c1cde71c3cc2295eb5f67be2d477287",
+   "origin": "aethelgard-games/books/assets/sprites/bg_shrine.webp"
+  },
+  {
+   "path": "backgrounds/bg_temple.webp",
+   "bytes": 110738,
+   "sha256": "db2fc1a0ae53ab4575afca55802e30e4d4b243bb6165a19d635fa039f293e8c1",
+   "origin": "aethelgard-games/books/assets/sprites/bg_temple.webp"
+  },
+  {
+   "path": "backgrounds/bg_title.webp",
+   "bytes": 172242,
+   "sha256": "094ceb5d02e76f0b023ca0acef995e806ad5ca1b16421a6370bc363abbd280a2",
+   "origin": "aethelgard-games/books/assets/sprites/bg_title.webp"
+  },
+  {
+   "path": "backgrounds/bg_world.webp",
+   "bytes": 316358,
+   "sha256": "2ec0893e9d4cd73c37e6d2b7b163f4afef2a35da7f72870d87aacef8171cfcec",
+   "origin": "aethelgard-games/books/assets/sprites/bg_world.webp"
+  },
+  {
+   "path": "sprites/bld_barracks.webp",
+   "bytes": 27554,
+   "sha256": "867a39f7520da40e2af8909d0f148d16d5c0c8ea428eaf11ca0d641e90b9adeb",
+   "origin": "aethelgard-games/books/assets/sprites/bld_barracks.webp"
+  },
+  {
+   "path": "sprites/bld_farm.webp",
+   "bytes": 34848,
+   "sha256": "dc7bd154596a293e155ceebb977aa0dc54e8cbdddd8133c87a83020f48753283",
+   "origin": "aethelgard-games/books/assets/sprites/bld_farm.webp"
+  },
+  {
+   "path": "sprites/bld_market.webp",
+   "bytes": 29566,
+   "sha256": "8d02d0259cfeba79a03ba23fae80fe551cd5a19cb526976b4401a4372593fb5c",
+   "origin": "aethelgard-games/books/assets/sprites/bld_market.webp"
+  },
+  {
+   "path": "sprites/bld_mine.webp",
+   "bytes": 28494,
+   "sha256": "f4cabb49e8db845d5eaa784893dfa029d923037b6c95b326d4a345c06ba3a845",
+   "origin": "aethelgard-games/books/assets/sprites/bld_mine.webp"
+  },
+  {
+   "path": "sprites/bld_tavern.webp",
+   "bytes": 25966,
+   "sha256": "d9fff178e8f92b23ef1a40505f46e6241a8dc990eb0df165c7cd4496b28fa6a3",
+   "origin": "aethelgard-games/books/assets/sprites/bld_tavern.webp"
+  },
+  {
+   "path": "sprites/bld_temple.webp",
+   "bytes": 23210,
+   "sha256": "28933343343d0d42272d7845392e58659fd2cff9396c1ccdfed227d94725aab5",
+   "origin": "aethelgard-games/books/assets/sprites/bld_temple.webp"
+  },
+  {
+   "path": "sprites/bld_workshop.webp",
+   "bytes": 25772,
+   "sha256": "f6ddcbdc6e197b42f46f25b43f5f3c4026cb54f42d1c8124417f0cdf2069d6cb",
+   "origin": "aethelgard-games/books/assets/sprites/bld_workshop.webp"
+  },
+  {
+   "path": "sprites/boar.webp",
+   "bytes": 18186,
+   "sha256": "4f116abc42c952de47de79c2fbf4a0dadd51f41cde0806fbe8f15ac72cd030bb",
+   "origin": "aethelgard-games/books/assets/sprites/boar.webp"
+  },
+  {
+   "path": "sprites/bog_horror.webp",
+   "bytes": 30654,
+   "sha256": "0e14db38599eed1983a32872842de1198190dadb6253924cda1dbc0152886db9",
+   "origin": "aethelgard-games/books/assets/sprites/bog_horror.webp"
+  },
+  {
+   "path": "sprites/bryn.webp",
+   "bytes": 13534,
+   "sha256": "97a1347556695fb12177b728317c21302c2515f20db1b785d9b5bb7a95e417d0",
+   "origin": "aethelgard-games/books/assets/sprites/bryn.webp"
+  },
+  {
+   "path": "sprites/bryn_afraid.webp",
+   "bytes": 17518,
+   "sha256": "1db82db45b5a97870e8bc7e146c8eaed3ae1146ec3a8b6f8626e00d12e2c9dfd",
+   "origin": "aethelgard-games/books/assets/sprites/bryn_afraid.webp"
+  },
+  {
+   "path": "sprites/bryn_angry.webp",
+   "bytes": 18032,
+   "sha256": "255cb78ec3137058850bcb5ec63b5244d509a9a343931835ced49fe6cdd3f4d3",
+   "origin": "aethelgard-games/books/assets/sprites/bryn_angry.webp"
+  },
+  {
+   "path": "sprites/bryn_grieving.webp",
+   "bytes": 18628,
+   "sha256": "823d131067349c9131ff4f95d7219dee09d5590b0775da0c953b7addfa3de119",
+   "origin": "aethelgard-games/books/assets/sprites/bryn_grieving.webp"
+  },
+  {
+   "path": "sprites/bryn_neutral.webp",
+   "bytes": 16588,
+   "sha256": "29f46d805157f2ab59534f6842c17a427c63be56ab7e306e6f6e1e79213ace85",
+   "origin": "aethelgard-games/books/assets/sprites/bryn_neutral.webp"
+  },
+  {
+   "path": "sprites/bryn_resolute.webp",
+   "bytes": 16846,
+   "sha256": "a5744d187c6895cd1d3c626969fc7cc9fb901655497d429bfc80aba85ca508a9",
+   "origin": "aethelgard-games/books/assets/sprites/bryn_resolute.webp"
+  },
+  {
+   "path": "sprites/bryn_startled.webp",
+   "bytes": 16298,
+   "sha256": "d4c084c58b5caf5a2c259aa3aac2c341e40dd7b25616b1fb9062b403ba0a8ed1",
+   "origin": "aethelgard-games/books/assets/sprites/bryn_startled.webp"
+  },
+  {
+   "path": "sprites/bryn_warm.webp",
+   "bytes": 16956,
+   "sha256": "13ccd55535b86b7bc938620fdb25ed38194810cf79928281fad796631f738c3c",
+   "origin": "aethelgard-games/books/assets/sprites/bryn_warm.webp"
+  },
+  {
+   "path": "sprites/bryn_wounded.webp",
+   "bytes": 18724,
+   "sha256": "0ad46d4095f5b7641937df8c057aba8e5f492f55d492441493a4f9e74f02af94",
+   "origin": "aethelgard-games/books/assets/sprites/bryn_wounded.webp"
+  },
+  {
+   "path": "sprites/buckler.webp",
+   "bytes": 22648,
+   "sha256": "584aebfa48994ae8e8aa806ac71d552ab1821e79e406492e41ddc20c4d5d2da3",
+   "origin": "aethelgard-games/books/assets/sprites/buckler.webp"
+  },
+  {
+   "path": "sprites/cael_afraid.webp",
+   "bytes": 16650,
+   "sha256": "a181716c3a5980b11c12ab6d88f211c4c899ab794537a70a4456d633bf3ee556",
+   "origin": "aethelgard-games/books/assets/sprites/cael_afraid.webp"
+  },
+  {
+   "path": "sprites/cael_angry.webp",
+   "bytes": 15862,
+   "sha256": "413fdc966491fadd5b307944cc5d82388a466b69db7bc154ff9242d3a576e58c",
+   "origin": "aethelgard-games/books/assets/sprites/cael_angry.webp"
+  },
+  {
+   "path": "sprites/cael_grieving.webp",
+   "bytes": 16132,
+   "sha256": "18b9d7098f95db49f275b944fedb971b71cbc60532ca0851dabfe86d8365969d",
+   "origin": "aethelgard-games/books/assets/sprites/cael_grieving.webp"
+  },
+  {
+   "path": "sprites/cael_neutral.webp",
+   "bytes": 14588,
+   "sha256": "7184d3a67668e8dc009ab60037ed427a13a9b28e2a066da8ab4974128b70fcec",
+   "origin": "aethelgard-games/books/assets/sprites/cael_neutral.webp"
+  },
+  {
+   "path": "sprites/cael_resolute.webp",
+   "bytes": 16600,
+   "sha256": "08c3b60734526c42269560213a13ba782c409d7b5a6cf8e2ae3d0bdcc4106c76",
+   "origin": "aethelgard-games/books/assets/sprites/cael_resolute.webp"
+  },
+  {
+   "path": "sprites/cael_startled.webp",
+   "bytes": 15282,
+   "sha256": "836ff5483cf7aeab61d95526fc88b6e6d3dd86583238951e83b3dcc1139ec699",
+   "origin": "aethelgard-games/books/assets/sprites/cael_startled.webp"
+  },
+  {
+   "path": "sprites/cael_warm.webp",
+   "bytes": 14732,
+   "sha256": "99dba1f22c5b4cd0596e6f9b6314e2b5bc57497dad81dc9c6d97f0d2bf3c8aaf",
+   "origin": "aethelgard-games/books/assets/sprites/cael_warm.webp"
+  },
+  {
+   "path": "sprites/cael_wounded.webp",
+   "bytes": 15774,
+   "sha256": "ebb647563bae47f0dcb47ede246c389d296256bc02645967ffcd9b3266dc1709",
+   "origin": "aethelgard-games/books/assets/sprites/cael_wounded.webp"
+  },
+  {
+   "path": "sprites/circlet.webp",
+   "bytes": 16858,
+   "sha256": "32fc07ac656275d09f3dd9db092ecb2f743384937507d970a746f94df74d0860",
+   "origin": "aethelgard-games/books/assets/sprites/circlet.webp"
+  },
+  {
+   "path": "sprites/clothes.webp",
+   "bytes": 20926,
+   "sha256": "a99f7c705aca5405b2e4f9b120615766c677485b2766efb0bead716771338642",
+   "origin": "aethelgard-games/books/assets/sprites/clothes.webp"
+  },
+  {
+   "path": "sprites/corin_afraid.webp",
+   "bytes": 18706,
+   "sha256": "99879780ca2ffaa81816201e97493d9078784e4ac4e27f8dccdad4286db44352",
+   "origin": "aethelgard-games/books/assets/sprites/corin_afraid.webp"
+  },
+  {
+   "path": "sprites/corin_angry.webp",
+   "bytes": 19388,
+   "sha256": "8e83856f881163a440e46ee92dc5020e3011ceecbd6ddf884774f7074bfc4b01",
+   "origin": "aethelgard-games/books/assets/sprites/corin_angry.webp"
+  },
+  {
+   "path": "sprites/corin_grieving.webp",
+   "bytes": 19994,
+   "sha256": "5fe39988ac692d00bd19b03a70fc253b5a061271addbf8227db33c82ed3a1500",
+   "origin": "aethelgard-games/books/assets/sprites/corin_grieving.webp"
+  },
+  {
+   "path": "sprites/corin_neutral.webp",
+   "bytes": 17820,
+   "sha256": "7c2479c30b70c2752a9f47a06a1de475eb18301be6743dba078d09fe6a374ebd",
+   "origin": "aethelgard-games/books/assets/sprites/corin_neutral.webp"
+  },
+  {
+   "path": "sprites/corin_resolute.webp",
+   "bytes": 18666,
+   "sha256": "3c7393666e8907b7645641c9771ea293d37b2424382cdc3f8de9bde3e662098b",
+   "origin": "aethelgard-games/books/assets/sprites/corin_resolute.webp"
+  },
+  {
+   "path": "sprites/corin_startled.webp",
+   "bytes": 18210,
+   "sha256": "fc2c325c38de8d7f7b5c13aa93bcf0ffdbfa4fb49b7b8a5f21e2324a699d3012",
+   "origin": "aethelgard-games/books/assets/sprites/corin_startled.webp"
+  },
+  {
+   "path": "sprites/corin_warm.webp",
+   "bytes": 17612,
+   "sha256": "aadce7dd328c1bc2ba082b4426f49f3b6f037acb78a9c87eaac38b98620b55bc",
+   "origin": "aethelgard-games/books/assets/sprites/corin_warm.webp"
+  },
+  {
+   "path": "sprites/corin_wounded.webp",
+   "bytes": 19764,
+   "sha256": "f1a8caa504a4cc4545f72be4bb950a1539d22da92d0861b0e22caf1422e2fa83",
+   "origin": "aethelgard-games/books/assets/sprites/corin_wounded.webp"
+  },
+  {
+   "path": "sprites/coven.webp",
+   "bytes": 19878,
+   "sha256": "bda53d667acba9ffe6d73ff352b90fe65ffc53ed688ee125945d6d43922cce61",
+   "origin": "aethelgard-games/books/assets/sprites/coven.webp"
+  },
+  {
+   "path": "sprites/dagger.webp",
+   "bytes": 11212,
+   "sha256": "2206c97494795b1e98a3abee8766325ece5a2a5451f7e8db97eabe9c55891ff0",
+   "origin": "aethelgard-games/books/assets/sprites/dagger.webp"
+  },
+  {
+   "path": "sprites/dagger2.webp",
+   "bytes": 9142,
+   "sha256": "cbd42e1e97c1e8fa32e8eee52990e103855193ab78f3e1debe280920d9c48976",
+   "origin": "aethelgard-games/books/assets/sprites/dagger2.webp"
+  },
+  {
+   "path": "sprites/dane.webp",
+   "bytes": 25160,
+   "sha256": "fa9bb47157fd3c1255028d56c3dae880b05c9dc2d6ab6640cd4a77afde2aac5f",
+   "origin": "aethelgard-games/books/assets/sprites/dane.webp"
+  },
+  {
+   "path": "sprites/defender.webp",
+   "bytes": 23484,
+   "sha256": "44fa3f38e1cd3ac91dec2670dded99ea589baed43929be4a3c55e72fb404758a",
+   "origin": "aethelgard-games/books/assets/sprites/defender.webp"
+  },
+  {
+   "path": "sprites/diamond.webp",
+   "bytes": 18424,
+   "sha256": "d8f19476a7506d2e4811f7e7810ced1a2cd652238358b8e95980a665dd993a70",
+   "origin": "aethelgard-games/books/assets/sprites/diamond.webp"
+  },
+  {
+   "path": "sprites/dragonfang.webp",
+   "bytes": 10776,
+   "sha256": "42aee7849a52798d88e00241b7022806efce2d8418e878a60220158cab9eea86",
+   "origin": "aethelgard-games/books/assets/sprites/dragonfang.webp"
+  },
+  {
+   "path": "sprites/dragonscale.webp",
+   "bytes": 18136,
+   "sha256": "8863912ffbbf69fb1d019474c3652f83a1dc3acce57ca99672b9b647b6a65e09",
+   "origin": "aethelgard-games/books/assets/sprites/dragonscale.webp"
+  },
+  {
+   "path": "sprites/duelist.webp",
+   "bytes": 16656,
+   "sha256": "53313169a961f34a60fbfb3f7dee92adaa56c451b1e45e6c825d93384d1826be",
+   "origin": "aethelgard-games/books/assets/sprites/duelist.webp"
+  },
+  {
+   "path": "sprites/dwarf.webp",
+   "bytes": 23870,
+   "sha256": "b545ab6156f9f73212d11b6c9544475ba4e759ee39f63d02cf07ad6fa77d326d",
+   "origin": "aethelgard-games/books/assets/sprites/dwarf.webp"
+  },
+  {
+   "path": "sprites/elf.webp",
+   "bytes": 15432,
+   "sha256": "ee9efd84ecd989b27e3c8edcc261fb95ae92e334dee68e56f1bfa6b71e8fa393",
+   "origin": "aethelgard-games/books/assets/sprites/elf.webp"
+  },
+  {
+   "path": "sprites/elixir.webp",
+   "bytes": 14870,
+   "sha256": "887f7a03f8f8f60251cf2f4b3a17593cfa2a2bf80467f3c057be3e81f884f24d",
+   "origin": "aethelgard-games/books/assets/sprites/elixir.webp"
+  },
+  {
+   "path": "sprites/emerald.webp",
+   "bytes": 16206,
+   "sha256": "7b44428345008dc6cdea2eab1390474529a1a1d5c733d3d0da240807e020c32b",
+   "origin": "aethelgard-games/books/assets/sprites/emerald.webp"
+  },
+  {
+   "path": "sprites/ether.webp",
+   "bytes": 16592,
+   "sha256": "2bcaedc105a694c8996a069494f6af777c02f431c39b20b2e6bc42a5e361868e",
+   "origin": "aethelgard-games/books/assets/sprites/ether.webp"
+  },
+  {
+   "path": "sprites/fish.webp",
+   "bytes": 13802,
+   "sha256": "d3dd81a9b46e68c1c6fd01e85a228aaa9c99c152d893123984bd58514ad7316a",
+   "origin": "aethelgard-games/books/assets/sprites/fish.webp"
+  },
+  {
+   "path": "sprites/food.webp",
+   "bytes": 19804,
+   "sha256": "c08bc3a5d2b1700bba096879e1b073d1cb78059888aa651ca8dc1b7d0b762ad8",
+   "origin": "aethelgard-games/books/assets/sprites/food.webp"
+  },
+  {
+   "path": "sprites/ghoul.webp",
+   "bytes": 16322,
+   "sha256": "e33d526685a976b042efc2c4cf5fc6bb0a2bbd7b741c64cc82e3ca8eaf2536f3",
+   "origin": "aethelgard-games/books/assets/sprites/ghoul.webp"
+  },
+  {
+   "path": "sprites/goblin.webp",
+   "bytes": 18312,
+   "sha256": "7c24fe119bc1f8bca1024f7a7b50778069ee947be7f2a7d4396a9b15fed59ca2",
+   "origin": "aethelgard-games/books/assets/sprites/goblin.webp"
+  },
+  {
+   "path": "sprites/golem.webp",
+   "bytes": 28302,
+   "sha256": "5d8e6fa66942740a33eaeed2d4e7bafc8077670f1d5c53a1c4f999bf6305102f",
+   "origin": "aethelgard-games/books/assets/sprites/golem.webp"
+  },
+  {
+   "path": "sprites/guardian_amulet.webp",
+   "bytes": 15606,
+   "sha256": "69f3436e9d4d206a8c1d66f4750c6378d0edcfdaf78449e0f5d1d1e425c26585",
+   "origin": "aethelgard-games/books/assets/sprites/guardian_amulet.webp"
+  },
+  {
+   "path": "sprites/halfling.webp",
+   "bytes": 16186,
+   "sha256": "fd4cc61b0a743daeaa4dba603892a61870cecd86cce35089c3c9252a4d7beffe",
+   "origin": "aethelgard-games/books/assets/sprites/halfling.webp"
+  },
+  {
+   "path": "sprites/hand_axe.webp",
+   "bytes": 12076,
+   "sha256": "21a93bfdc82a0bff5430bf9284ec884b1103adaba7eebd8b6392238f2c8dd6fe",
+   "origin": "aethelgard-games/books/assets/sprites/hand_axe.webp"
+  },
+  {
+   "path": "sprites/harpy.webp",
+   "bytes": 12028,
+   "sha256": "1a77eeeeb1b88f445cb879e0145e17dfcce15b1c9734a15b05ecf4e034cb6a79",
+   "origin": "aethelgard-games/books/assets/sprites/harpy.webp"
+  },
+  {
+   "path": "sprites/herb.webp",
+   "bytes": 22406,
+   "sha256": "b98a89bf7be223c815eb241d4815d7acda5eb56bbf2099bb6b535261b2a45f16",
+   "origin": "aethelgard-games/books/assets/sprites/herb.webp"
+  },
+  {
+   "path": "sprites/hood.webp",
+   "bytes": 10088,
+   "sha256": "389e0e62e337c122ad91ac2964cbfbc724fdebffb4955e99dbeb74348323723b",
+   "origin": "aethelgard-games/books/assets/sprites/hood.webp"
+  },
+  {
+   "path": "sprites/human.webp",
+   "bytes": 11590,
+   "sha256": "31871ca489c7b0fe39fd66b4f533672d6f229ff381c9656f14bd72e0ff0ea2c6",
+   "origin": "aethelgard-games/books/assets/sprites/human.webp"
+  },
+  {
+   "path": "sprites/hunting_bow.webp",
+   "bytes": 9888,
+   "sha256": "9792700daa13bb8ca4546c68f6a43c50f006f3763326cc95a1cfa50582b37cc9",
+   "origin": "aethelgard-games/books/assets/sprites/hunting_bow.webp"
+  },
+  {
+   "path": "sprites/ilsa.webp",
+   "bytes": 20828,
+   "sha256": "91ec8dbd6a5e7a513b632f3d5e880f165b5df1fec6cc4872c6268fa94e588240",
+   "origin": "aethelgard-games/books/assets/sprites/ilsa.webp"
+  },
+  {
+   "path": "sprites/iron.webp",
+   "bytes": 21604,
+   "sha256": "1197aa5010067647ca930bb5c60b80b64607691cee5f5be542bf415766f0f2d1",
+   "origin": "aethelgard-games/books/assets/sprites/iron.webp"
+  },
+  {
+   "path": "sprites/iron_helm.webp",
+   "bytes": 13760,
+   "sha256": "40553a234f623125f5f3b356d3ee219a3f04f46c00c843ed64e032790a732eb3",
+   "origin": "aethelgard-games/books/assets/sprites/iron_helm.webp"
+  },
+  {
+   "path": "sprites/iron_plate.webp",
+   "bytes": 33320,
+   "sha256": "2f7f0f03ab3af66b23cae3836d4d159b0495ff9705cffdc3c43b39926ca81394",
+   "origin": "aethelgard-games/books/assets/sprites/iron_plate.webp"
+  },
+  {
+   "path": "sprites/iven.webp",
+   "bytes": 19874,
+   "sha256": "4dc787fa23c98e81989d61448396dad1e327290d196aeb8975c99bea571e67a1",
+   "origin": "aethelgard-games/books/assets/sprites/iven.webp"
+  },
+  {
+   "path": "sprites/katana.webp",
+   "bytes": 13542,
+   "sha256": "de2e09ea00c62273915a5bf313d4c3ad70fd931db98b8aa823e3cfc7b0760a43",
+   "origin": "aethelgard-games/books/assets/sprites/katana.webp"
+  },
+  {
+   "path": "sprites/leather.webp",
+   "bytes": 15374,
+   "sha256": "ff19efe04f6b4ac50afd288e441e0d25bfe1b1284efeead877fcd515ff13290f",
+   "origin": "aethelgard-games/books/assets/sprites/leather.webp"
+  },
+  {
+   "path": "sprites/leather_armor.webp",
+   "bytes": 17092,
+   "sha256": "13337aeb47685bf313a215b9839d4f973e922518bf1bb7fdeb310ebcb6b730c0",
+   "origin": "aethelgard-games/books/assets/sprites/leather_armor.webp"
+  },
+  {
+   "path": "sprites/loc_banditcamp.webp",
+   "bytes": 5652,
+   "sha256": "cf90987ed97d92bce83dc428fe7f282a4262e38cf0c0ff0fdb062d92620c6eac",
+   "origin": "aethelgard-games/books/assets/sprites/loc_banditcamp.webp"
+  },
+  {
+   "path": "sprites/loc_cave.webp",
+   "bytes": 4920,
+   "sha256": "f04d0c6736dfd088d481cbf10aaad33d61892b5a0294b59c05bf2d4893fce7ca",
+   "origin": "aethelgard-games/books/assets/sprites/loc_cave.webp"
+  },
+  {
+   "path": "sprites/loc_depths.webp",
+   "bytes": 3708,
+   "sha256": "2e2435ed2b0ad2091f0bd1b754d1bc0604c90b882674f4e37ac71462f92f9e91",
+   "origin": "aethelgard-games/books/assets/sprites/loc_depths.webp"
+  },
+  {
+   "path": "sprites/loc_mire.webp",
+   "bytes": 3456,
+   "sha256": "52ac2912c9855333f47d19d97973b84b8b15e7f07c714bee7bcc5359636ed223",
+   "origin": "aethelgard-games/books/assets/sprites/loc_mire.webp"
+  },
+  {
+   "path": "sprites/loc_mountains.webp",
+   "bytes": 4524,
+   "sha256": "4c4b38e757c8bd73b3bd07676028ba563dce8fb4df47ed89189a79b0db6a2866",
+   "origin": "aethelgard-games/books/assets/sprites/loc_mountains.webp"
+  },
+  {
+   "path": "sprites/loc_oakhaven.webp",
+   "bytes": 5804,
+   "sha256": "0eefe189eacd7d4719d5ffd28e088d4e97bc01ced7e9b72db78b5c8d763aa303",
+   "origin": "aethelgard-games/books/assets/sprites/loc_oakhaven.webp"
+  },
+  {
+   "path": "sprites/loc_ruins.webp",
+   "bytes": 4464,
+   "sha256": "eb447e01c7f1615fc1ca937d2652a37dda2ed7bc5214a5e82f4658f2b41b999f",
+   "origin": "aethelgard-games/books/assets/sprites/loc_ruins.webp"
+  },
+  {
+   "path": "sprites/loc_temple.webp",
+   "bytes": 5726,
+   "sha256": "4709ad94e0e7a89601a35f292beef423d0316284d68f1f8867641af0ba121f35",
+   "origin": "aethelgard-games/books/assets/sprites/loc_temple.webp"
+  },
+  {
+   "path": "sprites/lockpick.webp",
+   "bytes": 16650,
+   "sha256": "549cafd1a3caa196e20120de30a60d089c847d01a33d450e3cfa020e0f2f64e7",
+   "origin": "aethelgard-games/books/assets/sprites/lockpick.webp"
+  },
+  {
+   "path": "sprites/mace.webp",
+   "bytes": 10520,
+   "sha256": "fd393651375dc9016632812e36424fdcba4949085ed956f119164b318c93d2ec",
+   "origin": "aethelgard-games/books/assets/sprites/mace.webp"
+  },
+  {
+   "path": "sprites/maeve_afraid.webp",
+   "bytes": 23988,
+   "sha256": "cc3ea382762262f0a47ba3041185b249d40fefe176c7f1fc570c4ab5a3dece1e",
+   "origin": "aethelgard-games/books/assets/sprites/maeve_afraid.webp"
+  },
+  {
+   "path": "sprites/maeve_angry.webp",
+   "bytes": 26764,
+   "sha256": "e20e84337d443a69f1b48232a69702dcd929d3a7159e96b9e11915b3f6ae8c39",
+   "origin": "aethelgard-games/books/assets/sprites/maeve_angry.webp"
+  },
+  {
+   "path": "sprites/maeve_grieving.webp",
+   "bytes": 25734,
+   "sha256": "c18022f622d9204c02f3c7a5a46eb6a9e096a2036ca95fc944517b65104be019",
+   "origin": "aethelgard-games/books/assets/sprites/maeve_grieving.webp"
+  },
+  {
+   "path": "sprites/maeve_neutral.webp",
+   "bytes": 24346,
+   "sha256": "12596682882fc5ba86c32b237e2513032cf4e89049ff95ed8e500c5b66c9cece",
+   "origin": "aethelgard-games/books/assets/sprites/maeve_neutral.webp"
+  },
+  {
+   "path": "sprites/maeve_resolute.webp",
+   "bytes": 25354,
+   "sha256": "9ae2527261aa9c2b8bfa487d195ed3fc1fde7b3e4a941db6c4a4501a932ab72f",
+   "origin": "aethelgard-games/books/assets/sprites/maeve_resolute.webp"
+  },
+  {
+   "path": "sprites/maeve_startled.webp",
+   "bytes": 23784,
+   "sha256": "811aecd08f6611d71e442f745217fe86c1059dad65bfc77478d350b788dadaa6",
+   "origin": "aethelgard-games/books/assets/sprites/maeve_startled.webp"
+  },
+  {
+   "path": "sprites/maeve_warm.webp",
+   "bytes": 25546,
+   "sha256": "63d1534a28797978abe1cad770ff64b4c45569d1cfe819e3a512acde95613e77",
+   "origin": "aethelgard-games/books/assets/sprites/maeve_warm.webp"
+  },
+  {
+   "path": "sprites/maeve_wounded.webp",
+   "bytes": 32244,
+   "sha256": "90814108edd9a61cec7da52b261463513d37ecec3a021853dbfbd96504db1a10",
+   "origin": "aethelgard-games/books/assets/sprites/maeve_wounded.webp"
+  },
+  {
+   "path": "sprites/mage.webp",
+   "bytes": 17958,
+   "sha256": "40d20af4d317d236c916c8266b8c07f4c565004348b0ffe0107c93a64637ab9e",
+   "origin": "aethelgard-games/books/assets/sprites/mage.webp"
+  },
+  {
+   "path": "sprites/marek.webp",
+   "bytes": 23430,
+   "sha256": "366d7a5528768a8341e9d583ce245348cc53d49aa4902cdd0fff096e8aa155eb",
+   "origin": "aethelgard-games/books/assets/sprites/marek.webp"
+  },
+  {
+   "path": "sprites/marta.webp",
+   "bytes": 19020,
+   "sha256": "ff6de7600a3c32e60eac68ce0445cc050bb5cb194626b79eda85d2a6ed75e368",
+   "origin": "aethelgard-games/books/assets/sprites/marta.webp"
+  },
+  {
+   "path": "sprites/meal.webp",
+   "bytes": 17398,
+   "sha256": "b61a62296bb16270c8ba31df20251e15e6e4ece7f0bea7d2850a528df6af08c0",
+   "origin": "aethelgard-games/books/assets/sprites/meal.webp"
+  },
+  {
+   "path": "sprites/mordecai.webp",
+   "bytes": 19152,
+   "sha256": "a015c02a46d748430ca1438c15bf2a078d2cfd6d47661820857e4362fbe2abd2",
+   "origin": "aethelgard-games/books/assets/sprites/mordecai.webp"
+  },
+  {
+   "path": "sprites/nessa.webp",
+   "bytes": 19298,
+   "sha256": "b587bf9c7557678aa8445c3fda4043624bd3408a9bcd5a53a0c83f4c519d3840",
+   "origin": "aethelgard-games/books/assets/sprites/nessa.webp"
+  },
+  {
+   "path": "sprites/ogre.webp",
+   "bytes": 23488,
+   "sha256": "5fe22e10e4e340a6a044937c524ddeb00523ff4c0c374bca50295857304909ce",
+   "origin": "aethelgard-games/books/assets/sprites/ogre.webp"
+  },
+  {
+   "path": "sprites/onyx.webp",
+   "bytes": 8746,
+   "sha256": "d1bfadeb694abefd4aa9dd5f75de4683a327ef6be82498e79a87379a7161c02d",
+   "origin": "aethelgard-games/books/assets/sprites/onyx.webp"
+  },
+  {
+   "path": "sprites/orc.webp",
+   "bytes": 23388,
+   "sha256": "d94f13066bf150ba4c86c3fdb7800ec0a516fdd06f0a2322f332533757b12855",
+   "origin": "aethelgard-games/books/assets/sprites/orc.webp"
+  },
+  {
+   "path": "sprites/ore.webp",
+   "bytes": 23978,
+   "sha256": "8b8ebdacd1692723c8ea50fe2883ce976f0e73cc88db56e659df0895afa132b9",
+   "origin": "aethelgard-games/books/assets/sprites/ore.webp"
+  },
+  {
+   "path": "sprites/osric.webp",
+   "bytes": 22532,
+   "sha256": "0ff02723d628d20f7c23494e2bbe599577f284c4e1a487cbedb0b1a108f9e46a",
+   "origin": "aethelgard-games/books/assets/sprites/osric.webp"
+  },
+  {
+   "path": "sprites/petra.webp",
+   "bytes": 17040,
+   "sha256": "6c3bee6470d8743e178a1256fe5e4c9fb9d83541834156d50a8342a6969cec2a",
+   "origin": "aethelgard-games/books/assets/sprites/petra.webp"
+  },
+  {
+   "path": "sprites/pip.webp",
+   "bytes": 21278,
+   "sha256": "c81b63c25f4be3c5f067bd7fbfab8343c1f37622074cc360c6d45284e3ea325b",
+   "origin": "aethelgard-games/books/assets/sprites/pip.webp"
+  },
+  {
+   "path": "sprites/plated_boots.webp",
+   "bytes": 11014,
+   "sha256": "7f65906a262a2c78b5391f4adc792a8f9467adde69917cd34b22b4b7cabac8a2",
+   "origin": "aethelgard-games/books/assets/sprites/plated_boots.webp"
+  },
+  {
+   "path": "points-of-interest/poi_banditcamp_bandits.webp",
+   "bytes": 19970,
+   "sha256": "bb1cc7e44bd0ed3b470ebd4c0d038c440ff3e5aadcfab545e66fda75f888e807",
+   "origin": "aethelgard-games/books/assets/sprites/poi_banditcamp_bandits.webp"
+  },
+  {
+   "path": "points-of-interest/poi_banditcamp_mage.webp",
+   "bytes": 33310,
+   "sha256": "859dc1291455dd8ca6a613adbc7466e11ddd1c6f660d9965fd481aa7ff486f6b",
+   "origin": "aethelgard-games/books/assets/sprites/poi_banditcamp_mage.webp"
+  },
+  {
+   "path": "points-of-interest/poi_banditcamp_warlord.webp",
+   "bytes": 28072,
+   "sha256": "c986aab963cbf7fa047fdbb4059d60ea1f0660453882d27243c1b9e0ab6c0e67",
+   "origin": "aethelgard-games/books/assets/sprites/poi_banditcamp_warlord.webp"
+  },
+  {
+   "path": "points-of-interest/poi_cave_descend.webp",
+   "bytes": 27366,
+   "sha256": "ccd1477bfb9d065c845625a84b80f4b70973425f632a30a2aada6290872c8345",
+   "origin": "aethelgard-games/books/assets/sprites/poi_cave_descend.webp"
+  },
+  {
+   "path": "points-of-interest/poi_cave_leave.webp",
+   "bytes": 14226,
+   "sha256": "f4d0d10f04dcedba8e9938c7c7c92c321839eef3dd10890302961f4aaae9f10f",
+   "origin": "aethelgard-games/books/assets/sprites/poi_cave_leave.webp"
+  },
+  {
+   "path": "points-of-interest/poi_depths_descend.webp",
+   "bytes": 24838,
+   "sha256": "6ea56514716e116a2e69ace7f8e5cdf4429296f4830f346586681030ec1be1da",
+   "origin": "aethelgard-games/books/assets/sprites/poi_depths_descend.webp"
+  },
+  {
+   "path": "points-of-interest/poi_depths_leave.webp",
+   "bytes": 23814,
+   "sha256": "acb5d975cfe11ffd54aed052de2a6cd66de0f3c1bd302cc37be99c6ecb89a3b2",
+   "origin": "aethelgard-games/books/assets/sprites/poi_depths_leave.webp"
+  },
+  {
+   "path": "points-of-interest/poi_depths_retreat.webp",
+   "bytes": 21294,
+   "sha256": "c13f1027808bca64b7d44d2ff3a77fa510806d9f9281c780982f907d0f7e8b8f",
+   "origin": "aethelgard-games/books/assets/sprites/poi_depths_retreat.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mire_bog.webp",
+   "bytes": 14022,
+   "sha256": "d032cea98dcf7f3ba37fd4d18ec7a77b94deeb1e60d1aeefa1b551bb6c615762",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mire_bog.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mire_fish.webp",
+   "bytes": 31580,
+   "sha256": "f8dd486954e756cfdbee0c62199e77fb527b2bfd81fb3f3addc346e0d03f039a",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mire_fish.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mire_forage.webp",
+   "bytes": 23030,
+   "sha256": "b060ad0bebb9c2e28a8cd39e65f898b6cbb91237518ddc0f91163809b9ed3489",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mire_forage.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mire_goblin.webp",
+   "bytes": 13934,
+   "sha256": "285ff2e10315be30669bc719e68e9e648c9a54c58b93aa25f7c42b4cd391ccf0",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mire_goblin.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mire_wolf.webp",
+   "bytes": 16748,
+   "sha256": "45b78c7a3e62ccf91614d22962e5e193626b7ffea751d392c7883f68f2a6ba27",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mire_wolf.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mire_wood.webp",
+   "bytes": 22646,
+   "sha256": "14ac2b850a8d1b80bd37b708dba9567209d5064470aa00436a53c0df2e70eb5a",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mire_wood.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mountains_bandits.webp",
+   "bytes": 22622,
+   "sha256": "5350f433e92b5c41cbedee03c2b967db652ebf91d1b14fad1c5d63f46536c445",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mountains_bandits.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mountains_harpy.webp",
+   "bytes": 28460,
+   "sha256": "43a912605f32553ed36d8c8457d231848470b79ba00cbc1c2168807c3f6730c2",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mountains_harpy.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mountains_mine.webp",
+   "bytes": 29566,
+   "sha256": "86cd725fcfed1161acaedb929676ded3baa8168f4eb134363dbcfd0e85457386",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mountains_mine.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mountains_ogres.webp",
+   "bytes": 26112,
+   "sha256": "cbc093bf5ce261adb7a95dda33c6005b18687899c1f626c21373f0a1c4afc900",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mountains_ogres.webp"
+  },
+  {
+   "path": "points-of-interest/poi_mountains_prospect.webp",
+   "bytes": 25540,
+   "sha256": "0277488641bdda5497bc1099a5a950a2cd0e75d8ba2fbe47e8866cca532a8fa2",
+   "origin": "aethelgard-games/books/assets/sprites/poi_mountains_prospect.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_arena.webp",
+   "bytes": 21976,
+   "sha256": "44cdd532a79f468fd13c42a4c39fbc50d11cddcbadbed13e13c17e9bdd04001f",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_arena.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_board.webp",
+   "bytes": 9646,
+   "sha256": "eb5f8f77d231f1746de7b4a6bcf5d7eeb1b49234c4db8f813a0da5ed7d081ebe",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_board.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_dice.webp",
+   "bytes": 16504,
+   "sha256": "eecf9edb3fb37fe9fd178c233b08ab057a58117f6e87b985fb31ee4b09afad8d",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_dice.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_farm.webp",
+   "bytes": 9688,
+   "sha256": "4f92456d551674831d8d72258e5da61b0341dd58474234ed429173e3dfbc536e",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_farm.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_forge.webp",
+   "bytes": 23354,
+   "sha256": "72723153ff75717ec7e12007fab3671415ec5afb7bfcb8c377525c15e276b9a1",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_forge.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_gate.webp",
+   "bytes": 24350,
+   "sha256": "3aec1b5c62e2b3e3100db9843a2c38b2b7b9b9e6a9db4b939bdbd68192460ea2",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_gate.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_inn.webp",
+   "bytes": 20882,
+   "sha256": "f0040bf360b60dc0d1ab814ee9be1be9b62f94758228bd3fa57aefc79498b818",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_inn.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_kitchen.webp",
+   "bytes": 11286,
+   "sha256": "de5453dad2f6c8ae57148232666cc962421a0002bef43aa51b47af94f29ee0ee",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_kitchen.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_market.webp",
+   "bytes": 24612,
+   "sha256": "d89a65f9d7a3ecb24a7c6e21adb01a8b0e252f82ab87b16803713ba1a4e02b8e",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_market.webp"
+  },
+  {
+   "path": "points-of-interest/poi_oakhaven_tavern.webp",
+   "bytes": 19132,
+   "sha256": "bb5088667123402556256624018abb4bbccdaf51c98ecb0b357ae099231bbfef",
+   "origin": "aethelgard-games/books/assets/sprites/poi_oakhaven_tavern.webp"
+  },
+  {
+   "path": "points-of-interest/poi_ruins_golem.webp",
+   "bytes": 28206,
+   "sha256": "298b58a86fdff191ddff93f483550e7c28ba9d9388459bb4b0c7807c81eda8a9",
+   "origin": "aethelgard-games/books/assets/sprites/poi_ruins_golem.webp"
+  },
+  {
+   "path": "points-of-interest/poi_ruins_spiders.webp",
+   "bytes": 21000,
+   "sha256": "b3cd90a9f9ac3a62d4ccc6164b2910f717492987bc277a873ef83235b425ecc1",
+   "origin": "aethelgard-games/books/assets/sprites/poi_ruins_spiders.webp"
+  },
+  {
+   "path": "points-of-interest/poi_ruins_warden.webp",
+   "bytes": 23976,
+   "sha256": "47ca20a1958c93231213fc3f49a08492ed530ac70bcdc8b019ff8a9e1180a49d",
+   "origin": "aethelgard-games/books/assets/sprites/poi_ruins_warden.webp"
+  },
+  {
+   "path": "points-of-interest/poi_ruins_wraith.webp",
+   "bytes": 33884,
+   "sha256": "c5f9af2a5293be1cf96413f8584dc9f9d32afb49fd972cb7b2c34b5423466479",
+   "origin": "aethelgard-games/books/assets/sprites/poi_ruins_wraith.webp"
+  },
+  {
+   "path": "points-of-interest/poi_temple_leave.webp",
+   "bytes": 24882,
+   "sha256": "02078b4a3cf74fc2e0e5167ffedcabd75919e6c667c016ccf44051e859d61404",
+   "origin": "aethelgard-games/books/assets/sprites/poi_temple_leave.webp"
+  },
+  {
+   "path": "points-of-interest/poi_temple_pray.webp",
+   "bytes": 20842,
+   "sha256": "cbe0f8eb05a4154246a0b824dc934909757c292220374785efa671c48cb52f16",
+   "origin": "aethelgard-games/books/assets/sprites/poi_temple_pray.webp"
+  },
+  {
+   "path": "sprites/potion.webp",
+   "bytes": 14476,
+   "sha256": "8601e784243ebf6f7ba04dfd0d442dcadf9173bf745eb40f1a9ec75a8af3a58b",
+   "origin": "aethelgard-games/books/assets/sprites/potion.webp"
+  },
+  {
+   "path": "sprites/rat.webp",
+   "bytes": 18270,
+   "sha256": "49a2c32b30c2be0b16096d85e19c42be7d6f2e4c298d1c2eea1bc6fefc800ad4",
+   "origin": "aethelgard-games/books/assets/sprites/rat.webp"
+  },
+  {
+   "path": "sprites/relic.webp",
+   "bytes": 24520,
+   "sha256": "7b2474110f8f89519f9b033b6a2dad4ea8f5462316d4f7b65efd930c4f0c1ce6",
+   "origin": "aethelgard-games/books/assets/sprites/relic.webp"
+  },
+  {
+   "path": "sprites/revenant.webp",
+   "bytes": 18954,
+   "sha256": "6bee9fea8703162efd0fe76a734eef441f5ccb3cb56331620177ba108d4ed646",
+   "origin": "aethelgard-games/books/assets/sprites/revenant.webp"
+  },
+  {
+   "path": "sprites/robe.webp",
+   "bytes": 14442,
+   "sha256": "0cb80f69c44f48ce5a564519a4fd82fefa777849106ca49bfba5aaf7bdb313f5",
+   "origin": "aethelgard-games/books/assets/sprites/robe.webp"
+  },
+  {
+   "path": "sprites/rogue_mage.webp",
+   "bytes": 26804,
+   "sha256": "93d06018b5f311f29707ebc3a1bea10ce718c4fdf218a39009c67fb52b5affb5",
+   "origin": "aethelgard-games/books/assets/sprites/rogue_mage.webp"
+  },
+  {
+   "path": "sprites/ruby.webp",
+   "bytes": 14776,
+   "sha256": "f727544525fc0104a38b731e1543cd55aa5f514d868e8809706a62e341a667ca",
+   "origin": "aethelgard-games/books/assets/sprites/ruby.webp"
+  },
+  {
+   "path": "sprites/ruby_ring.webp",
+   "bytes": 24748,
+   "sha256": "bd479d78dcccdc2ef96a3060d97234f58620f42969777c055ba393111e0ec7c0",
+   "origin": "aethelgard-games/books/assets/sprites/ruby_ring.webp"
+  },
+  {
+   "path": "sprites/runic_blade.webp",
+   "bytes": 13392,
+   "sha256": "bd1154224fabee778966e9dcfa35e8e689498a5930bc1058afdf1d85b7107325",
+   "origin": "aethelgard-games/books/assets/sprites/runic_blade.webp"
+  },
+  {
+   "path": "sprites/sapphire.webp",
+   "bytes": 14578,
+   "sha256": "78b2ab488458df0463b37ac125c11e24a3e252cbd56192de03b032f95caae03f",
+   "origin": "aethelgard-games/books/assets/sprites/sapphire.webp"
+  },
+  {
+   "path": "sprites/sera.webp",
+   "bytes": 22366,
+   "sha256": "c91dd3a40fe1405e77b684e693b48de3eae1cdf0123a861f54e3e21c22121233",
+   "origin": "aethelgard-games/books/assets/sprites/sera.webp"
+  },
+  {
+   "path": "sprites/set_arcane.webp",
+   "bytes": 31090,
+   "sha256": "d68784f2dbaf5e30b562722447778002a29503e2a86b7a338fba8f8274784b23",
+   "origin": "aethelgard-games/books/assets/sprites/set_arcane.webp"
+  },
+  {
+   "path": "sprites/set_dragon.webp",
+   "bytes": 30602,
+   "sha256": "ccbc4f03999f7d6876eefabbc827c966c7eb56fe597da71dc43753f85e6f03b8",
+   "origin": "aethelgard-games/books/assets/sprites/set_dragon.webp"
+  },
+  {
+   "path": "sprites/set_duelist.webp",
+   "bytes": 26572,
+   "sha256": "c02fa72b586b216a9dd893ec3e9398cfa4c064dcf1ed4772f13bd35d35ba59bd",
+   "origin": "aethelgard-games/books/assets/sprites/set_duelist.webp"
+  },
+  {
+   "path": "sprites/set_ironclad.webp",
+   "bytes": 27424,
+   "sha256": "43d7e873bb8c994ff5174a825710ee4bd1b31479c67f4b6e9a3145d50d5a238e",
+   "origin": "aethelgard-games/books/assets/sprites/set_ironclad.webp"
+  },
+  {
+   "path": "sprites/set_shadow.webp",
+   "bytes": 24774,
+   "sha256": "ac06ef08ffab86e56327acc8a4d5bc135c122c93ea3ca67e9a889b9db62c0c52",
+   "origin": "aethelgard-games/books/assets/sprites/set_shadow.webp"
+  },
+  {
+   "path": "sprites/signet.webp",
+   "bytes": 23298,
+   "sha256": "ebf6e357aef35e85c9a07b551c0bb413b1d092d1a5a622a9c84359967cb941f1",
+   "origin": "aethelgard-games/books/assets/sprites/signet.webp"
+  },
+  {
+   "path": "sprites/sister_maeve.webp",
+   "bytes": 19780,
+   "sha256": "992cb9847ae754720fa2ba330dc200498a1a9b0614da634938cfaceef5dd97d8",
+   "origin": "aethelgard-games/books/assets/sprites/sister_maeve.webp"
+  },
+  {
+   "path": "skills/skill_aimed_shot.webp",
+   "bytes": 22118,
+   "sha256": "7e4554f52c9699c50b59393c1039ad37f316b86790e1c3623971f5be73b5e937",
+   "origin": "aethelgard-games/books/assets/sprites/skill_aimed_shot.webp"
+  },
+  {
+   "path": "skills/skill_arcane_ward.webp",
+   "bytes": 25094,
+   "sha256": "4a566d4f4ef5618fbcc77e55bd61b00dbb71fa34f4a665e2e5ce3b2e6e880895",
+   "origin": "aethelgard-games/books/assets/sprites/skill_arcane_ward.webp"
+  },
+  {
+   "path": "skills/skill_backstab.webp",
+   "bytes": 24382,
+   "sha256": "b806d6f1027a58400bd153f652e44e074bc7a6eb64e3b25220e213ed435d6724",
+   "origin": "aethelgard-games/books/assets/sprites/skill_backstab.webp"
+  },
+  {
+   "path": "skills/skill_blade_dance.webp",
+   "bytes": 37538,
+   "sha256": "d5aefb851af341f8d22d843d7e622f620a032efca5e0807703893479f32bee2a",
+   "origin": "aethelgard-games/books/assets/sprites/skill_blade_dance.webp"
+  },
+  {
+   "path": "skills/skill_bloodlust.webp",
+   "bytes": 28936,
+   "sha256": "0b2e85509363a14277eebb13299c14f21ddbb55dbdefcbec1e91317393480041",
+   "origin": "aethelgard-games/books/assets/sprites/skill_bloodlust.webp"
+  },
+  {
+   "path": "skills/skill_bulwark.webp",
+   "bytes": 28882,
+   "sha256": "7d89e472338b32136c9cc8868703e644bd4b36985a6a69c3d688b83f1535d3c0",
+   "origin": "aethelgard-games/books/assets/sprites/skill_bulwark.webp"
+  },
+  {
+   "path": "skills/skill_fireball.webp",
+   "bytes": 27998,
+   "sha256": "2496b1f15f3125759264f21fccd5399781eac2a4c4f4d9ae5713d09f7cef342f",
+   "origin": "aethelgard-games/books/assets/sprites/skill_fireball.webp"
+  },
+  {
+   "path": "skills/skill_focus_stance.webp",
+   "bytes": 27752,
+   "sha256": "a5257f3778bff23e34dfe62d9518dc77956ea9f692021bbffd0b213e4bf3b359",
+   "origin": "aethelgard-games/books/assets/sprites/skill_focus_stance.webp"
+  },
+  {
+   "path": "skills/skill_frenzy.webp",
+   "bytes": 32884,
+   "sha256": "1bb901009db74a4b8245a997e679ba0a24f2da24b061722f7ffddb74a4ee15ae",
+   "origin": "aethelgard-games/books/assets/sprites/skill_frenzy.webp"
+  },
+  {
+   "path": "skills/skill_frost_nova.webp",
+   "bytes": 39234,
+   "sha256": "e2ce6cf4654ac6c22395753c018372b6c721a86f3ac0f11ad16ad33a79e512f9",
+   "origin": "aethelgard-games/books/assets/sprites/skill_frost_nova.webp"
+  },
+  {
+   "path": "skills/skill_mend.webp",
+   "bytes": 33760,
+   "sha256": "e01a241154b24676fdd319cddc31265041a1df228adc392be05e2628293efa1f",
+   "origin": "aethelgard-games/books/assets/sprites/skill_mend.webp"
+  },
+  {
+   "path": "skills/skill_multishot.webp",
+   "bytes": 26094,
+   "sha256": "d4c2e89b60371cbf5db358f0f9097f1a8daa323d5c2fbc82fa5bbd3597a9ed5c",
+   "origin": "aethelgard-games/books/assets/sprites/skill_multishot.webp"
+  },
+  {
+   "path": "skills/skill_parry.webp",
+   "bytes": 31430,
+   "sha256": "85cbfdb7047241a79b45b61b03ca098a2cc2a8e129acbc30d3061212c78b721d",
+   "origin": "aethelgard-games/books/assets/sprites/skill_parry.webp"
+  },
+  {
+   "path": "skills/skill_pinning_shot.webp",
+   "bytes": 25760,
+   "sha256": "7948ea92af234ef245db1abb749f306decc4ba8bd1fbf8f9066caa8a688aa591",
+   "origin": "aethelgard-games/books/assets/sprites/skill_pinning_shot.webp"
+  },
+  {
+   "path": "skills/skill_poison_blade.webp",
+   "bytes": 23278,
+   "sha256": "b6189c8c263362848e80119f9e90d0cd6f31e5297edca19f21927c829e7e594d",
+   "origin": "aethelgard-games/books/assets/sprites/skill_poison_blade.webp"
+  },
+  {
+   "path": "skills/skill_power_strike.webp",
+   "bytes": 29470,
+   "sha256": "569135a46249b7160c1865140a499e80947a11882519163412405ab4c86cebaa",
+   "origin": "aethelgard-games/books/assets/sprites/skill_power_strike.webp"
+  },
+  {
+   "path": "skills/skill_reckless_swing.webp",
+   "bytes": 32142,
+   "sha256": "8bbc061162c97c27bbf2b1bf63be9ca8cffb85b3fd88f4780069e32589ec8ce4",
+   "origin": "aethelgard-games/books/assets/sprites/skill_reckless_swing.webp"
+  },
+  {
+   "path": "skills/skill_rend.webp",
+   "bytes": 26594,
+   "sha256": "8c8a6c073d64db5490ea6f12c69e9ab2a666b55f2d1181016cd9c22485becb2f",
+   "origin": "aethelgard-games/books/assets/sprites/skill_rend.webp"
+  },
+  {
+   "path": "skills/skill_riposte.webp",
+   "bytes": 27040,
+   "sha256": "d89c40f4e05b49b735b6a3fb895296d982e281e13374f399b826de70b20e36b7",
+   "origin": "aethelgard-games/books/assets/sprites/skill_riposte.webp"
+  },
+  {
+   "path": "skills/skill_shield_bash.webp",
+   "bytes": 33022,
+   "sha256": "c06dea0875f96b43bfabc493c94cc8efb0875144c7746ed930d6552889a4e74f",
+   "origin": "aethelgard-games/books/assets/sprites/skill_shield_bash.webp"
+  },
+  {
+   "path": "skills/skill_shield_wall.webp",
+   "bytes": 21582,
+   "sha256": "7728885678641243f2791444f6d4129a87af5a8539cad7c96f49fd1b75026028",
+   "origin": "aethelgard-games/books/assets/sprites/skill_shield_wall.webp"
+  },
+  {
+   "path": "skills/skill_smoke_bomb.webp",
+   "bytes": 19802,
+   "sha256": "5b28016ef75eb8a68cd2f971a6026e63ca71e2a3249f8abdb7c1ef866c85df63",
+   "origin": "aethelgard-games/books/assets/sprites/skill_smoke_bomb.webp"
+  },
+  {
+   "path": "skills/skill_taunt.webp",
+   "bytes": 26228,
+   "sha256": "2e65e2a2afb17dae56eec3d6b66287515dd7309764ee267c3f3b14a245dddd62",
+   "origin": "aethelgard-games/books/assets/sprites/skill_taunt.webp"
+  },
+  {
+   "path": "skills/skill_twin_strike.webp",
+   "bytes": 37264,
+   "sha256": "befe0d1201fba71b7224dc943a69209a240432d5739e6f5a74a7f06646b7d379",
+   "origin": "aethelgard-games/books/assets/sprites/skill_twin_strike.webp"
+  },
+  {
+   "path": "skills/skill_whirlwind.webp",
+   "bytes": 39702,
+   "sha256": "b7a8955a6b0ed44644a68c705a085bc2a87dd040aaf71cf9d093284fb522b9d4",
+   "origin": "aethelgard-games/books/assets/sprites/skill_whirlwind.webp"
+  },
+  {
+   "path": "sprites/spell_tome.webp",
+   "bytes": 21482,
+   "sha256": "2fb4f068276d51780a88901600d3c664925efeea7d63d1bb2b23a23bf358f003",
+   "origin": "aethelgard-games/books/assets/sprites/spell_tome.webp"
+  },
+  {
+   "path": "sprites/spider.webp",
+   "bytes": 18258,
+   "sha256": "946e5fbbd81a7139e2eaf8cacb83325200199db7fc78fdb46fcc778f117b3a4b",
+   "origin": "aethelgard-games/books/assets/sprites/spider.webp"
+  },
+  {
+   "path": "sprites/spider_queen.webp",
+   "bytes": 24292,
+   "sha256": "c53e2abae029709f935d6e94929e7158a655a5ac47196a16659ec11343db6e41",
+   "origin": "aethelgard-games/books/assets/sprites/spider_queen.webp"
+  },
+  {
+   "path": "status-effects/status_bleed.webp",
+   "bytes": 12568,
+   "sha256": "04e14cef3f45213979c05f4a176cbc68e247f7b2dbb4d0d6156b288c681c1860",
+   "origin": "aethelgard-games/books/assets/sprites/status_bleed.webp"
+  },
+  {
+   "path": "status-effects/status_burn.webp",
+   "bytes": 21884,
+   "sha256": "1ed30278974fa273ac2277df7265a442502a98f9ff7eb5b4f485f1ca4ed95ac5",
+   "origin": "aethelgard-games/books/assets/sprites/status_burn.webp"
+  },
+  {
+   "path": "status-effects/status_focus.webp",
+   "bytes": 21448,
+   "sha256": "53e73ab64acba4d221ea3f38b0f57e104dd16a8a9694777e72251061ac03d3a9",
+   "origin": "aethelgard-games/books/assets/sprites/status_focus.webp"
+  },
+  {
+   "path": "status-effects/status_mark.webp",
+   "bytes": 26268,
+   "sha256": "f744890a66932f601228bc4e3c475b7830a8ece2d4f6b77099a3eecf5cef38b4",
+   "origin": "aethelgard-games/books/assets/sprites/status_mark.webp"
+  },
+  {
+   "path": "status-effects/status_poison.webp",
+   "bytes": 26052,
+   "sha256": "dd8db2f421710c441c8e3eb09a0a198744a36f3ad295596a1b907e1b1d454134",
+   "origin": "aethelgard-games/books/assets/sprites/status_poison.webp"
+  },
+  {
+   "path": "status-effects/status_rage.webp",
+   "bytes": 25196,
+   "sha256": "39b4a77db2ff1d4f6e2b5a8db3e999f9983e37913bc8653eea25fbf056f9d9c3",
+   "origin": "aethelgard-games/books/assets/sprites/status_rage.webp"
+  },
+  {
+   "path": "status-effects/status_regen.webp",
+   "bytes": 30660,
+   "sha256": "fac6fa6e7f12f726f48a588ba06d3a360f4a1fae669f8568a3f128dc9027b153",
+   "origin": "aethelgard-games/books/assets/sprites/status_regen.webp"
+  },
+  {
+   "path": "status-effects/status_shield.webp",
+   "bytes": 25814,
+   "sha256": "8dc4ac05f0de7fa87a67fdd9ccd5c222cb42a230c59a628b4ba4e9d082448bae",
+   "origin": "aethelgard-games/books/assets/sprites/status_shield.webp"
+  },
+  {
+   "path": "status-effects/status_stun.webp",
+   "bytes": 28694,
+   "sha256": "6eb44f3fbd2cfc1c56a4968454cf1ef9216c689497d61170282656cfaddc75a6",
+   "origin": "aethelgard-games/books/assets/sprites/status_stun.webp"
+  },
+  {
+   "path": "status-effects/status_weaken.webp",
+   "bytes": 21914,
+   "sha256": "8062508ea32a93276865e874a9f9a71e8108a1d87dcfce408cc062e1d3c124e5",
+   "origin": "aethelgard-games/books/assets/sprites/status_weaken.webp"
+  },
+  {
+   "path": "sprites/steel_sword.webp",
+   "bytes": 8496,
+   "sha256": "afe0297d917d2cafda89ab6b8c8b80bb829a701a842dc533f838d72ca9d63a84",
+   "origin": "aethelgard-games/books/assets/sprites/steel_sword.webp"
+  },
+  {
+   "path": "sprites/swift_boots.webp",
+   "bytes": 22838,
+   "sha256": "5f35397381568147e775fd6ef807833bc4043c883e5b0ff856ced5dff0c7689f",
+   "origin": "aethelgard-games/books/assets/sprites/swift_boots.webp"
+  },
+  {
+   "path": "sprites/swordmaster.webp",
+   "bytes": 18986,
+   "sha256": "58eefd3421b49e9bf20a680fbc4e26a2127c7a978dd7bf4ff1b141b24237a172",
+   "origin": "aethelgard-games/books/assets/sprites/swordmaster.webp"
+  },
+  {
+   "path": "sprites/sylva.webp",
+   "bytes": 11906,
+   "sha256": "2e467f9ccedafff5efc7afdf65abc94d25ccc01d0e2230dc5593c559228135c9",
+   "origin": "aethelgard-games/books/assets/sprites/sylva.webp"
+  },
+  {
+   "path": "sprites/tam.webp",
+   "bytes": 17270,
+   "sha256": "94ab53ada83b43b99db2254a61cf5d27d585a2e49ef2b8d72d13051c9e0c5ee3",
+   "origin": "aethelgard-games/books/assets/sprites/tam.webp"
+  },
+  {
+   "path": "sprites/thief.webp",
+   "bytes": 16448,
+   "sha256": "efc1bc1a1f5bad96587c4d5b2b77e107f267c3e6a158c5a20b2733dccf3c5d8a",
+   "origin": "aethelgard-games/books/assets/sprites/thief.webp"
+  },
+  {
+   "path": "sprites/tiefling.webp",
+   "bytes": 15790,
+   "sha256": "8bd04a209bdd2670d13313e09c661e4b0f173c6e3895938692674f3c4ddd7f79",
+   "origin": "aethelgard-games/books/assets/sprites/tiefling.webp"
+  },
+  {
+   "path": "sprites/topaz.webp",
+   "bytes": 15576,
+   "sha256": "ed045e5409332eb2ad827cefb0df6a0406f4e126c0890a0f6e0a26858e397c4d",
+   "origin": "aethelgard-games/books/assets/sprites/topaz.webp"
+  },
+  {
+   "path": "sprites/tower_shield.webp",
+   "bytes": 15770,
+   "sha256": "32bb278e1efcdf27d6e755dd8693837f6617f3c2e8b3f81264800939a3b4d414",
+   "origin": "aethelgard-games/books/assets/sprites/tower_shield.webp"
+  },
+  {
+   "path": "sprites/twin_dagger.webp",
+   "bytes": 15744,
+   "sha256": "7a800bd4366d258347af481a965a85244fcc76e950e53dfd3e2f29c643301148",
+   "origin": "aethelgard-games/books/assets/sprites/twin_dagger.webp"
+  },
+  {
+   "path": "sprites/warden.webp",
+   "bytes": 20018,
+   "sha256": "e2f4387581e0372a847beb4ab387248cf76a84adf0dfc0cd66e602b8a4ce3563",
+   "origin": "aethelgard-games/books/assets/sprites/warden.webp"
+  },
+  {
+   "path": "sprites/warlord.webp",
+   "bytes": 26082,
+   "sha256": "84f70b90655c194601761fa6eb5f999ba26f3bccf5ca6f04138ee4610136e253",
+   "origin": "aethelgard-games/books/assets/sprites/warlord.webp"
+  },
+  {
+   "path": "sprites/warrior.webp",
+   "bytes": 15818,
+   "sha256": "d6393cce45dd7a38b32d88fd74a1e1549a0407bcefcb305470abb12ec8d45cb9",
+   "origin": "aethelgard-games/books/assets/sprites/warrior.webp"
+  },
+  {
+   "path": "sprites/wolf.webp",
+   "bytes": 19258,
+   "sha256": "9dce673d777e0a5ca5321af9873bb93efa0f7acc119a4f2feafd3392c89699f5",
+   "origin": "aethelgard-games/books/assets/sprites/wolf.webp"
+  },
+  {
+   "path": "sprites/wood.webp",
+   "bytes": 19916,
+   "sha256": "f85921c05f43263888b94047fb42ecde038cbd3d6e94a21f5f4336d5cf585b00",
+   "origin": "aethelgard-games/books/assets/sprites/wood.webp"
+  },
+  {
+   "path": "sprites/wraith.webp",
+   "bytes": 11090,
+   "sha256": "d92ac902b1cfdc58b437a5b647de0ac74cfbd26ed43b1e4e4c5d1830e1139649",
+   "origin": "aethelgard-games/books/assets/sprites/wraith.webp"
+  },
+  {
+   "path": "sprites/wyvern.webp",
+   "bytes": 12304,
+   "sha256": "d4a3ee583bf6d577b6081cbc1b58054b832e40d586b36162751565bc51c3641c",
+   "origin": "aethelgard-games/books/assets/sprites/wyvern.webp"
+  }
+ ]
+}
