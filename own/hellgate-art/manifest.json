@@ -1,0 +1,92 @@
+{
+ "slug": "hellgate-art",
+ "source_repo": "https://github.com/drsamonline/Hellgate",
+ "file_count": 14,
+ "total_bytes": 570061,
+ "files": [
+  {
+   "path": "arena.webp",
+   "bytes": 80152,
+   "sha256": "0fa75bfce355d4306a1ea8b363628014aa877fe16fe075d75e0b5af603e2ff41",
+   "origin": "Hellgate/assets/arena.webp"
+  },
+  {
+   "path": "boss.webp",
+   "bytes": 39312,
+   "sha256": "f3e5ed87c1c2f5eea0f0c363506a9bbe97a09eb377b180eaad14313419136b52",
+   "origin": "Hellgate/assets/boss.webp"
+  },
+  {
+   "path": "class.webp",
+   "bytes": 18014,
+   "sha256": "f0d1483886e2f0cd50f853ce9685a578be800c74b878b289b81ab89b4d11a776",
+   "origin": "Hellgate/assets/class.webp"
+  },
+  {
+   "path": "combat.webp",
+   "bytes": 91016,
+   "sha256": "7f1f103e9f5e3b3ef3c159d5a9b8f40ae82ade018a6389d2814ff427cf431e0c",
+   "origin": "Hellgate/assets/combat.webp"
+  },
+  {
+   "path": "exit.webp",
+   "bytes": 56972,
+   "sha256": "0a9ffb00eb6d2423aba2b74a74deda1044ec564d5aa0c9911e5d35e966ee5e98",
+   "origin": "Hellgate/assets/exit.webp"
+  },
+  {
+   "path": "grove.webp",
+   "bytes": 63248,
+   "sha256": "bc83d8270a3e972d5a46e55bb43157d585ed0a002a05305005dd48ed64c5b025",
+   "origin": "Hellgate/assets/grove.webp"
+  },
+  {
+   "path": "intro.webp",
+   "bytes": 15524,
+   "sha256": "a175def219fa542e9143fcde6faba36cc30e60d1a134da400191852379b1e39b",
+   "origin": "Hellgate/assets/intro.webp"
+  },
+  {
+   "path": "map.webp",
+   "bytes": 13896,
+   "sha256": "27ddd0e88959ae85ba7fb6313ab02d67ee590cf168fa8bf089c9174514ea283f",
+   "origin": "Hellgate/assets/map.webp"
+  },
+  {
+   "path": "mobile.webp",
+   "bytes": 56538,
+   "sha256": "74cd5a760d5b35b32131d25bdef3c88caacca5586b8a93b14fd6cbf1bd02db5e",
+   "origin": "Hellgate/assets/mobile.webp"
+  },
+  {
+   "path": "rocket.webp",
+   "bytes": 92512,
+   "sha256": "c0a96f59b3f29e9422f7d303a643775ea289138043857e8cd1c1aea37a8af6cc",
+   "origin": "Hellgate/assets/rocket.webp"
+  },
+  {
+   "path": "status.webp",
+   "bytes": 14710,
+   "sha256": "621f41a4c89156a613dcc5d3e616a52fb1c63be3cb0245d139f58165c74bcda8",
+   "origin": "Hellgate/assets/status.webp"
+  },
+  {
+   "path": "title.webp",
+   "bytes": 18498,
+   "sha256": "e6b2072f912e9c3c7feeb12ad848bf54e191b137ae4128b5529212c7e7892adc",
+   "origin": "Hellgate/assets/title.webp"
+  },
+  {
+   "path": "banner.svg",
+   "bytes": 3177,
+   "sha256": "761e6ccbc068fbe9585bb1067503ebd9c065275c66b3a3a7fe4eea7558491530",
+   "origin": "Hellgate/assets/banner.svg"
+  },
+  {
+   "path": "map.svg",
+   "bytes": 6492,
+   "sha256": "71a5b562be2abc17479bf0c42df627de376861e4032f9b635403662a6b0e8540",
+   "origin": "Hellgate/assets/map.svg"
+  }
+ ]
+}
