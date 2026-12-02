@@ -1,0 +1,324 @@
+{
+ "slug": "quaternius-animals",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "drive-download-20261202T091226Z-1-001",
+ "file_count": 63,
+ "total_bytes": 129090652,
+ "files": [
+  {
+   "path": "License.txt",
+   "bytes": 364,
+   "sha256": "83d8959f9fc56353ed571fbe2dc52e4bcd64508e2399501cd45ac2ce3df0bf8c"
+  },
+  {
+   "path": "Preview.jpg",
+   "bytes": 408998,
+   "sha256": "316a03d52e15a2b0ba4906074ad0c1e4ecd59fb0b92b63f07108bc81138a6d8a"
+  },
+  {
+   "path": "Preview.mp4",
+   "bytes": 18458498,
+   "sha256": "e24f6459023722e38652b1d7946e1fd5343bd62d12d374b41f92cf2458086655"
+  },
+  {
+   "path": "Blends/Alpaca.blend",
+   "bytes": 2561952,
+   "sha256": "e7bab173ef68b9aecf15933a481ea07b2cbbe3452ed8c3d919ccb4a95ba84aec"
+  },
+  {
+   "path": "Blends/Bull.blend",
+   "bytes": 2531860,
+   "sha256": "6cd6cb9db2ff50cc32af34c4138613b92f1132d14476322cd23dd1f4347605fd"
+  },
+  {
+   "path": "Blends/Cow.blend",
+   "bytes": 2532300,
+   "sha256": "b91db3c3957780a56ed9386633942cf25d149ea8b8b0cc2d8b03fae7ff4bc982"
+  },
+  {
+   "path": "Blends/Deer.blend",
+   "bytes": 2603644,
+   "sha256": "e0561b31230bb10434fdaf1755a140dcffce80f1d1e36d5d674f922976d801a4"
+  },
+  {
+   "path": "Blends/Donkey.blend",
+   "bytes": 2858844,
+   "sha256": "e0b2e675219e6d7af2904594d048214490fd85b900b0281e2e55ff353b771066"
+  },
+  {
+   "path": "Blends/Fox.blend",
+   "bytes": 2585572,
+   "sha256": "14bb38cd76fb6554a4ecbac9e972d54708f49c07f95c00f958143d48f64ca009"
+  },
+  {
+   "path": "Blends/Horse.blend",
+   "bytes": 2850084,
+   "sha256": "56cb97026a6f4dbd9024e94cc58784e94e635042e4686b4c2344bf1eba715e01"
+  },
+  {
+   "path": "Blends/Horse_White.blend",
+   "bytes": 2850040,
+   "sha256": "2d85c7199ffba64f65222cf3f8979e2ae52bb798d368ea9efb4a7a71f55bc6f2"
+  },
+  {
+   "path": "Blends/Husky.blend",
+   "bytes": 2509344,
+   "sha256": "c3214271cbce42ecf0f2abf1bf9b66c3a2ddb36ba9d5d02293583320502b40db"
+  },
+  {
+   "path": "Blends/ShibaInu.blend",
+   "bytes": 2366516,
+   "sha256": "2da1c35ed46f532b8a7f1d7e92a4efc016cefb50e8c794e2969a048b16c5c44d"
+  },
+  {
+   "path": "Blends/Stag.blend",
+   "bytes": 2315696,
+   "sha256": "09cc635a05452d149baadd285ee1ea2cfe5ea1e7e0a6067f2ea147e612c50c3c"
+  },
+  {
+   "path": "Blends/Wolf.blend",
+   "bytes": 2571200,
+   "sha256": "fe31c3829dd2a8b9dfedb2e5cb656939a1d525ebd535a62434d2d25a4399cb9e"
+  },
+  {
+   "path": "FBX/Alpaca.fbx",
+   "bytes": 3412412,
+   "sha256": "0292f5199a6c3586263b2a7481e16a4766de7b86ba2e900ad645d5bda2725c10"
+  },
+  {
+   "path": "FBX/Bull.fbx",
+   "bytes": 3000860,
+   "sha256": "9c34d1156fbb376c7624ddc268186affdb064ea26b889fafad6e047df01bfb0a"
+  },
+  {
+   "path": "FBX/Cow.fbx",
+   "bytes": 3001836,
+   "sha256": "097ba8d23692d901a9f821d569de579032aeb43b9e52d89e73d0999387337d74"
+  },
+  {
+   "path": "FBX/Deer.fbx",
+   "bytes": 3410172,
+   "sha256": "b79f07ac3fd702ab98f5d1b606168618a318f10f57028aaaefd420c468be2618"
+  },
+  {
+   "path": "FBX/Donkey.fbx",
+   "bytes": 3765724,
+   "sha256": "bb507c0eaf5ba401b210da3e6329d559e89156e23389315dd15b184281fd4734"
+  },
+  {
+   "path": "FBX/Fox.fbx",
+   "bytes": 3498828,
+   "sha256": "24da24dbd2800be0b268ade50429fb7d815423a92a9a39178a4fc460d7b832de"
+  },
+  {
+   "path": "FBX/Horse.fbx",
+   "bytes": 3768844,
+   "sha256": "babb40391b8c3e217be2bb9c1f7c4d21910e943c28840363509dde7e88b54cba"
+  },
+  {
+   "path": "FBX/Horse_White.fbx",
+   "bytes": 3767324,
+   "sha256": "86ffa68f845c6b3744c7b7c3d3f9af630a90e1fd7b7e506b60ebc837552bbec9"
+  },
+  {
+   "path": "FBX/Husky.fbx",
+   "bytes": 3357628,
+   "sha256": "2fd68780ebd69e138303fd38a430f6b8a87f6aafd29770339c95ce15f52d7321"
+  },
+  {
+   "path": "FBX/ShibaInu.fbx",
+   "bytes": 3152172,
+   "sha256": "293200761fb96194ebc1e5bc816e344c244a6ae95e2757761fddac85be763a22"
+  },
+  {
+   "path": "FBX/Stag.fbx",
+   "bytes": 2915660,
+   "sha256": "76c4d6ed1fbefae722631c3b324c9152a0ad3f0fda4063212aa599fe2af84889"
+  },
+  {
+   "path": "FBX/Wolf.fbx",
+   "bytes": 3501740,
+   "sha256": "91d5c31678fa291571f82abb029fde5c14fdd5932a1569c3afaa5e9602bebf94"
+  },
+  {
+   "path": "glTF/Alpaca.gltf",
+   "bytes": 1435679,
+   "sha256": "5009bfa756c7b7af5e02263d47a6d9088cadaada2240b41b4e87f31327b0e063"
+  },
+  {
+   "path": "glTF/Bull.gltf",
+   "bytes": 3110158,
+   "sha256": "535da2992eb125d517725159a2eddeb520b72595bcb3021985fc43d2c84bff76"
+  },
+  {
+   "path": "glTF/Cow.gltf",
+   "bytes": 3114187,
+   "sha256": "b04af067688d9fadf1395b4456dbf3117c2f760fb49e704ee5c8b6391fc8adb5"
+  },
+  {
+   "path": "glTF/Deer.gltf",
+   "bytes": 3288813,
+   "sha256": "b8afd0647e7a74332ce802c8326dfefe1a2b76da67ab925a631aaddb5ae9bdd4"
+  },
+  {
+   "path": "glTF/Donkey.gltf",
+   "bytes": 3564269,
+   "sha256": "4cbb2eb7d057789c945b6445d99d0c73b76c0caf7ac9b37ce88a04ca718be2ff"
+  },
+  {
+   "path": "glTF/Fox.gltf",
+   "bytes": 3163174,
+   "sha256": "2f36e3c9c75ecddda85c5f9944e98ee1e88e7c679a546534aff1cea8ecde64c7"
+  },
+  {
+   "path": "glTF/Horse.gltf",
+   "bytes": 3610082,
+   "sha256": "3deb61550dff1d2786d04b6e8559d63ad3907d6ab606ba28ce0af074ed96341b"
+  },
+  {
+   "path": "glTF/Horse_White.gltf",
+   "bytes": 3607730,
+   "sha256": "f137ee67bd565244f7441f35b5594a597588cda8b60ab109e2041cf13c58e1dd"
+  },
+  {
+   "path": "glTF/Husky.gltf",
+   "bytes": 3059335,
+   "sha256": "0cfd85ddfcc5c07caf1bdeb296b21017b0da4c8558a92086daf4a172e0bf8d97"
+  },
+  {
+   "path": "glTF/ShibaInu.gltf",
+   "bytes": 2894445,
+   "sha256": "3236979b94a840eb72d9ce091b1361da327a96f5ce068e666680297480f30f6b"
+  },
+  {
+   "path": "glTF/Stag.gltf",
+   "bytes": 3224724,
+   "sha256": "170b964909d16d1ab4d428b1d714f25016913d32481acd9c3d62923192583be6"
+  },
+  {
+   "path": "glTF/Wolf.gltf",
+   "bytes": 3175890,
+   "sha256": "cc02e9d128b5715f352ee8bea086f97a35f1d875d240de99b0f9f2775c37d415"
+  },
+  {
+   "path": "OBJ/Alpaca.mtl",
+   "bytes": 1321,
+   "sha256": "89c960eea6880c60bf2505e47a3c603742dd1944bdff0fc5116f522d457c3b0e"
+  },
+  {
+   "path": "OBJ/Alpaca.obj",
+   "bytes": 96630,
+   "sha256": "b3d6b9ec82e7f1b418bfaab3a3eb05b4c32eb5e4c9ab7da7510a66ad6df0fc5d"
+  },
+  {
+   "path": "OBJ/Bull.mtl",
+   "bytes": 1313,
+   "sha256": "eb0a04da5563c152330df8bd3a4a3b922df9ea61fef7c3f5d8f7d33b7c55a5f7"
+  },
+  {
+   "path": "OBJ/Bull.obj",
+   "bytes": 115868,
+   "sha256": "4ccd517b83db421c0d1702556ec031a6e43bed8bd189e3930799f4c582791676"
+  },
+  {
+   "path": "OBJ/Cow.mtl",
+   "bytes": 1312,
+   "sha256": "472ad0c20c69fed54a62064ccaa9adfb693b196bde86b029516614d17a141402"
+  },
+  {
+   "path": "OBJ/Cow.obj",
+   "bytes": 117535,
+   "sha256": "1eb2872c41fe3b16bdae1b21b77851d18418549e4ab26e35b69bdf64ab8a5f0f"
+  },
+  {
+   "path": "OBJ/Deer.mtl",
+   "bytes": 1322,
+   "sha256": "78b7164c042c24dbd58e0a6f4b3597c9573537f7d47c236d0d506c2c36a2a5e7"
+  },
+  {
+   "path": "OBJ/Deer.obj",
+   "bytes": 98994,
+   "sha256": "b6711fceea6cd16f7b04d9fcaedc61849dbdd32b90fe015d3e90005b2c725bec"
+  },
+  {
+   "path": "OBJ/Donkey.mtl",
+   "bytes": 1495,
+   "sha256": "643f9fe7e7ae608eda6cb76f410834ab131929ce362274c3f2f72145fce163f9"
+  },
+  {
+   "path": "OBJ/Donkey.obj",
+   "bytes": 93777,
+   "sha256": "4be214fec3f80f9ad39b961b5cd91857dbc59596c9773323e042e3aebdf159aa"
+  },
+  {
+   "path": "OBJ/Fox.mtl",
+   "bytes": 944,
+   "sha256": "f5313c6f6e029eba329d5b4ba3fac503c7b2bf6ad324d6b071648e8026bf40f6"
+  },
+  {
+   "path": "OBJ/Fox.obj",
+   "bytes": 86835,
+   "sha256": "2b43c6475e6294fde7a9ee6ff433f44a7ceb29136b8b3af1510faa5dd969975f"
+  },
+  {
+   "path": "OBJ/Horse.mtl",
+   "bytes": 1495,
+   "sha256": "fdd3a64a4422a673f8040bbeb8a77a05fd379d1e6d92d0bca3908b9f274b33ed"
+  },
+  {
+   "path": "OBJ/Horse.obj",
+   "bytes": 103017,
+   "sha256": "5286f05e3a22e4d68cf08cc94dd4a0f1d0f8f2200104f20040131af2ff97788b"
+  },
+  {
+   "path": "OBJ/Horse_White.mtl",
+   "bytes": 1319,
+   "sha256": "c53d10d07bacccd428bfc00c8331d8d40590c3703c541e9d4f8149b16703560e"
+  },
+  {
+   "path": "OBJ/Horse_White.obj",
+   "bytes": 103021,
+   "sha256": "5ac9a75a7c13672d0d2e7b6bbdf2b6a439e8932f150f9ee8ebc65401075ea006"
+  },
+  {
+   "path": "OBJ/Husky.mtl",
+   "bytes": 975,
+   "sha256": "5bf2f67371815181c3b0ebc8a8960ac30290732e619980c0e9ac72dacb0ce8a4"
+  },
+  {
+   "path": "OBJ/Husky.obj",
+   "bytes": 90093,
+   "sha256": "06c1ede49ccf074e44a67fb6d62e3382d67cf2365cecde664fd44e4c3504a01c"
+  },
+  {
+   "path": "OBJ/ShibaInu.mtl",
+   "bytes": 1144,
+   "sha256": "2ec9575035a19e485641d0fa2c23f6a4deaba5923f9bcdac4d9c2ac9964854e4"
+  },
+  {
+   "path": "OBJ/ShibaInu.obj",
+   "bytes": 91746,
+   "sha256": "af19e839472eea145843532e05f7eb910c4e46af687f755c8d61d97400818f84"
+  },
+  {
+   "path": "OBJ/Stag.mtl",
+   "bytes": 974,
+   "sha256": "f1724e2fcf96a5738c96062299ce227407f28a590c00b87351d07ed9f320f4fa"
+  },
+  {
+   "path": "OBJ/Stag.obj",
+   "bytes": 179720,
+   "sha256": "d0b6dfff6034c78efae21a59762c72d852dd60a918f3457844d8e979e620f227"
+  },
+  {
+   "path": "OBJ/Wolf.mtl",
+   "bytes": 773,
+   "sha256": "962b143f4d6f8566266c86d0b86d0ecaf6de1c95969b0da9e7a801a5e2064fb6"
+  },
+  {
+   "path": "OBJ/Wolf.obj",
+   "bytes": 92431,
+   "sha256": "01375e7f58e687e6d7e1b5e05092a680eff3a62394ed46bc4ecb71b67d59e136"
+  }
+ ]
+}
