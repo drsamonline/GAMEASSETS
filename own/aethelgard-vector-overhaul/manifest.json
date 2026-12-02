@@ -1,0 +1,1232 @@
+{
+ "slug": "aethelgard-vector-overhaul",
+ "source_repo": "https://github.com/drsamonline/aethelgard-games",
+ "file_count": 204,
+ "total_bytes": 1353617,
+ "files": [
+  {
+   "path": "svg/class_archer.svg",
+   "bytes": 3240,
+   "sha256": "067f329477dae8be3b9030179af1d52945636ba277171419f03c28b1bc5e705c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/class_archer.svg"
+  },
+  {
+   "path": "svg/class_berserker.svg",
+   "bytes": 3559,
+   "sha256": "24138684ca608e16866446cbde849b84d807ba56667ff0416fbf3d00628d6c89",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/class_berserker.svg"
+  },
+  {
+   "path": "svg/class_defender.svg",
+   "bytes": 3385,
+   "sha256": "38d3ab511cc66d0035fe740a05b2472372fb66194e7247e75ef408a261158a28",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/class_defender.svg"
+  },
+  {
+   "path": "svg/class_duelist.svg",
+   "bytes": 3918,
+   "sha256": "75e4bec53e0bf2d5085ed1e11e4c97551c2f6723df534846bf582cbe34296f9e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/class_duelist.svg"
+  },
+  {
+   "path": "svg/class_mage.svg",
+   "bytes": 3243,
+   "sha256": "446718c6d60b83e14ce1b2e19924cbd77f070f0c5769bce90cbca37ba2ff7791",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/class_mage.svg"
+  },
+  {
+   "path": "svg/class_swordmaster.svg",
+   "bytes": 3623,
+   "sha256": "a50bb847b0ee266957ae8ff9f6da0aeee0c362e32a6e1df1ca1a169ca5cc63a8",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/class_swordmaster.svg"
+  },
+  {
+   "path": "svg/class_thief.svg",
+   "bytes": 3842,
+   "sha256": "d40ece106d3a3cbc9f73569475389e7f859c93ca10151c31f82c1203234bae2a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/class_thief.svg"
+  },
+  {
+   "path": "svg/class_warrior.svg",
+   "bytes": 3623,
+   "sha256": "c0bc475e933d80deea12438e8bbebce9898b733b491e39d544c75e4e675da264",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/class_warrior.svg"
+  },
+  {
+   "path": "svg/companion_bryn.svg",
+   "bytes": 3385,
+   "sha256": "4bd9865263687fa6da5e7a6a18b7f393e63c8424c1b8f12bf21400a7e4b3f349",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/companion_bryn.svg"
+  },
+  {
+   "path": "svg/companion_mordecai.svg",
+   "bytes": 3243,
+   "sha256": "8b1f9a16b0a918a39fd928887a30189b3e2a35f99a5f5674fe268e060d5419fd",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/companion_mordecai.svg"
+  },
+  {
+   "path": "svg/companion_pip.svg",
+   "bytes": 3420,
+   "sha256": "4f86d585e4fab5f1d2104bf5f73c2a88a29b7cc4aef1726bc72b1d022a6f6621",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/companion_pip.svg"
+  },
+  {
+   "path": "svg/companion_sister_maeve.svg",
+   "bytes": 3243,
+   "sha256": "0855ee5d774a70a0e3c2314b9c8c1c8c13d87f69ac952ffa9b2cf53e74f6398c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/companion_sister_maeve.svg"
+  },
+  {
+   "path": "svg/companion_sylva.svg",
+   "bytes": 3240,
+   "sha256": "f55b3f30b632d0a2955e772daff61ebabb6c6d04a8ea9413909f7171b8fb4dfc",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/companion_sylva.svg"
+  },
+  {
+   "path": "svg/enemy_assassin.svg",
+   "bytes": 3842,
+   "sha256": "59275e733447e94d85f1d6b61cbd9b453f9aedb05356c9e488cc8f17c81c844f",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_assassin.svg"
+  },
+  {
+   "path": "svg/enemy_bandit.svg",
+   "bytes": 3344,
+   "sha256": "ba57123f8fcba674cb165857747881c400dcc1cb965d82bcbde50cc46bcdb444",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_bandit.svg"
+  },
+  {
+   "path": "svg/enemy_bat.svg",
+   "bytes": 1024,
+   "sha256": "6eb3937a1b6225d6892a330ee722ce5460796f3e4f30baec34de2016622598fa",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_bat.svg"
+  },
+  {
+   "path": "svg/enemy_boar.svg",
+   "bytes": 2016,
+   "sha256": "34870168bcc861bed6acbbb7bf89ece4baef5436670f5e393207f9d7df2387bd",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_boar.svg"
+  },
+  {
+   "path": "svg/enemy_bog_horror.svg",
+   "bytes": 1114,
+   "sha256": "2905bd7fc7668f474f8036f55411df10d489426e342db4f33a69e7bc0ed71c13",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_bog_horror.svg"
+  },
+  {
+   "path": "svg/enemy_coven.svg",
+   "bytes": 1221,
+   "sha256": "5f43f73100228d3c8ca299ab018d1f016532362930a13319bdcb523e740135fe",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_coven.svg"
+  },
+  {
+   "path": "svg/enemy_goblin.svg",
+   "bytes": 2004,
+   "sha256": "243a8a83e5cf4be5191188e51938f50d85e1fa6605fb0cebe1064a2a3ee77c16",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_goblin.svg"
+  },
+  {
+   "path": "svg/enemy_golem.svg",
+   "bytes": 1348,
+   "sha256": "913dc21b2033e31d0470f5c929aa7d7fd63ea4e3a33339355e23c8b23e96e13c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_golem.svg"
+  },
+  {
+   "path": "svg/enemy_harpy.svg",
+   "bytes": 1103,
+   "sha256": "86da6b2e7b1355b7c63d00f3ba100b492a2f39de363c2e21bf8bc20b8ccb330b",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_harpy.svg"
+  },
+  {
+   "path": "svg/enemy_ogre.svg",
+   "bytes": 2434,
+   "sha256": "f11e77fbee3d2f21f56f1b3021d7572a684a1f62778429b47729e099d3dda97a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_ogre.svg"
+  },
+  {
+   "path": "svg/enemy_rat.svg",
+   "bytes": 1634,
+   "sha256": "9b59c230ae23c7ff304516171e8d2ce5fb0b038cc6f1f49058dd4ae59f4ae67c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_rat.svg"
+  },
+  {
+   "path": "svg/enemy_rogue_mage.svg",
+   "bytes": 3243,
+   "sha256": "d6d493d3477c2530cfe03cf067fbcce9087d704a5402d036876cdd1ecb8514a3",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_rogue_mage.svg"
+  },
+  {
+   "path": "svg/enemy_spider.svg",
+   "bytes": 1188,
+   "sha256": "30bcb4a1a92032a07f10277aa5186487b50fc546839d631f0a3cbcc81d64efc5",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_spider.svg"
+  },
+  {
+   "path": "svg/enemy_spider_queen.svg",
+   "bytes": 1390,
+   "sha256": "c8625a1d7227caf4df2831b4f14be5a92f59867ab598c63357c4b8ee8ed2ce81",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_spider_queen.svg"
+  },
+  {
+   "path": "svg/enemy_warden.svg",
+   "bytes": 1470,
+   "sha256": "a6b5aebe5eaa4c06d97d23184fd7220bd9a4eee0866cda0fff50df1551ccfc15",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_warden.svg"
+  },
+  {
+   "path": "svg/enemy_warlord.svg",
+   "bytes": 1975,
+   "sha256": "9fcaba4eafa7c079b452b7e265973f30e70d883f2846803d68524116a3d91d79",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_warlord.svg"
+  },
+  {
+   "path": "svg/enemy_wolf.svg",
+   "bytes": 1884,
+   "sha256": "f84db5dda410dbb39c018896208380a444132435b2e0fb603a6b1ad527e050d4",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_wolf.svg"
+  },
+  {
+   "path": "svg/enemy_wraith.svg",
+   "bytes": 819,
+   "sha256": "187b20dcc7f3988fc2da62bcb12a12adcad950f51143389eadf4c63c72817cfb",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_wraith.svg"
+  },
+  {
+   "path": "svg/enemy_wyvern.svg",
+   "bytes": 1184,
+   "sha256": "c2e36867b700e3840c953aa5f8ff456e6215aee033fe784a6a1915949053296a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/enemy_wyvern.svg"
+  },
+  {
+   "path": "svg/gear_arcane_staff.svg",
+   "bytes": 506,
+   "sha256": "f7aaeb44635f914f25c50af2a41144265805009b8fa0a3d5d3011236fb7beb91",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_arcane_staff.svg"
+  },
+  {
+   "path": "svg/gear_dagger.svg",
+   "bytes": 607,
+   "sha256": "fd1d33fdedc38a7f1125b3c5e633f76882cdaa7b561452b997f462d8d9c3b8c7",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_dagger.svg"
+  },
+  {
+   "path": "svg/gear_dragonfang.svg",
+   "bytes": 810,
+   "sha256": "bb43df646ce07846247979a64b476b925f1b842faf42d91d186d9e2e31e0fb72",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_dragonfang.svg"
+  },
+  {
+   "path": "svg/gear_dragonscale.svg",
+   "bytes": 436,
+   "sha256": "ba3b9b5beb13e3b84bf932fbf34d4a85c7303707aab677aeaa30b7a50dbc71f0",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_dragonscale.svg"
+  },
+  {
+   "path": "svg/gear_guardian_amulet.svg",
+   "bytes": 328,
+   "sha256": "02487af424dd9aa54211c7f22eed5d3ecffffd4f51bdee58d83c849f3e9d9135",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_guardian_amulet.svg"
+  },
+  {
+   "path": "svg/gear_hand_axe.svg",
+   "bytes": 608,
+   "sha256": "0fca39fcfdb4d0ea935120d5ff7d17ec5d2d29db843234a679b76dc9f68fb7ba",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_hand_axe.svg"
+  },
+  {
+   "path": "svg/gear_hunting_bow.svg",
+   "bytes": 426,
+   "sha256": "8ec6809b8e62d4e1b3b822c61cf749eef27c407caf4a9380ecdc1e67cba25699",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_hunting_bow.svg"
+  },
+  {
+   "path": "svg/gear_iron_helm.svg",
+   "bytes": 408,
+   "sha256": "ebf14eadf405ecafaa02256ec84f4d3d82f5f762cb73e263db3bc0cc22e0706d",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_iron_helm.svg"
+  },
+  {
+   "path": "svg/gear_iron_plate.svg",
+   "bytes": 436,
+   "sha256": "472c11191bafd8bea64f0437d73546108ed9eef7c2daf6dc74d9ff5fc63d440a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_iron_plate.svg"
+  },
+  {
+   "path": "svg/gear_katana.svg",
+   "bytes": 810,
+   "sha256": "aa46d54b180032968f907f13893d57662ea90946f4cdd8876dbda14f6deabaf2",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_katana.svg"
+  },
+  {
+   "path": "svg/gear_leather_armor.svg",
+   "bytes": 436,
+   "sha256": "4ac8cb435a11aba066ae871b77a2584d1bacfd9c7c6dddc61a82e8d583ed1e77",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_leather_armor.svg"
+  },
+  {
+   "path": "svg/gear_ruby_ring.svg",
+   "bytes": 408,
+   "sha256": "c3d966b709f4d61c25d14d7b3ef0ed3c6c2604d0b0e286b20bbaea0025ec66c3",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_ruby_ring.svg"
+  },
+  {
+   "path": "svg/gear_runic_blade.svg",
+   "bytes": 810,
+   "sha256": "55d5f93765e1cbaf11a5575cc6a5715d539038ca538fa8e1e7c681ada0269257",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_runic_blade.svg"
+  },
+  {
+   "path": "svg/gear_steel_sword.svg",
+   "bytes": 810,
+   "sha256": "b7def3d9efd587db9bfb9dc5dc9d74bf5374c9a2e71c7c90a18cee57e340db66",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_steel_sword.svg"
+  },
+  {
+   "path": "svg/gear_swift_boots.svg",
+   "bytes": 424,
+   "sha256": "6bd86f4c1123cf69d58b542369da0a8a0f621b0a4a1658930f760475d5053f98",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_swift_boots.svg"
+  },
+  {
+   "path": "svg/gear_twin_dagger.svg",
+   "bytes": 607,
+   "sha256": "fd1d33fdedc38a7f1125b3c5e633f76882cdaa7b561452b997f462d8d9c3b8c7",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gear_twin_dagger.svg"
+  },
+  {
+   "path": "svg/gem_amethyst.svg",
+   "bytes": 548,
+   "sha256": "51a40cad8184a98bd28c21219bdd33b8bddac88a5a1e7f7d3e2f06686535cda6",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gem_amethyst.svg"
+  },
+  {
+   "path": "svg/gem_diamond.svg",
+   "bytes": 548,
+   "sha256": "ad5a923fa94baf4d16239ba08159b07642fbfff4d331fba4fde5c32c234f135a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gem_diamond.svg"
+  },
+  {
+   "path": "svg/gem_emerald.svg",
+   "bytes": 548,
+   "sha256": "f42d6e1e5db0185ac506a0530619ea03da53c1c074db0950f5e2c7dd7b4f710c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gem_emerald.svg"
+  },
+  {
+   "path": "svg/gem_onyx.svg",
+   "bytes": 548,
+   "sha256": "dc3b029eaaa3c3cd4a90476989ae0890b3a9d2e369588e923c2bccb574522a69",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gem_onyx.svg"
+  },
+  {
+   "path": "svg/gem_ruby.svg",
+   "bytes": 548,
+   "sha256": "00efb1fc99c1b3b1bf7038591e28157a909af7641a19129d42658bb67dd9a68f",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gem_ruby.svg"
+  },
+  {
+   "path": "svg/gem_sapphire.svg",
+   "bytes": 548,
+   "sha256": "e1f6f7c15e44eaf62ab560f3e20ac2988917d1fb329b9bd1841cff4f915e2a1f",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gem_sapphire.svg"
+  },
+  {
+   "path": "svg/gem_topaz.svg",
+   "bytes": 548,
+   "sha256": "9e88b16151f8a1b61959eaac1f22709956e797dc6d82b45858aa21d0317ab4ec",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/gem_topaz.svg"
+  },
+  {
+   "path": "svg/item_antidote.svg",
+   "bytes": 771,
+   "sha256": "76d3f6cc56481af91dcf4fcba93a61ea94a5043e09cd0eec5b5218bf232fcaef",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_antidote.svg"
+  },
+  {
+   "path": "svg/item_ether.svg",
+   "bytes": 771,
+   "sha256": "f7628729090878f24aa0be3b1eacb6e763bfda6265fc9ab8b12dab60f3ed37ee",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_ether.svg"
+  },
+  {
+   "path": "svg/item_fish.svg",
+   "bytes": 545,
+   "sha256": "0a728b8cbea0aefea08e9c6e1e19e1af8ca67bad1e0b1c1ca66c0545e6752783",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_fish.svg"
+  },
+  {
+   "path": "svg/item_food.svg",
+   "bytes": 464,
+   "sha256": "6789965f4de11d6a23b5ae1437488a080fda55c00863568565d95802f688aa23",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_food.svg"
+  },
+  {
+   "path": "svg/item_herb.svg",
+   "bytes": 649,
+   "sha256": "61a16c4ad056029628405e28c99d58a61bd33f76102226b5a2452773d4bc8b45",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_herb.svg"
+  },
+  {
+   "path": "svg/item_iron.svg",
+   "bytes": 600,
+   "sha256": "c960d529fe3169012d72a46046efa68ba0a4f09c09604f46b1696b3ed0697fe1",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_iron.svg"
+  },
+  {
+   "path": "svg/item_leather.svg",
+   "bytes": 362,
+   "sha256": "315db3b53e2eb64b13f5e39ea66572a1abe55ab68566b3780920c9548cbb9e19",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_leather.svg"
+  },
+  {
+   "path": "svg/item_lockpick.svg",
+   "bytes": 495,
+   "sha256": "9183de3e257d616beefbc3bb3261f57098825c21f8da938da0834cabb15ae8d4",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_lockpick.svg"
+  },
+  {
+   "path": "svg/item_ore.svg",
+   "bytes": 600,
+   "sha256": "c960d529fe3169012d72a46046efa68ba0a4f09c09604f46b1696b3ed0697fe1",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_ore.svg"
+  },
+  {
+   "path": "svg/item_potion.svg",
+   "bytes": 771,
+   "sha256": "512419bd3cf630ceacd1e1f3e2c2ee5216079f31c716da1ec36de03597162ce2",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_potion.svg"
+  },
+  {
+   "path": "svg/item_relic.svg",
+   "bytes": 594,
+   "sha256": "1d31a1a6ab4b850f34ddeccf98b6d74854a2528e9e69ba703769a81ec621b36a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_relic.svg"
+  },
+  {
+   "path": "svg/item_ruby.svg",
+   "bytes": 548,
+   "sha256": "00efb1fc99c1b3b1bf7038591e28157a909af7641a19129d42658bb67dd9a68f",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_ruby.svg"
+  },
+  {
+   "path": "svg/item_wood.svg",
+   "bytes": 595,
+   "sha256": "bad78e78a98c1af203257c18a95429fdb1d0733605f7abddd1aefab75abae098",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/item_wood.svg"
+  },
+  {
+   "path": "svg/loc_banditcamp.svg",
+   "bytes": 525,
+   "sha256": "f19f27517f11f493037553ad0a289e770775fcd42386a96ba4863ed997c57f97",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/loc_banditcamp.svg"
+  },
+  {
+   "path": "svg/loc_cave.svg",
+   "bytes": 504,
+   "sha256": "bad926f2e5051c953857a6b66dd4e6b0a3a65bab8db418254063372affb18e89",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/loc_cave.svg"
+  },
+  {
+   "path": "svg/loc_depths.svg",
+   "bytes": 851,
+   "sha256": "a6597b736ee962e394081f085bdf29c97003c30b7344309344baf7f08f710c6e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/loc_depths.svg"
+  },
+  {
+   "path": "svg/loc_mire.svg",
+   "bytes": 609,
+   "sha256": "ab0eafc48272de9bb1f15ffba8833197c90e6fe415abfba7281106c557321834",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/loc_mire.svg"
+  },
+  {
+   "path": "svg/loc_mountains.svg",
+   "bytes": 545,
+   "sha256": "f3bcfc67f0ee27c47d978863f69265d532f63998187936fb4deeb7e099f7b86a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/loc_mountains.svg"
+  },
+  {
+   "path": "svg/loc_oakhaven.svg",
+   "bytes": 1050,
+   "sha256": "84979808b9435b119e616c80180666dbbf578d9112b8c13841e37529b3f3d431",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/loc_oakhaven.svg"
+  },
+  {
+   "path": "svg/loc_ruins.svg",
+   "bytes": 711,
+   "sha256": "1cb42411c355925d51c119b94cc479884a04ab91a79295c3f097d238ea3953ec",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/loc_ruins.svg"
+  },
+  {
+   "path": "svg/loc_temple.svg",
+   "bytes": 1166,
+   "sha256": "f6038e564ff37735f1891ba25020f151bb317fe4ef9052973a91822146655af5",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/loc_temple.svg"
+  },
+  {
+   "path": "svg/player_archer.svg",
+   "bytes": 3240,
+   "sha256": "067f329477dae8be3b9030179af1d52945636ba277171419f03c28b1bc5e705c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/player_archer.svg"
+  },
+  {
+   "path": "svg/player_berserker.svg",
+   "bytes": 3559,
+   "sha256": "24138684ca608e16866446cbde849b84d807ba56667ff0416fbf3d00628d6c89",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/player_berserker.svg"
+  },
+  {
+   "path": "svg/player_defender.svg",
+   "bytes": 3385,
+   "sha256": "38d3ab511cc66d0035fe740a05b2472372fb66194e7247e75ef408a261158a28",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/player_defender.svg"
+  },
+  {
+   "path": "svg/player_duelist.svg",
+   "bytes": 3918,
+   "sha256": "75e4bec53e0bf2d5085ed1e11e4c97551c2f6723df534846bf582cbe34296f9e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/player_duelist.svg"
+  },
+  {
+   "path": "svg/player_mage.svg",
+   "bytes": 3243,
+   "sha256": "446718c6d60b83e14ce1b2e19924cbd77f070f0c5769bce90cbca37ba2ff7791",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/player_mage.svg"
+  },
+  {
+   "path": "svg/player_swordmaster.svg",
+   "bytes": 3623,
+   "sha256": "a50bb847b0ee266957ae8ff9f6da0aeee0c362e32a6e1df1ca1a169ca5cc63a8",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/player_swordmaster.svg"
+  },
+  {
+   "path": "svg/player_thief.svg",
+   "bytes": 3842,
+   "sha256": "d40ece106d3a3cbc9f73569475389e7f859c93ca10151c31f82c1203234bae2a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/player_thief.svg"
+  },
+  {
+   "path": "svg/player_warrior.svg",
+   "bytes": 3623,
+   "sha256": "c0bc475e933d80deea12438e8bbebce9898b733b491e39d544c75e4e675da264",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/player_warrior.svg"
+  },
+  {
+   "path": "svg/race_beastkin.svg",
+   "bytes": 3560,
+   "sha256": "79519391e3b1f666da820cc7dd92fbff03fcf2eac307484e384ee52493661ed7",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/race_beastkin.svg"
+  },
+  {
+   "path": "svg/race_dwarf.svg",
+   "bytes": 3453,
+   "sha256": "0cae80f48cbff6b66a8273fd62fd9b4131c8e0699ff0c219b624ad2fb8709d3c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/race_dwarf.svg"
+  },
+  {
+   "path": "svg/race_elf.svg",
+   "bytes": 3240,
+   "sha256": "f55b3f30b632d0a2955e772daff61ebabb6c6d04a8ea9413909f7171b8fb4dfc",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/race_elf.svg"
+  },
+  {
+   "path": "svg/race_halfling.svg",
+   "bytes": 3420,
+   "sha256": "4f86d585e4fab5f1d2104bf5f73c2a88a29b7cc4aef1726bc72b1d022a6f6621",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/race_halfling.svg"
+  },
+  {
+   "path": "svg/race_human.svg",
+   "bytes": 3623,
+   "sha256": "76a06044f698a112403115d6e18715328d96cbdc6c0e49c6ecfbbeee02273c1e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/race_human.svg"
+  },
+  {
+   "path": "svg/race_orc.svg",
+   "bytes": 2503,
+   "sha256": "cb9a2915b4568b4ac69d0377c4d0348bcccafc38274e8d73495f867fd0b00843",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/race_orc.svg"
+  },
+  {
+   "path": "svg/race_revenant.svg",
+   "bytes": 605,
+   "sha256": "98fa863f478c952b144ea505b6f959f6165f9ccdbbb37a7b01a3547464e1fc32",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/race_revenant.svg"
+  },
+  {
+   "path": "svg/race_tiefling.svg",
+   "bytes": 3243,
+   "sha256": "f98af99bfac7c54e60fdda4c467a8edfe75f39e051ecaa8f85623605d1bd9d2f",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/race_tiefling.svg"
+  },
+  {
+   "path": "svg/status_bleed.svg",
+   "bytes": 430,
+   "sha256": "e92815c5c3f6011cb3a35c18843708491c538bae5b0f3bf9fff7c31bea0a7802",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_bleed.svg"
+  },
+  {
+   "path": "svg/status_burn.svg",
+   "bytes": 427,
+   "sha256": "281f9a6c8308b04ee822c940b872a69eaaa184f4f9a364b4d91eb4a2e1ed4861",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_burn.svg"
+  },
+  {
+   "path": "svg/status_focus.svg",
+   "bytes": 408,
+   "sha256": "2e89b746da372e2505080baba346627b67662e53233607ef84548dd6716cd7f1",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_focus.svg"
+  },
+  {
+   "path": "svg/status_mark.svg",
+   "bytes": 350,
+   "sha256": "416655e681a2fae7cac3a23e014196aa12bdcbde710ce191c5ce12d08738a91a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_mark.svg"
+  },
+  {
+   "path": "svg/status_poison.svg",
+   "bytes": 436,
+   "sha256": "8409bd05884be187e2c098ddcf2da6d3bbdcdf89c9a478fb8abeb155b6ae7631",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_poison.svg"
+  },
+  {
+   "path": "svg/status_rage.svg",
+   "bytes": 385,
+   "sha256": "3a73ecab1b21435a072b3de34647364f594fd864431413a308df441a96a01503",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_rage.svg"
+  },
+  {
+   "path": "svg/status_regen.svg",
+   "bytes": 434,
+   "sha256": "2ea77321ca490f2619fb62fa532ec97f48941fe2b4becb5bde292159ef78697e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_regen.svg"
+  },
+  {
+   "path": "svg/status_shield.svg",
+   "bytes": 424,
+   "sha256": "40d2a70b595acda3a63e33ea908af26dcc5ca21fa674270abf7d7cd1db4f65a2",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_shield.svg"
+  },
+  {
+   "path": "svg/status_stun.svg",
+   "bytes": 356,
+   "sha256": "a413cba75fb79c7c4202a748dd8d2bf92f40da6a4d28a3e9ac68a47c7f0a2592",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_stun.svg"
+  },
+  {
+   "path": "svg/status_weaken.svg",
+   "bytes": 387,
+   "sha256": "92c9c851b23b5744c7ed33f6b496c9d881be8a9dcf66e3e38010854940e7944d",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/sprites/status_weaken.svg"
+  },
+  {
+   "path": "png-2x/class_archer.png",
+   "bytes": 16081,
+   "sha256": "ca03941aab083386aacc6f6261eea6b31780e616f40fd443c5a146632b8a2e81",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/class_archer.png"
+  },
+  {
+   "path": "png-2x/class_berserker.png",
+   "bytes": 17203,
+   "sha256": "3a0e73ef69d312fbc192fb5a5ad8ff0d07b42d959debe91ddfed5b5247f28493",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/class_berserker.png"
+  },
+  {
+   "path": "png-2x/class_defender.png",
+   "bytes": 17546,
+   "sha256": "449482c6683b092153543bfe3fa0ffa3c077513f4519449322749271c462b2b5",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/class_defender.png"
+  },
+  {
+   "path": "png-2x/class_duelist.png",
+   "bytes": 17222,
+   "sha256": "cfe348ccce0ba30101f5d1ba9ef4b6a27061161b05753733c482979cc9dcf9cf",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/class_duelist.png"
+  },
+  {
+   "path": "png-2x/class_mage.png",
+   "bytes": 15830,
+   "sha256": "2bc85bb75c86cfa8a003f717c44b5747e4020057b0329fd88a7f04c9813824b4",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/class_mage.png"
+  },
+  {
+   "path": "png-2x/class_swordmaster.png",
+   "bytes": 18327,
+   "sha256": "b29c9d5144885251a9652c0bfc1660fc7990e193e873080be0c510fe4b8ddb3c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/class_swordmaster.png"
+  },
+  {
+   "path": "png-2x/class_thief.png",
+   "bytes": 16364,
+   "sha256": "f423e535dbc947cd72581702a4812ff30932ae2818a3b99cdfb8ebaf983b7c17",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/class_thief.png"
+  },
+  {
+   "path": "png-2x/class_warrior.png",
+   "bytes": 18297,
+   "sha256": "ee5c232b757ed0f2e8fc1e41226b49b079a7bb3b473a09e4b89104753a3834dc",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/class_warrior.png"
+  },
+  {
+   "path": "png-2x/companion_bryn.png",
+   "bytes": 17445,
+   "sha256": "2c93639765e0109360acf4fe497526bae55da42636c0223114f18de8f9449ca8",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/companion_bryn.png"
+  },
+  {
+   "path": "png-2x/companion_mordecai.png",
+   "bytes": 15826,
+   "sha256": "95150ede1a3e7b94a0aa7ba08431d908a43e9e7e0aa0a9ad7034bcf757357b30",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/companion_mordecai.png"
+  },
+  {
+   "path": "png-2x/companion_pip.png",
+   "bytes": 16084,
+   "sha256": "0a6c2d0783a8d204f72ef402089096c181e4e948ae6a5a67baca01ecde6043a2",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/companion_pip.png"
+  },
+  {
+   "path": "png-2x/companion_sister_maeve.png",
+   "bytes": 16491,
+   "sha256": "d3cdcb3a359d0ec3407fe703fc8c2d50a9ab334e7abdf80665707c4b5e8c0620",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/companion_sister_maeve.png"
+  },
+  {
+   "path": "png-2x/companion_sylva.png",
+   "bytes": 16650,
+   "sha256": "54313f28027a872255295a9db49cf79bcbcc8222490260ec7271a4830343647b",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/companion_sylva.png"
+  },
+  {
+   "path": "png-2x/enemy_assassin.png",
+   "bytes": 16282,
+   "sha256": "1f8a889ed081231d64d827644dd045a146676728617fd8488a37dd111f6cac17",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_assassin.png"
+  },
+  {
+   "path": "png-2x/enemy_bandit.png",
+   "bytes": 15515,
+   "sha256": "091044656ae7d6b5a38f55a00ca8b394deb54220c6bf2f736594547534c0b3b2",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_bandit.png"
+  },
+  {
+   "path": "png-2x/enemy_bat.png",
+   "bytes": 9386,
+   "sha256": "3debe7221295bbb5a40bfc30f3b963a7e6d307b740ed52f4b31e615081bd8ff7",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_bat.png"
+  },
+  {
+   "path": "png-2x/enemy_boar.png",
+   "bytes": 14254,
+   "sha256": "2f93257115a940f04944c29e34ba76373edef34d1a07ca16ed8017100cb711b1",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_boar.png"
+  },
+  {
+   "path": "png-2x/enemy_bog_horror.png",
+   "bytes": 18864,
+   "sha256": "b0990df7b5ecc2a3a9164d52b230794469766fae84b45c87667d2b08995d0b7a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_bog_horror.png"
+  },
+  {
+   "path": "png-2x/enemy_coven.png",
+   "bytes": 19071,
+   "sha256": "2160158d4cc02d56780a336798c52a2dc6a4d159f9cc26967b656528431658a9",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_coven.png"
+  },
+  {
+   "path": "png-2x/enemy_goblin.png",
+   "bytes": 12365,
+   "sha256": "5ab05dfd5e565ad7be4be06f4a759a4dedb14967e562051078842e620e202ad8",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_goblin.png"
+  },
+  {
+   "path": "png-2x/enemy_golem.png",
+   "bytes": 11200,
+   "sha256": "a51fce5f21fa7b33ba0fd92ebb35d31f030faa4aec742d9316ccacae8c4351c1",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_golem.png"
+  },
+  {
+   "path": "png-2x/enemy_harpy.png",
+   "bytes": 11886,
+   "sha256": "ac53f2c785098c0fd246a8d61c3d8ab440359675f7d9db6d362e6c20e7333b70",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_harpy.png"
+  },
+  {
+   "path": "png-2x/enemy_ogre.png",
+   "bytes": 15806,
+   "sha256": "bd11688fb7769a414076270121da22884cefa0cee8fd9c142b449805ba665bf3",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_ogre.png"
+  },
+  {
+   "path": "png-2x/enemy_rat.png",
+   "bytes": 12131,
+   "sha256": "441d28edabd72637600116e821fcc856b12dd9f5314dd706ca0f0f841ff7abbc",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_rat.png"
+  },
+  {
+   "path": "png-2x/enemy_rogue_mage.png",
+   "bytes": 15884,
+   "sha256": "2a8c7e0e96c19713d1fad950a304e9e196fe982bef9533f1fdc1d597064fff21",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_rogue_mage.png"
+  },
+  {
+   "path": "png-2x/enemy_spider.png",
+   "bytes": 13681,
+   "sha256": "7210039957f65301f7bddad3d8bedc4dd78b55afb03965a2b15a106421a89b55",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_spider.png"
+  },
+  {
+   "path": "png-2x/enemy_spider_queen.png",
+   "bytes": 23853,
+   "sha256": "76efb60ab4840a8e0182aa6e4957531cbda811a7ed5d7879ebc44abfd38e1d1a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_spider_queen.png"
+  },
+  {
+   "path": "png-2x/enemy_warden.png",
+   "bytes": 18421,
+   "sha256": "324c36ce9f3bb22ddde63c5281c4029fe40c7e8506c245c9e5b2c09e0f116dc9",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_warden.png"
+  },
+  {
+   "path": "png-2x/enemy_warlord.png",
+   "bytes": 22036,
+   "sha256": "230ac572dacee03033bd5abaddb84216631ac83cb6f3f3a402b946db86a3bcca",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_warlord.png"
+  },
+  {
+   "path": "png-2x/enemy_wolf.png",
+   "bytes": 14366,
+   "sha256": "337e197bad269d016ea0530a58cf0fecb744c263d6bea788b1bbac76b039cb7e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_wolf.png"
+  },
+  {
+   "path": "png-2x/enemy_wraith.png",
+   "bytes": 18133,
+   "sha256": "2dd20c02531fc36e7756872e49879199f2e5c4664b241470f7c471db7e282fcf",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_wraith.png"
+  },
+  {
+   "path": "png-2x/enemy_wyvern.png",
+   "bytes": 12880,
+   "sha256": "a387b691e89d17bfa0e26311e44ed8d421d49c0af14ea671f470ff3233c76ba4",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/enemy_wyvern.png"
+  },
+  {
+   "path": "png-2x/gear_arcane_staff.png",
+   "bytes": 4264,
+   "sha256": "f2f8c2c3c433ed6bcb2d2bc4c4771148fb4dc60eae2acfb9ed8bfda033c0710b",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_arcane_staff.png"
+  },
+  {
+   "path": "png-2x/gear_dagger.png",
+   "bytes": 5446,
+   "sha256": "ca416fb34fd04054c89cd653313aca57e3e04ebc3febbb640fe46663787d40ad",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_dagger.png"
+  },
+  {
+   "path": "png-2x/gear_dragonfang.png",
+   "bytes": 9020,
+   "sha256": "5f73ada93222b5a1352c63360c35edaa1206f8a689161d75606c89a566d47027",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_dragonfang.png"
+  },
+  {
+   "path": "png-2x/gear_dragonscale.png",
+   "bytes": 5491,
+   "sha256": "a05c63070ee2e3bcb27010098dae2c5a7bc7efa451dc189c34b0d73abe3d7aa2",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_dragonscale.png"
+  },
+  {
+   "path": "png-2x/gear_guardian_amulet.png",
+   "bytes": 3665,
+   "sha256": "521571e2e99406e697f64a6b6582e9a045263d00e55b7d582ad1fb92df58c8b4",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_guardian_amulet.png"
+  },
+  {
+   "path": "png-2x/gear_hand_axe.png",
+   "bytes": 7452,
+   "sha256": "46d3ab033e7bf6cee7e1e3ea78b6ac196d48ada4296c1ba07e38929136c50702",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_hand_axe.png"
+  },
+  {
+   "path": "png-2x/gear_hunting_bow.png",
+   "bytes": 6403,
+   "sha256": "8e8dc4eb538184ee1a4fc6302eac280069ec1ff0f6b2fdf482ace9bb484c78b7",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_hunting_bow.png"
+  },
+  {
+   "path": "png-2x/gear_iron_helm.png",
+   "bytes": 4984,
+   "sha256": "627bb08ce20951d869a661240e36dca4c5aba8d1525ec7f511cf0efcd6832c07",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_iron_helm.png"
+  },
+  {
+   "path": "png-2x/gear_iron_plate.png",
+   "bytes": 5601,
+   "sha256": "f9b036a86f8dbbbba8cfc5c08e1d9f6c2bd7f5c36b4250a0ba6ded5c6bce89cd",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_iron_plate.png"
+  },
+  {
+   "path": "png-2x/gear_katana.png",
+   "bytes": 8461,
+   "sha256": "20c93780f6adddb65fc0e5ef02fdd4f4439c44d456b3f06d50d93f6536975651",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_katana.png"
+  },
+  {
+   "path": "png-2x/gear_leather_armor.png",
+   "bytes": 5522,
+   "sha256": "12f79ae81eb22f5d72211fd53503a7483ca3d1e03eeb9722d90645a18ad90ea4",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_leather_armor.png"
+  },
+  {
+   "path": "png-2x/gear_ruby_ring.png",
+   "bytes": 9356,
+   "sha256": "67b38a3829be5043ca8b409d3ec12630b96156a91fe22693650a0c03aebc1c14",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_ruby_ring.png"
+  },
+  {
+   "path": "png-2x/gear_runic_blade.png",
+   "bytes": 8910,
+   "sha256": "1444470d5c68a90c4d97b9cd99bc3214ff0ff8186f146ff5343cf5662385c190",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_runic_blade.png"
+  },
+  {
+   "path": "png-2x/gear_steel_sword.png",
+   "bytes": 9085,
+   "sha256": "5f78c2d65ae5c0cf1a8ddc79384dbc9c866ac623486b83980d48e80a63f47a01",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_steel_sword.png"
+  },
+  {
+   "path": "png-2x/gear_swift_boots.png",
+   "bytes": 2924,
+   "sha256": "cce594ffba151755bbb60d1f4327b82d4d7ee7253d324bdde5622986bc032776",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_swift_boots.png"
+  },
+  {
+   "path": "png-2x/gear_twin_dagger.png",
+   "bytes": 5446,
+   "sha256": "ca416fb34fd04054c89cd653313aca57e3e04ebc3febbb640fe46663787d40ad",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gear_twin_dagger.png"
+  },
+  {
+   "path": "png-2x/gem_amethyst.png",
+   "bytes": 9467,
+   "sha256": "9ef9fca565519dd888f7d351147ee625b2ee5c6da1284f41141c3b53c4232c3f",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gem_amethyst.png"
+  },
+  {
+   "path": "png-2x/gem_diamond.png",
+   "bytes": 9978,
+   "sha256": "6478c5d52745bc281f6832594ba72fc3c8761502f7eb7f4e86a33d43dd8893ba",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gem_diamond.png"
+  },
+  {
+   "path": "png-2x/gem_emerald.png",
+   "bytes": 9452,
+   "sha256": "0274324812baa32ea4be11296019aea2764471b54a7a88aa73ed4a7d61d618f5",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gem_emerald.png"
+  },
+  {
+   "path": "png-2x/gem_onyx.png",
+   "bytes": 8890,
+   "sha256": "aad61daf92fbff4660ff9550a993cddcfa86b0d95aa2c8f076675e514566ff46",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gem_onyx.png"
+  },
+  {
+   "path": "png-2x/gem_ruby.png",
+   "bytes": 9458,
+   "sha256": "d3bf42003aa69d645ceb5ced8ea54dda246f64f867a74c582e4668f3aa659ffd",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gem_ruby.png"
+  },
+  {
+   "path": "png-2x/gem_sapphire.png",
+   "bytes": 9600,
+   "sha256": "3c61685a44bfbce1e8d9d0ccbab28b7fbf8aee2ae666bdd27260b03a1de84403",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gem_sapphire.png"
+  },
+  {
+   "path": "png-2x/gem_topaz.png",
+   "bytes": 9510,
+   "sha256": "9c617c116858230b163b1a2820b032f84367fe3e5bad1e7dd9ff3b7bf37fab03",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/gem_topaz.png"
+  },
+  {
+   "path": "png-2x/item_antidote.png",
+   "bytes": 8052,
+   "sha256": "b7c90a51bf1c29cb7959aed28415abfa536e2dbe801ec1319d08d988c6bcbcc1",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_antidote.png"
+  },
+  {
+   "path": "png-2x/item_ether.png",
+   "bytes": 8085,
+   "sha256": "ed4eb6fc83a70b0a384b195d124e820d3b8c0bce55ddad2c2aefbd95ed553879",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_ether.png"
+  },
+  {
+   "path": "png-2x/item_fish.png",
+   "bytes": 8931,
+   "sha256": "f32144ef47c08d798881c4fd64f44a0ef95bed040dc6f5f4867b70f8a9ba10ae",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_fish.png"
+  },
+  {
+   "path": "png-2x/item_food.png",
+   "bytes": 7611,
+   "sha256": "6486c050a41084a2bd5de25b9a3cf6ce5d324f186af2b892285359c39c3316b6",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_food.png"
+  },
+  {
+   "path": "png-2x/item_herb.png",
+   "bytes": 8280,
+   "sha256": "b7f9c87f0284ee9d69ce7d64b255315f1c02b0c9c2c1746e68a610e14092feac",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_herb.png"
+  },
+  {
+   "path": "png-2x/item_iron.png",
+   "bytes": 8796,
+   "sha256": "7342b039ce08a3cf19c17c8f4c5d33be17e5725ded016bb458bff14c9e3500cd",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_iron.png"
+  },
+  {
+   "path": "png-2x/item_leather.png",
+   "bytes": 6415,
+   "sha256": "3800eedcdfa26536a09b192d71897c593bfd64cf10d3b370cdc854dd7200f1dc",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_leather.png"
+  },
+  {
+   "path": "png-2x/item_lockpick.png",
+   "bytes": 5333,
+   "sha256": "dd284c5b0a218efa6cf4e0b21ed2db3a14e7c86b203976d40a0952d8803dbba1",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_lockpick.png"
+  },
+  {
+   "path": "png-2x/item_ore.png",
+   "bytes": 8796,
+   "sha256": "7342b039ce08a3cf19c17c8f4c5d33be17e5725ded016bb458bff14c9e3500cd",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_ore.png"
+  },
+  {
+   "path": "png-2x/item_potion.png",
+   "bytes": 8083,
+   "sha256": "a8b92343f1046d59cd316dd6dc3a07429c4ffd07d5d6134d5e97f32c4d6493bb",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_potion.png"
+  },
+  {
+   "path": "png-2x/item_relic.png",
+   "bytes": 5783,
+   "sha256": "b5dae3b8fb0b7417d0840b9e4581762d289d2558061341b8bac839bf13d5d684",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_relic.png"
+  },
+  {
+   "path": "png-2x/item_ruby.png",
+   "bytes": 9458,
+   "sha256": "d3bf42003aa69d645ceb5ced8ea54dda246f64f867a74c582e4668f3aa659ffd",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_ruby.png"
+  },
+  {
+   "path": "png-2x/item_wood.png",
+   "bytes": 5330,
+   "sha256": "f3a061f6ccb3645a9b8b6c4fb4512963dea8da180b8f2b840ca029046767c28e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/item_wood.png"
+  },
+  {
+   "path": "png-2x/loc_banditcamp.png",
+   "bytes": 5637,
+   "sha256": "72f5a99f5a0313919eee35c4bca17413b5128cebb0c6b745e507deeccf254c1d",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/loc_banditcamp.png"
+  },
+  {
+   "path": "png-2x/loc_cave.png",
+   "bytes": 7965,
+   "sha256": "6502c6795d22dd1cb397c79d6c6c576ec70f45a3f303c26a030449f63d534bde",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/loc_cave.png"
+  },
+  {
+   "path": "png-2x/loc_depths.png",
+   "bytes": 12120,
+   "sha256": "adbfd54a4cad8cc814e9e5ddc82a9a27383d6ae4185a6507d3ba2c8da48f5b62",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/loc_depths.png"
+  },
+  {
+   "path": "png-2x/loc_mire.png",
+   "bytes": 9833,
+   "sha256": "98a09664b3968e6428e50cc39b94bc9a9116970a4732d43744e1dd18bca48013",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/loc_mire.png"
+  },
+  {
+   "path": "png-2x/loc_mountains.png",
+   "bytes": 7359,
+   "sha256": "9f87f476b7fe5b06d6c4ff113a5fe093e1e75b9af0d7705665c47ec6458414c3",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/loc_mountains.png"
+  },
+  {
+   "path": "png-2x/loc_oakhaven.png",
+   "bytes": 5657,
+   "sha256": "c0a9d30e0d849ea9551fc92feaf858a975e8dc3184d50a9d44e02bc0b690b9f9",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/loc_oakhaven.png"
+  },
+  {
+   "path": "png-2x/loc_ruins.png",
+   "bytes": 4472,
+   "sha256": "0a117b7185ad801cf5a5de97c271dcd174d4e750eef1af5091236c8ec0a0a6b6",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/loc_ruins.png"
+  },
+  {
+   "path": "png-2x/loc_temple.png",
+   "bytes": 3823,
+   "sha256": "9f958d4c4d41d51b306e1b44570fa25b5e8fc946c7f3a0c5dd23323bea32ba7a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/loc_temple.png"
+  },
+  {
+   "path": "png-2x/player_archer.png",
+   "bytes": 16081,
+   "sha256": "ca03941aab083386aacc6f6261eea6b31780e616f40fd443c5a146632b8a2e81",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/player_archer.png"
+  },
+  {
+   "path": "png-2x/player_berserker.png",
+   "bytes": 17203,
+   "sha256": "3a0e73ef69d312fbc192fb5a5ad8ff0d07b42d959debe91ddfed5b5247f28493",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/player_berserker.png"
+  },
+  {
+   "path": "png-2x/player_defender.png",
+   "bytes": 17546,
+   "sha256": "449482c6683b092153543bfe3fa0ffa3c077513f4519449322749271c462b2b5",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/player_defender.png"
+  },
+  {
+   "path": "png-2x/player_duelist.png",
+   "bytes": 17222,
+   "sha256": "cfe348ccce0ba30101f5d1ba9ef4b6a27061161b05753733c482979cc9dcf9cf",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/player_duelist.png"
+  },
+  {
+   "path": "png-2x/player_mage.png",
+   "bytes": 15830,
+   "sha256": "2bc85bb75c86cfa8a003f717c44b5747e4020057b0329fd88a7f04c9813824b4",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/player_mage.png"
+  },
+  {
+   "path": "png-2x/player_swordmaster.png",
+   "bytes": 18327,
+   "sha256": "b29c9d5144885251a9652c0bfc1660fc7990e193e873080be0c510fe4b8ddb3c",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/player_swordmaster.png"
+  },
+  {
+   "path": "png-2x/player_thief.png",
+   "bytes": 16364,
+   "sha256": "f423e535dbc947cd72581702a4812ff30932ae2818a3b99cdfb8ebaf983b7c17",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/player_thief.png"
+  },
+  {
+   "path": "png-2x/player_warrior.png",
+   "bytes": 18297,
+   "sha256": "ee5c232b757ed0f2e8fc1e41226b49b079a7bb3b473a09e4b89104753a3834dc",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/player_warrior.png"
+  },
+  {
+   "path": "png-2x/race_beastkin.png",
+   "bytes": 16524,
+   "sha256": "9b310dd05d2054f94c5c793682eb0f674873848a157ba65a7d8cbb08944201cb",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/race_beastkin.png"
+  },
+  {
+   "path": "png-2x/race_dwarf.png",
+   "bytes": 17499,
+   "sha256": "fd683b963da35594de8e7f40540fc7dd040f9c84429488787578e847c408677e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/race_dwarf.png"
+  },
+  {
+   "path": "png-2x/race_elf.png",
+   "bytes": 16650,
+   "sha256": "54313f28027a872255295a9db49cf79bcbcc8222490260ec7271a4830343647b",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/race_elf.png"
+  },
+  {
+   "path": "png-2x/race_halfling.png",
+   "bytes": 16084,
+   "sha256": "0a6c2d0783a8d204f72ef402089096c181e4e948ae6a5a67baca01ecde6043a2",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/race_halfling.png"
+  },
+  {
+   "path": "png-2x/race_human.png",
+   "bytes": 18301,
+   "sha256": "e9ff55a31041814adbf3d1398bccfe272c3a5d64659dbea6858b5794892bd9ce",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/race_human.png"
+  },
+  {
+   "path": "png-2x/race_orc.png",
+   "bytes": 14884,
+   "sha256": "64a0577351b3bde83176f345d2e309046e0de4c4f9661fb283d3e71134cc2b6e",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/race_orc.png"
+  },
+  {
+   "path": "png-2x/race_revenant.png",
+   "bytes": 10004,
+   "sha256": "375af88d28881c148e4bd9e77fc60d3fadd65a9d7177732dddfc9814b881c229",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/race_revenant.png"
+  },
+  {
+   "path": "png-2x/race_tiefling.png",
+   "bytes": 15805,
+   "sha256": "52f4f446bc7bb58eb4ecae2b4e5ff1175fa3ef39cc567120dd55038cb0a5dc07",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/race_tiefling.png"
+  },
+  {
+   "path": "png-2x/status_bleed.png",
+   "bytes": 9136,
+   "sha256": "c8fca7dac599644b1245e8a9f2e104fca3c7056d4344b3541f5c369cecc4e71a",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_bleed.png"
+  },
+  {
+   "path": "png-2x/status_burn.png",
+   "bytes": 8965,
+   "sha256": "959135405f1df9e81602b051a6a728b7242adef25abf26d24461ad4dc71b190b",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_burn.png"
+  },
+  {
+   "path": "png-2x/status_focus.png",
+   "bytes": 9217,
+   "sha256": "79507cdab7980ab41b0baaa444dd625e1f58e230f856c68c3467b9e9c18a4934",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_focus.png"
+  },
+  {
+   "path": "png-2x/status_mark.png",
+   "bytes": 8758,
+   "sha256": "3b21cf6fd3c2c37bbe7e2ab3f906272fb20f55a45e0fdc4086474596ad9e61a8",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_mark.png"
+  },
+  {
+   "path": "png-2x/status_poison.png",
+   "bytes": 9727,
+   "sha256": "647aadf9c30b7d5df2be7953ace77f6b090ee5d1e92c1eef7b39359935e796e6",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_poison.png"
+  },
+  {
+   "path": "png-2x/status_rage.png",
+   "bytes": 9560,
+   "sha256": "0c6ec4dac20fe82b8cf1bd85e1b40c4a2c1cb10444e80a0f9a45bbf0214552fb",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_rage.png"
+  },
+  {
+   "path": "png-2x/status_regen.png",
+   "bytes": 10346,
+   "sha256": "988fd9bbbb01b3c443e3861bda9a79aef8e2e1656f904a7e88bc17015d2fe9a8",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_regen.png"
+  },
+  {
+   "path": "png-2x/status_shield.png",
+   "bytes": 9406,
+   "sha256": "c16479ef90d034e6610c1f1d2df6a7527bc604ad176184f18be3b03fe0ede4b4",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_shield.png"
+  },
+  {
+   "path": "png-2x/status_stun.png",
+   "bytes": 7147,
+   "sha256": "b6245814631456094fabeaecd0e5a278a28402e2f4ee5247cb872e9449b28ef9",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_stun.png"
+  },
+  {
+   "path": "png-2x/status_weaken.png",
+   "bytes": 7400,
+   "sha256": "122b174a0739d42bc36243b3ddfdc34fb03ae3e82c4577c992f4468bda66458f",
+   "origin": "aethelgard-games/chronicles/mods/overhaul-vector/hd/status_weaken.png"
+  }
+ ]
+}
