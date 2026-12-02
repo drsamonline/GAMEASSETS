@@ -1,0 +1,2344 @@
+{
+ "slug": "quaternius-stylised-characters-items",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "drive-download-20261202T090711Z-1-001",
+ "file_count": 467,
+ "total_bytes": 149332396,
+ "files": [
+  {
+   "path": "Atlas.png",
+   "bytes": 5276,
+   "sha256": "516cefca3254dff7655d7cde0af2a21723f1354172ba2436fd748bb0f038a81a"
+  },
+  {
+   "path": "License.txt",
+   "bytes": 374,
+   "sha256": "de990ef6fc68cffd7fd1ae342c4d0c823b541b8848d8f76bca5d3339f4de6f6e"
+  },
+  {
+   "path": "Preview.jpg",
+   "bytes": 586087,
+   "sha256": "4bad6ee76dca43338c1d51ca4d48fcf33ea34cd9608dd9e9c3e5be6b34caae82"
+  },
+  {
+   "path": "Characters/Blends/Astronaut_BarbaraTheBee.blend",
+   "bytes": 3591436,
+   "sha256": "b8646a3027273701f147898d61ccc2c266ae7832e02ff2fe9268fda3a895e035"
+  },
+  {
+   "path": "Characters/Blends/Astronaut_FernandoTheFlamingo.blend",
+   "bytes": 3522396,
+   "sha256": "c943701f5ba7b1c1359289d41b1f9b49b9d401198018a3d0075b69f3aa7c1a61"
+  },
+  {
+   "path": "Characters/Blends/Astronaut_FinnTheFrog.blend",
+   "bytes": 3598044,
+   "sha256": "7c5aab554607cac6685480037522be7e5801937cade95982c015a7fa4bdfc77a"
+  },
+  {
+   "path": "Characters/Blends/Astronaut_RaeTheRedPanda.blend",
+   "bytes": 3733276,
+   "sha256": "1ea0be81c1bc5215f1761095fb210f4b0b50e39975aa7b2c0abcdc69552d165c"
+  },
+  {
+   "path": "Characters/Blends/Atlas.png",
+   "bytes": 5276,
+   "sha256": "516cefca3254dff7655d7cde0af2a21723f1354172ba2436fd748bb0f038a81a"
+  },
+  {
+   "path": "Characters/Blends/Enemy_ExtraSmall.blend",
+   "bytes": 883244,
+   "sha256": "f835b4330c9a887f60daca699da647c1d9154b1be49e9c68869fb34a827547d4"
+  },
+  {
+   "path": "Characters/Blends/Enemy_Flying.blend",
+   "bytes": 1075644,
+   "sha256": "c7579800777f6e257c45acb8623113b02a4a1e5a2083f59eb69988c878a037d4"
+  },
+  {
+   "path": "Characters/Blends/Enemy_Large.blend",
+   "bytes": 2776568,
+   "sha256": "79246c5a8ad63cdcb90abf4d7b2c86f182646463fec9033cccf3bc1ed0775432"
+  },
+  {
+   "path": "Characters/Blends/Enemy_Small.blend",
+   "bytes": 913480,
+   "sha256": "b2ebb73cb436742b99a93a5209b50e741cb6155587e93de8eb13a39e8eda70c8"
+  },
+  {
+   "path": "Characters/Blends/Mech_BarbaraTheBee.blend",
+   "bytes": 2097340,
+   "sha256": "5a7f476e9c3ca3e28be38e9f0a047779fff241dd692d7afb4c2a7cef8ad019f7"
+  },
+  {
+   "path": "Characters/Blends/Mech_FernandoTheFlamingo.blend",
+   "bytes": 1770980,
+   "sha256": "88373feb9c66959197f24645d548da59746c988158e3394f057c0a91e9161ad3"
+  },
+  {
+   "path": "Characters/Blends/Mech_FinnTheFrog.blend",
+   "bytes": 2183752,
+   "sha256": "27bb7c48e51142853dfcb5773e0291a6232530ce6af24876682004ed9f2cadb2"
+  },
+  {
+   "path": "Characters/Blends/Mech_RaeTheRedPanda.blend",
+   "bytes": 1792868,
+   "sha256": "ea8694ae1af90201b1deb3a8cd7fa7611a0abe7ad6d6228cde23abdec69e28e0"
+  },
+  {
+   "path": "Characters/FBX/Astronaut_BarbaraTheBee.fbx",
+   "bytes": 4384588,
+   "sha256": "a60a6eea1f1dc3bc80956570c5194af2b12b8b9153c20a0ec7ee9043e733d8c4"
+  },
+  {
+   "path": "Characters/FBX/Astronaut_FernandoTheFlamingo.fbx",
+   "bytes": 4362252,
+   "sha256": "074c572054f7ac7eba59a4eaf82b466fd71124d100f74ae27cc9484904e7c66d"
+  },
+  {
+   "path": "Characters/FBX/Astronaut_FinnTheFrog.fbx",
+   "bytes": 4387372,
+   "sha256": "9ea6eebe579ad5a2281e7b73d2fb024bccae66f59f2e9e6588fc34ec5c9702e5"
+  },
+  {
+   "path": "Characters/FBX/Astronaut_RaeTheRedPanda.fbx",
+   "bytes": 4368764,
+   "sha256": "99c4b851be8c058b205103552f0193ec1ed274587f2b867bbf28786d4565dddf"
+  },
+  {
+   "path": "Characters/FBX/Enemy_ExtraSmall.fbx",
+   "bytes": 331132,
+   "sha256": "a0b5ca261bb9116b2832c85234f261771d0c208de8f07867507f9e53fe7f95e5"
+  },
+  {
+   "path": "Characters/FBX/Enemy_Flying.fbx",
+   "bytes": 351772,
+   "sha256": "87fe72dfb4e72bd5acbd1e9980edd19459a4bd13dfc39d8388126f62ddd120b0"
+  },
+  {
+   "path": "Characters/FBX/Enemy_Large.fbx",
+   "bytes": 3370268,
+   "sha256": "34fa1bdac8a5e8942e7f0a0be401a5698c449b306dc9de38e520111562e1c62a"
+  },
+  {
+   "path": "Characters/FBX/Enemy_Small.fbx",
+   "bytes": 342460,
+   "sha256": "30ff64f768d53630700424b0f2060eeb5015892bcde4ba2a580b0b85dca64575"
+  },
+  {
+   "path": "Characters/FBX/Mech_BarbaraTheBee.fbx",
+   "bytes": 1499388,
+   "sha256": "d835ab5e58aa069a4d7ebb7dec43604fa6314e73024b8c629cf13da580e0a194"
+  },
+  {
+   "path": "Characters/FBX/Mech_FernandoTheFlamingo.fbx",
+   "bytes": 1409372,
+   "sha256": "c644b25179a4b16ead7999af2637776fbf826606e17172e58dfe6dfd8a5f730f"
+  },
+  {
+   "path": "Characters/FBX/Mech_FinnTheFrog.fbx",
+   "bytes": 1474332,
+   "sha256": "1d37abc3cbc0228d6ab821c1acc4b05ac839ac6ae59d6128920d2857c2f29f5b"
+  },
+  {
+   "path": "Characters/FBX/Mech_RaeTheRedPanda.fbx",
+   "bytes": 1414236,
+   "sha256": "0577751162aaa205a1d5429132b521f79488e6337b10d21c32ccf3ea4668cfd3"
+  },
+  {
+   "path": "Characters/GLTF/Astronaut_BarbaraTheBee.gltf",
+   "bytes": 1775147,
+   "sha256": "a63692767e66be75f1f09068f97a19b27be9ca427859c3dcc8889d88e1e1303a"
+  },
+  {
+   "path": "Characters/GLTF/Astronaut_FernandoTheFlamingo.gltf",
+   "bytes": 1707553,
+   "sha256": "68569c1ffb2c861783775dcfd474a0d5f622c643e7ea763c5cc9e06a3d932566"
+  },
+  {
+   "path": "Characters/GLTF/Astronaut_FinnTheFrog.gltf",
+   "bytes": 1747693,
+   "sha256": "a885549a96928e804a32ed82691074fc4faa24a6ffe8c7fde3635d88ea521e37"
+  },
+  {
+   "path": "Characters/GLTF/Astronaut_RaeTheRedPanda.gltf",
+   "bytes": 1778957,
+   "sha256": "521d5fe5e82ac2c0b5a709599205b93b1a3d709373404f95e07b8ffa38f72079"
+  },
+  {
+   "path": "Characters/GLTF/Enemy_ExtraSmall.gltf",
+   "bytes": 163710,
+   "sha256": "36761f354ac411d75a8ae02e92d746f26040615547ddd162f49f29ed7a9d65ec"
+  },
+  {
+   "path": "Characters/GLTF/Enemy_Flying.gltf",
+   "bytes": 284368,
+   "sha256": "b7084886786028345973698bbab9f9a9aa73788defe807b8d47fa342e8559224"
+  },
+  {
+   "path": "Characters/GLTF/Enemy_Large.gltf",
+   "bytes": 1213599,
+   "sha256": "8d950216a131f82691ebec7874cbcf1aab3539cd2bd6db0b73a05da1f938c323"
+  },
+  {
+   "path": "Characters/GLTF/Enemy_Small.gltf",
+   "bytes": 187271,
+   "sha256": "ce4dfac5a8041b7897c4839110ae4b8218c9b8b0e95cdeea7b64c55c8f4e6ed6"
+  },
+  {
+   "path": "Characters/GLTF/Mech_BarbaraTheBee.gltf",
+   "bytes": 877768,
+   "sha256": "ccda8177ceebc325b181f275fe835ba2271250ef67fb3cf435e1eadde21af364"
+  },
+  {
+   "path": "Characters/GLTF/Mech_FernandoTheFlamingo.gltf",
+   "bytes": 784850,
+   "sha256": "f0cb9c81d90138d1ac1eef8829ce2e1e856e2e8ef8b140a5d4f7386a886e6068"
+  },
+  {
+   "path": "Characters/GLTF/Mech_FinnTheFrog.gltf",
+   "bytes": 1037974,
+   "sha256": "2bf97a70893d0f1ba6663ee0ba64f34e57c70ca54396536edf482eebaae62c4f"
+  },
+  {
+   "path": "Characters/GLTF/Mech_RaeTheRedPanda.gltf",
+   "bytes": 775414,
+   "sha256": "5581ef1ac792484ab6909b3cd829c9491ffb21310b5b2a73582d9e098d6aa26d"
+  },
+  {
+   "path": "Characters/OBJ/Astronaut_BarbaraTheBee.mtl",
+   "bytes": 250,
+   "sha256": "e90947aae4a6a2627221bd205cf6b47053362c8e03bdb59bd95ccdc48d39beef"
+  },
+  {
+   "path": "Characters/OBJ/Astronaut_BarbaraTheBee.obj",
+   "bytes": 667797,
+   "sha256": "a754269d44bcd20fa75eadf41bb0ac96562e28e2c459ea3019d7d376bd78d280"
+  },
+  {
+   "path": "Characters/OBJ/Astronaut_FernandoTheFlamingo.mtl",
+   "bytes": 256,
+   "sha256": "5e507d8c84a6096afefce8ae596bf7989925c222a33bd422b703ffecf6cabcfa"
+  },
+  {
+   "path": "Characters/OBJ/Astronaut_FernandoTheFlamingo.obj",
+   "bytes": 613240,
+   "sha256": "c266a95f1843b7540e514382f247e22299987df4c01ab183d1ec9ea9b9c43a16"
+  },
+  {
+   "path": "Characters/OBJ/Astronaut_FinnTheFrog.mtl",
+   "bytes": 248,
+   "sha256": "6d3d2e703902c39fae7bca2ac984caf90edf4ea1963e880a27d24952539925c5"
+  },
+  {
+   "path": "Characters/OBJ/Astronaut_FinnTheFrog.obj",
+   "bytes": 662809,
+   "sha256": "9708ca9b2080b01b70156761cd5be6a830f428ccb633c56e03024296f35f55b2"
+  },
+  {
+   "path": "Characters/OBJ/Astronaut_RaeTheRedPanda.mtl",
+   "bytes": 251,
+   "sha256": "c680f3658a74a31830fb7a9c0b19fc9de5b96050d78c0bf5ad16dcf455a75b97"
+  },
+  {
+   "path": "Characters/OBJ/Astronaut_RaeTheRedPanda.obj",
+   "bytes": 576014,
+   "sha256": "9c9cdf34cd27cc257a8f1fd1a645142647e0e5635325d4aa2e85672df4e33d6f"
+  },
+  {
+   "path": "Characters/OBJ/Enemy_ExtraSmall.mtl",
+   "bytes": 243,
+   "sha256": "0427d965b76995734fc4bde349b2e848cada1b5662c2e7721fb881e3a0133a40"
+  },
+  {
+   "path": "Characters/OBJ/Enemy_ExtraSmall.obj",
+   "bytes": 104259,
+   "sha256": "d9c5a39056bbb9e13578011a60dea5773efa5765d795c4cae0a1b9652e22d4c0"
+  },
+  {
+   "path": "Characters/OBJ/Enemy_Flying.mtl",
+   "bytes": 243,
+   "sha256": "a10033a538d01c218691c82404e67120661499b9b77b0ae29c97fc0be06e25a6"
+  },
+  {
+   "path": "Characters/OBJ/Enemy_Flying.obj",
+   "bytes": 266737,
+   "sha256": "690d856fb5cff20d8e2a21f90227766f6a909421a71f6a114e961034712561ac"
+  },
+  {
+   "path": "Characters/OBJ/Enemy_Large.mtl",
+   "bytes": 238,
+   "sha256": "e946af06dd2f7043ee5a62410429020e450af2f7495565cf5eee4c5555533271"
+  },
+  {
+   "path": "Characters/OBJ/Enemy_Large.obj",
+   "bytes": 341731,
+   "sha256": "106f0a6c53687fab839f8db38d7059d82300afe1709bf2490e378ffee25108c7"
+  },
+  {
+   "path": "Characters/OBJ/Enemy_Small.mtl",
+   "bytes": 238,
+   "sha256": "0e2bb38101b0116af40776b53d7cf6c0509374ac245ef706fac2f32f54703a7b"
+  },
+  {
+   "path": "Characters/OBJ/Enemy_Small.obj",
+   "bytes": 129244,
+   "sha256": "1d2842766f5b0e20af572eb01e8b923ba0dd524d682544bf6b3a70a1cc64392c"
+  },
+  {
+   "path": "Characters/OBJ/Mech_BarbaraTheBee.mtl",
+   "bytes": 245,
+   "sha256": "f56d729a2d85aa45f6b63a0f8a7fb628ef67014d97521d40195a0fbf58e96188"
+  },
+  {
+   "path": "Characters/OBJ/Mech_BarbaraTheBee.obj",
+   "bytes": 503388,
+   "sha256": "ad933fcca9cdffd040aad12f69d9e55f346953a442ff7221034287a0360763d8"
+  },
+  {
+   "path": "Characters/OBJ/Mech_FernandoTheFlamingo.mtl",
+   "bytes": 251,
+   "sha256": "da5d85ac8f22ad5174ca1b17a0c6ee384a50bdd821576ae67149d9d01ad30b17"
+  },
+  {
+   "path": "Characters/OBJ/Mech_FernandoTheFlamingo.obj",
+   "bytes": 291993,
+   "sha256": "10ea758c4c9df663617214534a257efbf172d5287c20732171425e705ade5cc1"
+  },
+  {
+   "path": "Characters/OBJ/Mech_FinnTheFrog.mtl",
+   "bytes": 243,
+   "sha256": "02b768d52ffed0a49e769d2142406574b897cd18a0970f2c3ea8d469785f26f9"
+  },
+  {
+   "path": "Characters/OBJ/Mech_FinnTheFrog.obj",
+   "bytes": 423764,
+   "sha256": "f8bcff9e379cf6a3d3fffc5001d5b143aa2f846f922f85662c3d7768474dd095"
+  },
+  {
+   "path": "Characters/OBJ/Mech_RaeTheRedPanda.mtl",
+   "bytes": 246,
+   "sha256": "883736be3acf918588cceb0d65f9d37aa58ae08cc06136aec608a1fad2fdc45b"
+  },
+  {
+   "path": "Characters/OBJ/Mech_RaeTheRedPanda.obj",
+   "bytes": 270599,
+   "sha256": "96d49f201288be40745fb549f2503882470d18807686244ca2258845b6b08db4"
+  },
+  {
+   "path": "Environment/Blends/Atlas.png",
+   "bytes": 5276,
+   "sha256": "516cefca3254dff7655d7cde0af2a21723f1354172ba2436fd748bb0f038a81a"
+  },
+  {
+   "path": "Environment/Blends/Base_Large.blend",
+   "bytes": 720076,
+   "sha256": "27575d8d293d327824e369f3246c14d73a3ba6e8890dc50b6742a5c8516fd005"
+  },
+  {
+   "path": "Environment/Blends/Building_L.blend",
+   "bytes": 733100,
+   "sha256": "2040c1dc76477bbc22321059dcd81689731457d6afe0b0cb0dda894adfa16782"
+  },
+  {
+   "path": "Environment/Blends/Bush_1.blend",
+   "bytes": 688244,
+   "sha256": "97e5eeba773250ae25620fd622ffcb3e42126b8638923ae8f1c350c38698192a"
+  },
+  {
+   "path": "Environment/Blends/Bush_2.blend",
+   "bytes": 627636,
+   "sha256": "f847da8655e6183e9255ae6b943bcfc9150f8e98642342dd99456b14fab66aa5"
+  },
+  {
+   "path": "Environment/Blends/Bush_3.blend",
+   "bytes": 562252,
+   "sha256": "0e9ec84d0792e166e7bf094bbb9fa9667d5e3481da4a17f362681a02d7340c6d"
+  },
+  {
+   "path": "Environment/Blends/Connector.blend",
+   "bytes": 553052,
+   "sha256": "2d083979cab018949f09ff8a97d1cc90857beb4421ba51895b3693c747b30fc1"
+  },
+  {
+   "path": "Environment/Blends/GeodesicDome.blend",
+   "bytes": 622408,
+   "sha256": "8aff88abbceb8b96c766c569edd7adee8adc85c5e917dcd4806b7c2b46b0cd45"
+  },
+  {
+   "path": "Environment/Blends/Grass_1.blend",
+   "bytes": 532976,
+   "sha256": "56bf8133fa2917461dee804288b1edd03965c9be83a34ecdae17c003c11fd13b"
+  },
+  {
+   "path": "Environment/Blends/Grass_2.blend",
+   "bytes": 521612,
+   "sha256": "8042de03f19342b4f9c651778b173aa05479ec0433c1b99585a12d5837d8e8e2"
+  },
+  {
+   "path": "Environment/Blends/Grass_3.blend",
+   "bytes": 545748,
+   "sha256": "ff4dd727669502d57c29b2fb92a52cba057df6479e063a1ab107ee94975985cb"
+  },
+  {
+   "path": "Environment/Blends/House_Cylinder.blend",
+   "bytes": 602652,
+   "sha256": "9f6add1bbfcd3a7d6a3122bc6f648e1ce0244d14a91b7656a356fe9b1eb1e951"
+  },
+  {
+   "path": "Environment/Blends/House_Door.blend",
+   "bytes": 646148,
+   "sha256": "71f4ab0f1e4ac2def58930663903f3da6fbba15d709f370305632fb8826fc66a"
+  },
+  {
+   "path": "Environment/Blends/House_Long.blend",
+   "bytes": 678132,
+   "sha256": "7be8eb3dadd44df5e7a2332954b974838e4ab8e72448b0b4e829d733f6888843"
+  },
+  {
+   "path": "Environment/Blends/House_Open.blend",
+   "bytes": 601212,
+   "sha256": "b52b42a448f6ef6a82b488e4d29f816c6cd4c4f635d047454444ef3ed547567c"
+  },
+  {
+   "path": "Environment/Blends/House_OpenBack.blend",
+   "bytes": 603280,
+   "sha256": "ee3855a09b73159f867685de0709980b45ffb27b547af374b82925417dcdd084"
+  },
+  {
+   "path": "Environment/Blends/House_Single.blend",
+   "bytes": 597524,
+   "sha256": "ae763c32886ae1f19c9bcdae2d5126dfda466dba79d2ea73eb9851314ddf8aec"
+  },
+  {
+   "path": "Environment/Blends/House_Single_Support.blend",
+   "bytes": 549100,
+   "sha256": "e85102179376631ebb6a9a96cbb21408177edb2b1b7343163b905f928ec653a0"
+  },
+  {
+   "path": "Environment/Blends/MetalSupport.blend",
+   "bytes": 551076,
+   "sha256": "4d3b90b6966d427c88a8c28fff108636bcd7a26327af874f89bbf147fed1970f"
+  },
+  {
+   "path": "Environment/Blends/Planet_1.blend",
+   "bytes": 565004,
+   "sha256": "8f58120ad4cfc7d263ab662903cad931b3ea91bf35b0d6179136165f7ecc83e4"
+  },
+  {
+   "path": "Environment/Blends/Planet_10.blend",
+   "bytes": 743932,
+   "sha256": "1a7e9d42618cc7bf8e03dd520fff9dbbd88cf9c5598e9dc1bfc31a83f769f03f"
+  },
+  {
+   "path": "Environment/Blends/Planet_11.blend",
+   "bytes": 678924,
+   "sha256": "2e792bfca09729e8ff5556491445cd5a8e67f42631d31b46b94296263935f40c"
+  },
+  {
+   "path": "Environment/Blends/Planet_2.blend",
+   "bytes": 565916,
+   "sha256": "650b5d8378ac60794f70069610b2f0ab0366f478f5af5f8d55320de967d9c847"
+  },
+  {
+   "path": "Environment/Blends/Planet_3.blend",
+   "bytes": 695796,
+   "sha256": "a2c3173d26a1b2b807aa1abeb18a5741d57d3e425d8349f2be0a73fbab0af8a6"
+  },
+  {
+   "path": "Environment/Blends/Planet_4.blend",
+   "bytes": 573452,
+   "sha256": "022f1f7c12140b55134f5b06397a9e3546dc8baf50f4cf3585f691483be86d41"
+  },
+  {
+   "path": "Environment/Blends/Planet_5.blend",
+   "bytes": 646036,
+   "sha256": "156bdc1064cfaf486815fecab039e6cf7de093b818a60396bf0c474480823a67"
+  },
+  {
+   "path": "Environment/Blends/Planet_6.blend",
+   "bytes": 667404,
+   "sha256": "9ee97ab3e94ff54f24c780d2bad794dd8b132cef9bb632a9059ad6c5233aa0da"
+  },
+  {
+   "path": "Environment/Blends/Planet_7.blend",
+   "bytes": 708236,
+   "sha256": "a702e8bdfcf90f248bfa136fc72036b321c86d4d9dc5aa8dffbf80b59a140759"
+  },
+  {
+   "path": "Environment/Blends/Planet_8.blend",
+   "bytes": 637476,
+   "sha256": "992ca21f1b2908156cbd6902e528fbf325084a88ba1471d869f4c54cd56f6db6"
+  },
+  {
+   "path": "Environment/Blends/Planet_9.blend",
+   "bytes": 865380,
+   "sha256": "01eaa8aec51b344b59c28c4586dd164790688a1053e726e021fa35f28b09e7c3"
+  },
+  {
+   "path": "Environment/Blends/Plant_1.blend",
+   "bytes": 557748,
+   "sha256": "8ff8784dea11ea6a5dfd64ccd6d47774826fa518dd4c66d36b3b72a74fefd84e"
+  },
+  {
+   "path": "Environment/Blends/Plant_2.blend",
+   "bytes": 528764,
+   "sha256": "0421209842e697972802549ccae213803ea99198a9db3c88baeabb2ac20fcb3b"
+  },
+  {
+   "path": "Environment/Blends/Plant_3.blend",
+   "bytes": 635900,
+   "sha256": "3898a93c3814fc5708440537600b9ae730a30025a797a083dc83a5bfc97ac764"
+  },
+  {
+   "path": "Environment/Blends/Ramp.blend",
+   "bytes": 529008,
+   "sha256": "27d59570ee1baae5e31c43af5007c1cbd79492fefca003cae916ecd203e846a3"
+  },
+  {
+   "path": "Environment/Blends/Rock_1.blend",
+   "bytes": 532252,
+   "sha256": "bfa21c478aca49bbc950c0838bab9157dd0b0a94b8f576da64ffa13ee9e31139"
+  },
+  {
+   "path": "Environment/Blends/Rock_2.blend",
+   "bytes": 531692,
+   "sha256": "5162120d7b5fbabe18c74cfaa1858c29ff8699663c1db5b1b9c716f8259b3922"
+  },
+  {
+   "path": "Environment/Blends/Rock_3.blend",
+   "bytes": 532252,
+   "sha256": "758b14cf93a867221dd266491c5e885e7f8d0b1a942cb2c588b656981f7d3e02"
+  },
+  {
+   "path": "Environment/Blends/Rock_4.blend",
+   "bytes": 551868,
+   "sha256": "fde351d6483bfb066063968a445fad346bf9bac1e72ae428883cc627742077be"
+  },
+  {
+   "path": "Environment/Blends/Rock_Large_1.blend",
+   "bytes": 531996,
+   "sha256": "bc3140e96b9896076a6c230adc8799478f74d81e6aef331877f6974f973eebe9"
+  },
+  {
+   "path": "Environment/Blends/Rock_Large_2.blend",
+   "bytes": 550204,
+   "sha256": "1347700c28639347938a17afeec22f693e808f25d7fdad7bda8a9c052f236459"
+  },
+  {
+   "path": "Environment/Blends/Rock_Large_3.blend",
+   "bytes": 551020,
+   "sha256": "6a5120147b4d809dac855093c212d49e8eb25afc9968dabf2c16e1747eba51de"
+  },
+  {
+   "path": "Environment/Blends/Roof_Antenna.blend",
+   "bytes": 547908,
+   "sha256": "3dcaa8ee777932ac8fe34eeaf466bff40a57c94e9db591150eaef00fda3767d3"
+  },
+  {
+   "path": "Environment/Blends/Roof_Opening.blend",
+   "bytes": 538956,
+   "sha256": "82fab8f846b7d9f3164fd08a3e8c7eaf39e3950bcc5b7d73ae3dd00274a92a62"
+  },
+  {
+   "path": "Environment/Blends/Roof_Radar.blend",
+   "bytes": 587728,
+   "sha256": "a60204d0edb82359c806921e67edf0c141f30cc0bb25acb9bb4c1dbd39757bfc"
+  },
+  {
+   "path": "Environment/Blends/Roof_VentL.blend",
+   "bytes": 522916,
+   "sha256": "5f4b774fd76bd988d3547d1fcb9c5dc78119bd8a572665d0d33a6558c3e91491"
+  },
+  {
+   "path": "Environment/Blends/SolarPanel_Ground.blend",
+   "bytes": 542236,
+   "sha256": "6486500fee314428e1dd17da6f5924580320231614c2aabff6edadbea3c348db"
+  },
+  {
+   "path": "Environment/Blends/SolarPanel_Roof.blend",
+   "bytes": 576688,
+   "sha256": "6368f7c949c4bf8b1ac86af4ddae82e52ffab8360c337b8ea99ea998bc30cb30"
+  },
+  {
+   "path": "Environment/Blends/SolarPanel_Structure.blend",
+   "bytes": 622956,
+   "sha256": "17235df7cd76d8c8bb5b51d98a28a2a8df0a5115e362262b3a1d48f01b427207"
+  },
+  {
+   "path": "Environment/Blends/Stairs.blend",
+   "bytes": 533936,
+   "sha256": "1ee0b59c93fa82d94bd2e690ea1aabf706c402c215f49490b73e3e256ccb1c0a"
+  },
+  {
+   "path": "Environment/Blends/Tree_Blob_1.blend",
+   "bytes": 1020724,
+   "sha256": "7bee0608c30d21a82133ac2ffdd999f619769b1c3f8fa14bcf09b91c677af6b8"
+  },
+  {
+   "path": "Environment/Blends/Tree_Blob_2.blend",
+   "bytes": 994948,
+   "sha256": "9c3db6abdf109ae8d2ba226f32bd073393ee21aba079cfe178ea547d9c445ddc"
+  },
+  {
+   "path": "Environment/Blends/Tree_Blob_3.blend",
+   "bytes": 664372,
+   "sha256": "2c6dbc037e06c56e209c76956252c9fbb0daf764a6f3dd23e1a41473bbaf1d1a"
+  },
+  {
+   "path": "Environment/Blends/Tree_Floating_1.blend",
+   "bytes": 698728,
+   "sha256": "fa73bbdacd78406d63904c7b1ec6d04ed816f8fbd45227b6d727e66de3c609af"
+  },
+  {
+   "path": "Environment/Blends/Tree_Floating_2.blend",
+   "bytes": 821060,
+   "sha256": "54008ae52da4bff8a7fc5974b4fd082919948511dc6e4d4adfff7bd4cc034de8"
+  },
+  {
+   "path": "Environment/Blends/Tree_Floating_3.blend",
+   "bytes": 823492,
+   "sha256": "fe3493b6cfdd72878d6adcbc3b510a9116c35e69f38b9049c91f32469866aff5"
+  },
+  {
+   "path": "Environment/Blends/Tree_Lava_1.blend",
+   "bytes": 615920,
+   "sha256": "7c75d49906a6f8fbe6d5cdd55ddcf508df38f5320433cd52c8c94af32aecde43"
+  },
+  {
+   "path": "Environment/Blends/Tree_Lava_2.blend",
+   "bytes": 607832,
+   "sha256": "43b1bd0f9e69f673cbac9e0df8bd621d5e0f3d0771a460475dde4953ee673e80"
+  },
+  {
+   "path": "Environment/Blends/Tree_Lava_3.blend",
+   "bytes": 596888,
+   "sha256": "9dfb2b9a5815e1240caaaa64d16b482606f75504845bd2c7bac35f4371fd7f93"
+  },
+  {
+   "path": "Environment/Blends/Tree_Light_1.blend",
+   "bytes": 692540,
+   "sha256": "c7b431c78a95e93e79a0a5e677a0fa5a2abfa890ee26cfa84c69743fa891ff37"
+  },
+  {
+   "path": "Environment/Blends/Tree_Light_2.blend",
+   "bytes": 597804,
+   "sha256": "4b072c706511f686487ce9bcab1b10c8311fe33f16ca2c0d30d64f377c280960"
+  },
+  {
+   "path": "Environment/Blends/Tree_Spikes_1.blend",
+   "bytes": 716916,
+   "sha256": "814ad175d9b0726ed7d0a5943a95315843d2dc15e04a09a22d3144059c34696e"
+  },
+  {
+   "path": "Environment/Blends/Tree_Spikes_2.blend",
+   "bytes": 649264,
+   "sha256": "4d5b6e8496cf81ed2cd9880170822174145267535a23089be9e75248dcae0759"
+  },
+  {
+   "path": "Environment/Blends/Tree_Spiral_1.blend",
+   "bytes": 570896,
+   "sha256": "a484dad35fc307765ef90533a7825dce27691f07626dac6e9245b93ff3f0ba89"
+  },
+  {
+   "path": "Environment/Blends/Tree_Spiral_2.blend",
+   "bytes": 627680,
+   "sha256": "1219ebed453be270c05172e196b89212c1429e5206a1ed8183e6ccf548eefbfc"
+  },
+  {
+   "path": "Environment/Blends/Tree_Spiral_3.blend",
+   "bytes": 611264,
+   "sha256": "8433f9eacd934d8d000f3daf1e2d89b5bea6d5590b23a4b5c727609c78b2983e"
+  },
+  {
+   "path": "Environment/Blends/Tree_Swirl_1.blend",
+   "bytes": 667176,
+   "sha256": "f48b76fc03f78d126d6ac9afb67c3cf1ab70bb81690f474a12097a6428176079"
+  },
+  {
+   "path": "Environment/Blends/Tree_Swirl_2.blend",
+   "bytes": 598776,
+   "sha256": "4cccd57111e5b1bb4807da6df1b07278207e3872bda90d2e8db852555ab4764b"
+  },
+  {
+   "path": "Environment/FBX/Base_Large.fbx",
+   "bytes": 94604,
+   "sha256": "4bb5788f766a4569f86da2b3c3a236574efb18d3adb665f20313fa96f5201c73"
+  },
+  {
+   "path": "Environment/FBX/Building_L.fbx",
+   "bytes": 91404,
+   "sha256": "11aa88058f5e90eab5c838db7cab690606f89445a56afc87940a51eb8aec3cb8"
+  },
+  {
+   "path": "Environment/FBX/Bush_1.fbx",
+   "bytes": 83148,
+   "sha256": "f1151b6af2c7c3af63a77ec7a1b8692af643a88081cfdb9dabb2aa77332cec36"
+  },
+  {
+   "path": "Environment/FBX/Bush_2.fbx",
+   "bytes": 59308,
+   "sha256": "7259273355a05a459aa8bbfbee2bd5cabb0efd7465f42a4a2e43c9555a2681a6"
+  },
+  {
+   "path": "Environment/FBX/Bush_3.fbx",
+   "bytes": 31996,
+   "sha256": "251ec2fd8183596f3efa3e6974c939971ed1af1c0663dd3d159eb9ae2ad1cf3e"
+  },
+  {
+   "path": "Environment/FBX/Connector.fbx",
+   "bytes": 27276,
+   "sha256": "8734668162f0e059412641af7936a347f68a37f7067745f979c8b59ccbdf6fbe"
+  },
+  {
+   "path": "Environment/FBX/GeodesicDome.fbx",
+   "bytes": 53468,
+   "sha256": "637f6ade7f176af2c8eb38cfcaed7c4fe65002da0b3d2bcfeb57fe03fb69151f"
+  },
+  {
+   "path": "Environment/FBX/Grass_1.fbx",
+   "bytes": 24092,
+   "sha256": "7cd8fc0aba52f3e71e8572b095c1e67f0423588c3c3bcf5f9175bdacd207c25e"
+  },
+  {
+   "path": "Environment/FBX/Grass_2.fbx",
+   "bytes": 17548,
+   "sha256": "af17c13788c1e4667af83a69a7092e2933d9416fc83ef4a99ee45d4776cc6266"
+  },
+  {
+   "path": "Environment/FBX/Grass_3.fbx",
+   "bytes": 27900,
+   "sha256": "f24b983e11a5b63935e018620d979c936a47cbde3fd13c28496aefd92911047e"
+  },
+  {
+   "path": "Environment/FBX/House_Cylinder.fbx",
+   "bytes": 45180,
+   "sha256": "c7b83655529c414d0c6feba274b01fb5530b6d68a79c941845a31fd7c96e1fa1"
+  },
+  {
+   "path": "Environment/FBX/House_Door.fbx",
+   "bytes": 15724,
+   "sha256": "aa33256221767c3d8999ac13cee377061bfeda6eba0324b6101e9187ffccbeba"
+  },
+  {
+   "path": "Environment/FBX/House_Long.fbx",
+   "bytes": 67644,
+   "sha256": "456db9ae918c4ff4b46395792d87c89eeb592148dd24058db73576a96b627f20"
+  },
+  {
+   "path": "Environment/FBX/House_Open.fbx",
+   "bytes": 44972,
+   "sha256": "7e16a74b18d26cdc824eb4a5a7cf52a8dc80d3a4e45298aa80a54583fad7dfad"
+  },
+  {
+   "path": "Environment/FBX/House_OpenBack.fbx",
+   "bytes": 44780,
+   "sha256": "7ff36db53f99cde8ce1d9318b0df07f915c9669a3f24bac4e81ecf7a10f3b139"
+  },
+  {
+   "path": "Environment/FBX/House_Single.fbx",
+   "bytes": 44492,
+   "sha256": "8f17e4c19be4115e82f970f673b0c51b98b4b47bdb8b8ca9bc658710b90ef4d6"
+  },
+  {
+   "path": "Environment/FBX/House_Single_Support.fbx",
+   "bytes": 26332,
+   "sha256": "6cad2715211d882e3520b61f70dd74d8ad7109ae02ed64802e7dad7a452d4849"
+  },
+  {
+   "path": "Environment/FBX/MetalSupport.fbx",
+   "bytes": 24284,
+   "sha256": "22561c5746549320c6c02acdd43bf2a2e84beb338f299c9e4589f2deaff7618a"
+  },
+  {
+   "path": "Environment/FBX/Planet_1.fbx",
+   "bytes": 330124,
+   "sha256": "922b2512c31671e895335caecacaa38832ba52761f427e3285b35363c0f6ef00"
+  },
+  {
+   "path": "Environment/FBX/Planet_10.fbx",
+   "bytes": 108460,
+   "sha256": "c4c7dfeece77fbaeba40822b71f61e9e99ee56804b855bb16b4229954bb38272"
+  },
+  {
+   "path": "Environment/FBX/Planet_11.fbx",
+   "bytes": 83964,
+   "sha256": "a51ab988a843593a6b644b9e22404f7ff78a531c0cc5c8ddafb18bd190def4a4"
+  },
+  {
+   "path": "Environment/FBX/Planet_2.fbx",
+   "bytes": 341132,
+   "sha256": "5e2e46756a2444d96b55dfd1aecebeb02323485d21d58d1732908f034d68c7d5"
+  },
+  {
+   "path": "Environment/FBX/Planet_3.fbx",
+   "bytes": 84636,
+   "sha256": "3eda7724eed87adf3e303e18b3fbf7e5375e9e5b4f7a7f71619ee1010d790012"
+  },
+  {
+   "path": "Environment/FBX/Planet_4.fbx",
+   "bytes": 343148,
+   "sha256": "8161e47524ef5bbbb45f70b847b1f76a6895e03d0553a26c699dc455053ce445"
+  },
+  {
+   "path": "Environment/FBX/Planet_5.fbx",
+   "bytes": 65884,
+   "sha256": "095f9644eaf4b1055b3f7e64a8fa8545b934e27f83a64c200ab7af3019373a4a"
+  },
+  {
+   "path": "Environment/FBX/Planet_6.fbx",
+   "bytes": 73852,
+   "sha256": "dae0afe9c8afa339f2e93ee5ecb6ce7e987181520f2be2a8924ccb42369d9140"
+  },
+  {
+   "path": "Environment/FBX/Planet_7.fbx",
+   "bytes": 93676,
+   "sha256": "0135f113d2f201805ba25ce8e9ff544e4d502e0dd266bec840794ab1d3333016"
+  },
+  {
+   "path": "Environment/FBX/Planet_8.fbx",
+   "bytes": 63756,
+   "sha256": "8b0590d385c62050273f9d4f7a91d22a356022a70d67e7f4f84d1c8aef6d37d5"
+  },
+  {
+   "path": "Environment/FBX/Planet_9.fbx",
+   "bytes": 102796,
+   "sha256": "f89fcdd22e347b4f3260dffdc3dd0307efa07102080c00ac6bbec9b011a334ac"
+  },
+  {
+   "path": "Environment/FBX/Plant_1.fbx",
+   "bytes": 29644,
+   "sha256": "b923beb71f099143204ca8e72c3274c9922d4c9a8723c99665201a457c273228"
+  },
+  {
+   "path": "Environment/FBX/Plant_2.fbx",
+   "bytes": 20812,
+   "sha256": "e96580ab991dcf6b10c42edc48e753be1497c3c95e980dca0c34579bd212ccbc"
+  },
+  {
+   "path": "Environment/FBX/Plant_3.fbx",
+   "bytes": 64236,
+   "sha256": "4665997263ae4c5ac87bfdccb1622737fc3270c94599fb25fd082e28c8f6b19d"
+  },
+  {
+   "path": "Environment/FBX/Ramp.fbx",
+   "bytes": 18716,
+   "sha256": "0b7ec7032641694c6176c4d128c6ddd96354e291e08aed73bdd7c5341a08177b"
+  },
+  {
+   "path": "Environment/FBX/Rock_1.fbx",
+   "bytes": 22396,
+   "sha256": "3578ece758d5ed798a7afaf2431c16bbc121aae1651f14515f30a8422e0810cd"
+  },
+  {
+   "path": "Environment/FBX/Rock_2.fbx",
+   "bytes": 22172,
+   "sha256": "fe92e7fdd1aa45733a6fd9f5b95bbb09f36583c5b845ac5b4fbc58352bdfef6e"
+  },
+  {
+   "path": "Environment/FBX/Rock_3.fbx",
+   "bytes": 22364,
+   "sha256": "2456e32229c06ea486c8cf881f985aa005bd37531de82845c3ef994b6c34b82c"
+  },
+  {
+   "path": "Environment/FBX/Rock_4.fbx",
+   "bytes": 31164,
+   "sha256": "e53b0f095f63401ac560e710631d4694d61a61d0bee3ef03cf94703cf2b9875c"
+  },
+  {
+   "path": "Environment/FBX/Rock_Large_1.fbx",
+   "bytes": 22236,
+   "sha256": "4800321e7c15111bae2fee4ba8847213197bc05a66acceab5707336dfc316693"
+  },
+  {
+   "path": "Environment/FBX/Rock_Large_2.fbx",
+   "bytes": 30636,
+   "sha256": "36c8963f3b84dd624ba49fd39695ab6033105cec7ea49e69ca4c749c63a49d36"
+  },
+  {
+   "path": "Environment/FBX/Rock_Large_3.fbx",
+   "bytes": 30732,
+   "sha256": "0bae6acfa009b29228566cf14e78a54066c1bbfd00706d24fbaa1584f36a23ba"
+  },
+  {
+   "path": "Environment/FBX/Roof_Antenna.fbx",
+   "bytes": 25900,
+   "sha256": "93f9235ab34e0bf317be461f101c03c70a0d3ec2122a3281dc54398736f4426b"
+  },
+  {
+   "path": "Environment/FBX/Roof_Opening.fbx",
+   "bytes": 23228,
+   "sha256": "abd7526f5b83188c305ea62897a2324a4a139ad1a33cbd58ea0843a4bb449919"
+  },
+  {
+   "path": "Environment/FBX/Roof_Radar.fbx",
+   "bytes": 40972,
+   "sha256": "4f71d235de2ddc6af60c79b97bc3780e838d0495ef0178ae15d31f37d1d093ba"
+  },
+  {
+   "path": "Environment/FBX/Roof_VentL.fbx",
+   "bytes": 17996,
+   "sha256": "3a864d912da19cff7357ba826898ec09c6cf6ad4cff30f284acd20e6d91a0782"
+  },
+  {
+   "path": "Environment/FBX/SolarPanel_Ground.fbx",
+   "bytes": 21868,
+   "sha256": "a843f6cfc4759d38d649135acc95a35f33bbebd6c5d76a77442009e22a3f04df"
+  },
+  {
+   "path": "Environment/FBX/SolarPanel_Roof.fbx",
+   "bytes": 33324,
+   "sha256": "cd642f1f480fa6c7fde4d9a5f28c09c5f5019c6c06b3c7f3dcf574d753cb7887"
+  },
+  {
+   "path": "Environment/FBX/SolarPanel_Structure.fbx",
+   "bytes": 44044,
+   "sha256": "c7b83618c212536249417db0ed6701ba732459c00ba24bc22030a4e1ff66911c"
+  },
+  {
+   "path": "Environment/FBX/Stairs.fbx",
+   "bytes": 19116,
+   "sha256": "6649f52a0968ee1328e23120d58e74d0450879809043b771caea92e3e56f6554"
+  },
+  {
+   "path": "Environment/FBX/Tree_Blob_1.fbx",
+   "bytes": 199724,
+   "sha256": "f856dd31e5d11e65f585e491be30bfadf5e4aaf52acfa724b7202b7daa66d58b"
+  },
+  {
+   "path": "Environment/FBX/Tree_Blob_2.fbx",
+   "bytes": 191308,
+   "sha256": "e864b724ea25e29f33629f17d2145605d60bff80560e8099bb0a50ccac610e41"
+  },
+  {
+   "path": "Environment/FBX/Tree_Blob_3.fbx",
+   "bytes": 68620,
+   "sha256": "17627c61d4e282272927faaa020b5968845dabb1ad24930cd72a4d6075ded374"
+  },
+  {
+   "path": "Environment/FBX/Tree_Floating_1.fbx",
+   "bytes": 80556,
+   "sha256": "624fbb10915fdb8e99d01a621fec1d16066f46d8d4a1949338adef0ca92684f9"
+  },
+  {
+   "path": "Environment/FBX/Tree_Floating_2.fbx",
+   "bytes": 125052,
+   "sha256": "8eabf1899fe49b08b1f5f09a2a76be6efb3081cf7b38090abae3947e4983e142"
+  },
+  {
+   "path": "Environment/FBX/Tree_Floating_3.fbx",
+   "bytes": 125100,
+   "sha256": "448ec50ff91dd2ed5ac6143e5cea95548d3453a58291731f7ca1e093cbdbff35"
+  },
+  {
+   "path": "Environment/FBX/Tree_Lava_1.fbx",
+   "bytes": 52908,
+   "sha256": "e8698d1fcae6d3a49f7fb3bebacd2e206abb828d7579e18dca7c62975589e3c7"
+  },
+  {
+   "path": "Environment/FBX/Tree_Lava_2.fbx",
+   "bytes": 50076,
+   "sha256": "afa89739e3ce57c059eabb080b55b5826887dadca6d185708346a1b3d6426ffe"
+  },
+  {
+   "path": "Environment/FBX/Tree_Lava_3.fbx",
+   "bytes": 47308,
+   "sha256": "1b3067814203e163f1b103511cb7e814522c90201cb89a5f81d3ae775e7c70c2"
+  },
+  {
+   "path": "Environment/FBX/Tree_Light_1.fbx",
+   "bytes": 76812,
+   "sha256": "ba393a522ead1bad70da89749c59a42f31a22c5308fad4c778e999eaf67a61af"
+  },
+  {
+   "path": "Environment/FBX/Tree_Light_2.fbx",
+   "bytes": 45164,
+   "sha256": "229483467687679702fd17adfb3fbe790f63a1a8181544f0145b8fcafc11bfd2"
+  },
+  {
+   "path": "Environment/FBX/Tree_Spikes_1.fbx",
+   "bytes": 85612,
+   "sha256": "5bcdf6d7fe9997f5cd04017dd8277d339fd6f770df94823d97e4388814065197"
+  },
+  {
+   "path": "Environment/FBX/Tree_Spikes_2.fbx",
+   "bytes": 63756,
+   "sha256": "d9217d851498230891ffc67e0d3c4b55f0f4d2edc35597e0ce950820523575ee"
+  },
+  {
+   "path": "Environment/FBX/Tree_Spiral_1.fbx",
+   "bytes": 40172,
+   "sha256": "4f2b3991715570d577f1813b0b594e752b021e678304dae40fd3adec142c479b"
+  },
+  {
+   "path": "Environment/FBX/Tree_Spiral_2.fbx",
+   "bytes": 66988,
+   "sha256": "aaa8c440a47f7898292e6817d5af862ea535a590aca9c46d7df72b975d6f8c0a"
+  },
+  {
+   "path": "Environment/FBX/Tree_Spiral_3.fbx",
+   "bytes": 58284,
+   "sha256": "0e2752d00ef1f5fb0f1c60a9576b600ea35a86cb3f3c0e4486cc09797e33cc25"
+  },
+  {
+   "path": "Environment/FBX/Tree_Swirl_1.fbx",
+   "bytes": 71580,
+   "sha256": "b940c5003b2fd10dd01433b9525057816a10bfbe090cac25b555de055c37afd5"
+  },
+  {
+   "path": "Environment/FBX/Tree_Swirl_2.fbx",
+   "bytes": 45100,
+   "sha256": "626d3f16b198c9dda7e4852b8b3c26b272440a10b8eb63ea0f73ff7e2c9d78bb"
+  },
+  {
+   "path": "Environment/GLTF/Base_Large.gltf",
+   "bytes": 164167,
+   "sha256": "08fd1b72cd1a8656e48129323bc0b6286ed6eb5870674d1bab3cd72b4d883605"
+  },
+  {
+   "path": "Environment/GLTF/Building_L.gltf",
+   "bytes": 175908,
+   "sha256": "051c3b61baa9953658a46153e5f1adb401d6b20179be8b41d34ce5a4b2e84f40"
+  },
+  {
+   "path": "Environment/GLTF/Bush_1.gltf",
+   "bytes": 104424,
+   "sha256": "3d59f183e37dd47ea781b0621e5694eac22fed9ef7751c9525e998692db10e89"
+  },
+  {
+   "path": "Environment/GLTF/Bush_2.gltf",
+   "bytes": 72721,
+   "sha256": "3a99e5e077bff7a8df6665723597563b93e48efb7fd64a1ee2c58b3403272aae"
+  },
+  {
+   "path": "Environment/GLTF/Bush_3.gltf",
+   "bytes": 32103,
+   "sha256": "08ec060218b7ffbc1352d576d5a933a3280346489c6a5c937d28375411c7bc8f"
+  },
+  {
+   "path": "Environment/GLTF/Connector.gltf",
+   "bytes": 31511,
+   "sha256": "fcb637ff07af33fc2ecd9debd1a89a8f07dfb08c36c2c01db306754ced548982"
+  },
+  {
+   "path": "Environment/GLTF/GeodesicDome.gltf",
+   "bytes": 115880,
+   "sha256": "7abb59cfad09370fcb5f1508951fd4a630318a896a088cef55ff70ae2d04a942"
+  },
+  {
+   "path": "Environment/GLTF/Grass_1.gltf",
+   "bytes": 20794,
+   "sha256": "6cee71d1a8c13ab726eebe9510f5d44a92eb457153a949763d5be32fb9a37c3e"
+  },
+  {
+   "path": "Environment/GLTF/Grass_2.gltf",
+   "bytes": 13530,
+   "sha256": "977bedd1dce77081f3b3de7e75fba85ef639c5c2cc7cc56426eaa69a9c003a5b"
+  },
+  {
+   "path": "Environment/GLTF/Grass_3.gltf",
+   "bytes": 29865,
+   "sha256": "e4050f8c7609bdd21a33b4470901c79bb9afda23f414d335480903c0b130f739"
+  },
+  {
+   "path": "Environment/GLTF/House_Cylinder.gltf",
+   "bytes": 66395,
+   "sha256": "58d4f1edd8cf81f670184cc2678436366dd2b83a25f475b76809c74edd78ad9a"
+  },
+  {
+   "path": "Environment/GLTF/House_Long.gltf",
+   "bytes": 143586,
+   "sha256": "bab70c73d473e5567a4a9888da13dc458981e87ec983820135339e5b05d19303"
+  },
+  {
+   "path": "Environment/GLTF/House_Open.gltf",
+   "bytes": 55554,
+   "sha256": "ef7d304210d1c4a326d07f1c2f0027568df904723b23a260794a0e0cbaa08fae"
+  },
+  {
+   "path": "Environment/GLTF/House_OpenBack.gltf",
+   "bytes": 56393,
+   "sha256": "21cbe209e55764974a4714a9d245e8750b4eae22eeca9b8074747b31ca0d791e"
+  },
+  {
+   "path": "Environment/GLTF/House_Single.gltf",
+   "bytes": 49054,
+   "sha256": "3add23307666ab91cc401ea21d06f85202021d37db0434165f18378bd267e5b1"
+  },
+  {
+   "path": "Environment/GLTF/House_Single_Support.gltf",
+   "bytes": 36715,
+   "sha256": "768adb582ea8a76b5b9d7f71185b58fe7bb0945b79f4ea66ae196b59a67734b8"
+  },
+  {
+   "path": "Environment/GLTF/MetalSupport.gltf",
+   "bytes": 50722,
+   "sha256": "796070d5a2116ede96d7f25f208f665ef810c062fad29112798fdab594967b9f"
+  },
+  {
+   "path": "Environment/GLTF/Planet_1.gltf",
+   "bytes": 146885,
+   "sha256": "1a3070592f759b0e40535d3bd7ccfd5b7eeb6ded15a4c044cff679492ad3688a"
+  },
+  {
+   "path": "Environment/GLTF/Planet_10.gltf",
+   "bytes": 112356,
+   "sha256": "d243331c5b278c182e07bcb164b0023493501a6c7be95003418537be49a88dbe"
+  },
+  {
+   "path": "Environment/GLTF/Planet_11.gltf",
+   "bytes": 109176,
+   "sha256": "84710bfee3594cce221bec1e1b55b2faebc0d8f51bad66a6a4a2943c48cb0851"
+  },
+  {
+   "path": "Environment/GLTF/Planet_2.gltf",
+   "bytes": 151318,
+   "sha256": "89c22ffe2789c8de0e33c8173b0df83ce85d717b6527945d9f4ddfb1dcab642b"
+  },
+  {
+   "path": "Environment/GLTF/Planet_3.gltf",
+   "bytes": 127212,
+   "sha256": "204132d2475472f28cf2fba0e263b3b7341da179ceb5cd3e55b1ec12b64357c0"
+  },
+  {
+   "path": "Environment/GLTF/Planet_4.gltf",
+   "bytes": 129884,
+   "sha256": "c3814e148549397de66710b61bd22a3c90a921296dbf995f65372c0c9ee55745"
+  },
+  {
+   "path": "Environment/GLTF/Planet_5.gltf",
+   "bytes": 62079,
+   "sha256": "c4937c1055d57203e3bf09028df962402ed04d3f9cc052f935ea956ab390caaa"
+  },
+  {
+   "path": "Environment/GLTF/Planet_6.gltf",
+   "bytes": 72451,
+   "sha256": "74d10703160be77339eb02da9f9d3dfda37afd5b93d624f799268f9088917310"
+  },
+  {
+   "path": "Environment/GLTF/Planet_7.gltf",
+   "bytes": 92855,
+   "sha256": "21ac2653724291be5d4da06a4202931cdd9da35e39c57b04296cefacd191d0d0"
+  },
+  {
+   "path": "Environment/GLTF/Planet_8.gltf",
+   "bytes": 54397,
+   "sha256": "76a420bbce6e8a6dfce4b2dd5ea6de8685f932b3c565961e237894822d3c6965"
+  },
+  {
+   "path": "Environment/GLTF/Planet_9.gltf",
+   "bytes": 80936,
+   "sha256": "12855fd0591e4ae9d1d73db6326c1acc87623d582876fb22d3f5d85a0f729716"
+  },
+  {
+   "path": "Environment/GLTF/Plant_1.gltf",
+   "bytes": 31776,
+   "sha256": "93e8f8ff81650db07be87fd893603d285c9cc4d281a1d87d05c432e436831c8a"
+  },
+  {
+   "path": "Environment/GLTF/Plant_2.gltf",
+   "bytes": 17413,
+   "sha256": "8afe6147326dfed4e746b29e543053e6e94d4b928f9745ed2317dfb2f750ffd5"
+  },
+  {
+   "path": "Environment/GLTF/Plant_3.gltf",
+   "bytes": 91864,
+   "sha256": "a77b50f1d1c4c2500baf075f5d859e34b34e3454d64d1da929dd2e1a7a7bf3d9"
+  },
+  {
+   "path": "Environment/GLTF/Ramp.gltf",
+   "bytes": 21721,
+   "sha256": "aa5e56fc7ead246e58c45741759842e1ca30abbb7b4739d8d0e4e02d37282e38"
+  },
+  {
+   "path": "Environment/GLTF/Rock_1.gltf",
+   "bytes": 18607,
+   "sha256": "2d2f7f1a682e3d139f62f1587a21b2b85804beab2e4b3944fa91472c69ca95b6"
+  },
+  {
+   "path": "Environment/GLTF/Rock_2.gltf",
+   "bytes": 18199,
+   "sha256": "58c49713fbcc54c659b332f2570d54ee05ee0c08da62791f7f2fb6aedd2011de"
+  },
+  {
+   "path": "Environment/GLTF/Rock_3.gltf",
+   "bytes": 18393,
+   "sha256": "c9504983124efc901f5009d52244299bfd30e9f696cf85abcb3729598fd0a325"
+  },
+  {
+   "path": "Environment/GLTF/Rock_4.gltf",
+   "bytes": 32968,
+   "sha256": "db46be2ca4d9ee4da80651b2bdeca70b9021b9890981dc1288ecd4fae9f03d67"
+  },
+  {
+   "path": "Environment/GLTF/Rock_Large_1.gltf",
+   "bytes": 18891,
+   "sha256": "a67266c78c6a1c76c2355a00642ed2d4bf829ecda2972cdf708c744de79e50fc"
+  },
+  {
+   "path": "Environment/GLTF/Rock_Large_2.gltf",
+   "bytes": 33337,
+   "sha256": "04854e89c35b54cda8efbe7d5f18f1e2363fc605d98758b4cefe5da29391736a"
+  },
+  {
+   "path": "Environment/GLTF/Rock_Large_3.gltf",
+   "bytes": 33164,
+   "sha256": "722e0054c260ab17a364bceaf4d938b0de969f29a76666698ddd360fe345d199"
+  },
+  {
+   "path": "Environment/GLTF/Roof_Antenna.gltf",
+   "bytes": 33265,
+   "sha256": "7ff93aaad5883906d03e65d46a8d16582551967bfca59101fcab6bdb1a1165a4"
+  },
+  {
+   "path": "Environment/GLTF/Roof_Opening.gltf",
+   "bytes": 24275,
+   "sha256": "c34287377e242250c1ddbf3e221c40ddcb6781ca61df54f0c38fa0559d9c40ff"
+  },
+  {
+   "path": "Environment/GLTF/Roof_Radar.gltf",
+   "bytes": 52639,
+   "sha256": "a519c4ad16a00ffc02e403b2385752cadc33af491f7be2a98631a1c8819374c1"
+  },
+  {
+   "path": "Environment/GLTF/Roof_VentL.gltf",
+   "bytes": 11834,
+   "sha256": "5b6b729f3670c26d14fb27336af3a3c49be8c822f787e7440dcb8e968c0a3ab2"
+  },
+  {
+   "path": "Environment/GLTF/Roof_VentR.gltf",
+   "bytes": 11832,
+   "sha256": "795c2f3a44724dfae5362f0e7f41ed673acd0f3a3e78b8ae47f888aeb14c4f2e"
+  },
+  {
+   "path": "Environment/GLTF/SolarPanel_Ground.gltf",
+   "bytes": 37943,
+   "sha256": "39d73ce1438af148ee802597d683d19e1aba8cdfa060a5ab883f7e54f7c03cad"
+  },
+  {
+   "path": "Environment/GLTF/SolarPanel_Roof.gltf",
+   "bytes": 79692,
+   "sha256": "9417ca3291cd6a4496ea79689a67a6cff1c16782d94a1313d26120530ecb7dfa"
+  },
+  {
+   "path": "Environment/GLTF/SolarPanel_Structure.gltf",
+   "bytes": 135110,
+   "sha256": "b9897db8306a7d5fb00b3dd9d41f9488ce3ced4ef2f619a2fa19cc6f58069b48"
+  },
+  {
+   "path": "Environment/GLTF/Stairs.gltf",
+   "bytes": 24796,
+   "sha256": "cc77ff859a75b4ef79938643f5daf356304ceb0b590d77713c06d70fc2d1043c"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Blob_1.gltf",
+   "bytes": 227362,
+   "sha256": "04e0e6b7d4f29b8f5e6a4d228fa35b6408c75307a7cbcb1a5044fd6cdbfb5d94"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Blob_2.gltf",
+   "bytes": 213750,
+   "sha256": "dec5a4da49743c56c6adb9f5d04e9999ad6eb49c77eae11f105deabae5d005cc"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Blob_3.gltf",
+   "bytes": 83136,
+   "sha256": "c5f5d7ca3df3e1e5bf69b0b60e1134d504d99c19faf8a866add135ec16194955"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Floating_1.gltf",
+   "bytes": 108039,
+   "sha256": "cd384eddf613c8f9599296f3829b4afcca0b388562a1ef96d7d7c5629f6e9cb1"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Floating_2.gltf",
+   "bytes": 180467,
+   "sha256": "017ab0d81b7342ca439e763e70595e1ddf4a95bfb9ffe543d629149b6fe4067e"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Floating_3.gltf",
+   "bytes": 178636,
+   "sha256": "88fdf275d4ead81411aeb94cebe74c94c5a761434a33c8affceb2930f380705a"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Lava_1.gltf",
+   "bytes": 59312,
+   "sha256": "158583e2ea490109b4ad444e0fdf312c45558f85a61ea1aa679db37ec5bdbd35"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Lava_2.gltf",
+   "bytes": 54817,
+   "sha256": "ed74d2a6bb413f49860b547e4c14f362622832786e7b8c9a8d46734e8578b098"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Lava_3.gltf",
+   "bytes": 52168,
+   "sha256": "2b146c993ae72962b333464f0b6a06fd500864bb7a6f9da787d065e20c24413f"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Light_1.gltf",
+   "bytes": 97461,
+   "sha256": "07adca9161a95ad0d03a383020841c9b8636c9b5322e3ba52462b4a555f1a881"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Light_2.gltf",
+   "bytes": 48988,
+   "sha256": "b7418716a00ecd8e7c3d17fba2de389aa777b2da164dc2b605888b1395c5b32d"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Spikes_1.gltf",
+   "bytes": 104086,
+   "sha256": "65627ad74f42944354b0b54a543bab50b6f160ec8f2b9fe2e586385f829aa7be"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Spikes_2.gltf",
+   "bytes": 76382,
+   "sha256": "afc4782a6ce95b446c8821cb92d2b785e883c5cfed127148d7744b23a04f8cb8"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Spiral_1.gltf",
+   "bytes": 42018,
+   "sha256": "9e76828eed0dc34acf41d559961a4a1312f3324ce78d213bda0885c232ce011e"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Spiral_2.gltf",
+   "bytes": 78725,
+   "sha256": "402db40c8ea7d66d369d69c8cb9b03cc467bd051d82c8d78d60f88086ba123b3"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Spiral_3.gltf",
+   "bytes": 68853,
+   "sha256": "f590126ce1992cc3610a234320a0618fb02ddef071f92ffe5b02c6d303de6f92"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Swirl_1.gltf",
+   "bytes": 92659,
+   "sha256": "a58863e1c297c93d962710918f1d97376e42ee3a196161235176d93645020e37"
+  },
+  {
+   "path": "Environment/GLTF/Tree_Swirl_2.gltf",
+   "bytes": 52104,
+   "sha256": "4b77c68bcc7dbf601bc5f09227459ebb65da88dfa193feaeafe4c510aa8b2fa1"
+  },
+  {
+   "path": "Environment/OBJ/Base_Large.mtl",
+   "bytes": 237,
+   "sha256": "624a1084c38ee600684c28735d9a06509bf175f04bc799761be5f6cd67675a72"
+  },
+  {
+   "path": "Environment/OBJ/Base_Large.obj",
+   "bytes": 199648,
+   "sha256": "a907c21b20d88903539c4b64f9142dfce9c3d0b63c87c0d6c938dadfc637f8ee"
+  },
+  {
+   "path": "Environment/OBJ/Building_L.mtl",
+   "bytes": 237,
+   "sha256": "b611b41b59f4e3fd2ff7589929cdb74777c2bcc65145cc55947e0e4a8e9d722e"
+  },
+  {
+   "path": "Environment/OBJ/Building_L.obj",
+   "bytes": 183972,
+   "sha256": "6bb20b1e1601597c8ef39bd0dc8a8430782a5b72e5d089bd783a4985de1187a3"
+  },
+  {
+   "path": "Environment/OBJ/Bush_1.mtl",
+   "bytes": 233,
+   "sha256": "a7905bad9e6a3c7e4c2cc86620893c0d59e267f0aeaa605bf3a51a72e54564e9"
+  },
+  {
+   "path": "Environment/OBJ/Bush_1.obj",
+   "bytes": 166149,
+   "sha256": "198e2db32be14bb3ba8b67166f9a5666f23794c2b34f35e5fd89ccb66f407ae4"
+  },
+  {
+   "path": "Environment/OBJ/Bush_2.mtl",
+   "bytes": 233,
+   "sha256": "d1ec6945d8f7986b95641954b005b5d8af05c09dd50b2b35bf52f2c2452dd346"
+  },
+  {
+   "path": "Environment/OBJ/Bush_2.obj",
+   "bytes": 106873,
+   "sha256": "89d36eb1b39005254b1b134e1755a6dec9d65a96fcb16b6ee4031d20030f8425"
+  },
+  {
+   "path": "Environment/OBJ/Bush_3.mtl",
+   "bytes": 233,
+   "sha256": "f509302aa11d57fffc90dcf20a3dd5edfddd7ee1ce4dcd2b246e9d6a3884aa41"
+  },
+  {
+   "path": "Environment/OBJ/Bush_3.obj",
+   "bytes": 44717,
+   "sha256": "4c96d7b7947356667279ca8f5e3e1f07009e3afb21fba2ae8d44c728c1299148"
+  },
+  {
+   "path": "Environment/OBJ/Connector.mtl",
+   "bytes": 236,
+   "sha256": "578a74f22cdccd0cd008322bc57298f263bc652863bec404dea769b1ceca66dd"
+  },
+  {
+   "path": "Environment/OBJ/Connector.obj",
+   "bytes": 32626,
+   "sha256": "eb3f06a9a1002b62d1bbfd28a2ecd0f62890f2c2846cb5ea56c51014972f7634"
+  },
+  {
+   "path": "Environment/OBJ/GeodesicDome.mtl",
+   "bytes": 239,
+   "sha256": "0a1abf3525c4b1a6f136a067bb966185d68c3cbabff948816741eba111167073"
+  },
+  {
+   "path": "Environment/OBJ/GeodesicDome.obj",
+   "bytes": 106869,
+   "sha256": "4b5dcbda4a699c8c836ee8fc95fb78bae1e6baedffd31cae32e45d92712e06fd"
+  },
+  {
+   "path": "Environment/OBJ/Grass_1.mtl",
+   "bytes": 234,
+   "sha256": "ac624434e3e0dd61e55464877d4e10cd126699b82600b8922ea0c8373a0ccd8a"
+  },
+  {
+   "path": "Environment/OBJ/Grass_1.obj",
+   "bytes": 23135,
+   "sha256": "744f02ef95116a8e108151856d7948556a0b86c7eba79d062b3e97ea980a652f"
+  },
+  {
+   "path": "Environment/OBJ/Grass_2.mtl",
+   "bytes": 234,
+   "sha256": "673df44242060a4eafcb52aa46eeccefb9caf913864b3e9be436c1f8ad2c1533"
+  },
+  {
+   "path": "Environment/OBJ/Grass_2.obj",
+   "bytes": 9288,
+   "sha256": "09b261b76c83f776da6953f6ab354c51cbabaf8fa2eea31cf390869e4fa807b6"
+  },
+  {
+   "path": "Environment/OBJ/Grass_3.mtl",
+   "bytes": 234,
+   "sha256": "64d433eb4e845f165669a51e36c9c601778a88449dd13339ff42ddafe2ec6e88"
+  },
+  {
+   "path": "Environment/OBJ/Grass_3.obj",
+   "bytes": 32094,
+   "sha256": "e3ea5716bf80bafea8947e4a2d4eaa5a08cad607cb02135e65dcdebc8dd503cd"
+  },
+  {
+   "path": "Environment/OBJ/House_Cylinder.mtl",
+   "bytes": 241,
+   "sha256": "6caa681666e8773c4d1ee088621ecd1f9ff7eb813d1007e6f5dc49cf5aa375e6"
+  },
+  {
+   "path": "Environment/OBJ/House_Cylinder.obj",
+   "bytes": 80184,
+   "sha256": "34678ab47031e8e8375a083ec6b5114e0992cbd97d786c782d974dce2e02514d"
+  },
+  {
+   "path": "Environment/OBJ/House_Door.mtl",
+   "bytes": 237,
+   "sha256": "e4b77ef97b9643bd2a5e6fba5341ce1a29b3fd8cc78b426aca7936962b0be4c6"
+  },
+  {
+   "path": "Environment/OBJ/House_Door.obj",
+   "bytes": 6828,
+   "sha256": "1f01e5a092f997cf6312d93128aad3f343c47f59d10b9264d5d97ea48fa4133b"
+  },
+  {
+   "path": "Environment/OBJ/House_Long.mtl",
+   "bytes": 237,
+   "sha256": "e6e88406d29059d22fc7d56abf10795e3ebd9729a604233e3929945bdd5a837e"
+  },
+  {
+   "path": "Environment/OBJ/House_Long.obj",
+   "bytes": 141599,
+   "sha256": "dc44f696262798f6bebad172ac223647ff7075fa6e6d74c7df81ee139caeccb3"
+  },
+  {
+   "path": "Environment/OBJ/House_Open.mtl",
+   "bytes": 237,
+   "sha256": "dd8545dd302fa008776119667a876f8fadf388c1b172c341035bb9e43d9974ab"
+  },
+  {
+   "path": "Environment/OBJ/House_Open.obj",
+   "bytes": 81554,
+   "sha256": "508cab6fa72bee77fba9b7080d396dde1f2aaf0fa97bc02222347925463e95f3"
+  },
+  {
+   "path": "Environment/OBJ/House_OpenBack.mtl",
+   "bytes": 241,
+   "sha256": "c64ab55c702ce1958718f8a3cdb67a43b9d259c90ebe7804803f40622d736ce6"
+  },
+  {
+   "path": "Environment/OBJ/House_OpenBack.obj",
+   "bytes": 79760,
+   "sha256": "bdc4a1e03ef3beaa685dd299e54586ef96bd1557dfd8a8a825db436fde0589ba"
+  },
+  {
+   "path": "Environment/OBJ/House_Single.mtl",
+   "bytes": 239,
+   "sha256": "198fd9dd6227f4eeb0ec6887d83780aa9950b31c2c84738c624d25944f003f8c"
+  },
+  {
+   "path": "Environment/OBJ/House_Single.obj",
+   "bytes": 74983,
+   "sha256": "16abdeff510693ff0606a1aed1401c36f34b41b770f2294b75f9ce18ab9f48c6"
+  },
+  {
+   "path": "Environment/OBJ/House_Single_Support.mtl",
+   "bytes": 247,
+   "sha256": "a803fe0ea3b9e6baa024296996e37c0c9e82c4201bf83eca14f5b4b5a7de83af"
+  },
+  {
+   "path": "Environment/OBJ/House_Single_Support.obj",
+   "bytes": 35209,
+   "sha256": "8cf27afad6f9de863462dfaa1e7e42209d56b369f1d51032b29666757aa03c81"
+  },
+  {
+   "path": "Environment/OBJ/MetalSupport.mtl",
+   "bytes": 239,
+   "sha256": "460b72961e29e551dcabc7a8a7fc83822938ffeb3826865284c87a9f1a7f66c6"
+  },
+  {
+   "path": "Environment/OBJ/MetalSupport.obj",
+   "bytes": 27822,
+   "sha256": "426a7835aa32572a386581b71fda8f40b53d06138d4c59aad0349aff505d7a66"
+  },
+  {
+   "path": "Environment/OBJ/Planet_1.mtl",
+   "bytes": 235,
+   "sha256": "bc18f7bc77772b4fd4db0d84691eea6db9b26e424fda2d23d304a77372ceed15"
+  },
+  {
+   "path": "Environment/OBJ/Planet_1.obj",
+   "bytes": 198878,
+   "sha256": "26c50c8bf08cb906c7cfe4d6517ddf264d18c0de6f498dd1aefe157fd6cfcfeb"
+  },
+  {
+   "path": "Environment/OBJ/Planet_10.mtl",
+   "bytes": 236,
+   "sha256": "a3d861ccf1c9c7aae83caf15f3b32ea0d6740e2276ba0d63ad1e377d75e90838"
+  },
+  {
+   "path": "Environment/OBJ/Planet_10.obj",
+   "bytes": 195533,
+   "sha256": "78cc3282477d9f967e6e382e19d1dfbbc1eada75adac21f56457bf94204f9f1b"
+  },
+  {
+   "path": "Environment/OBJ/Planet_11.mtl",
+   "bytes": 236,
+   "sha256": "77bb3c4a1cdcf035c96c39eac67ebedea9cac35e270c475589d6d59cd0e2825c"
+  },
+  {
+   "path": "Environment/OBJ/Planet_11.obj",
+   "bytes": 153898,
+   "sha256": "5a2f66e5183657a54dd5891783a7332888262ab6fb94e1376bf4104d73362e5d"
+  },
+  {
+   "path": "Environment/OBJ/Planet_2.mtl",
+   "bytes": 235,
+   "sha256": "5c643ede8172db23d820b33b02ff75727aa314227da736e04dee9371a6021e1f"
+  },
+  {
+   "path": "Environment/OBJ/Planet_2.obj",
+   "bytes": 202758,
+   "sha256": "f12b666ef47dce03a952f5b7292c39dfb22fa1ef8b6abc55c928bd1355ee6015"
+  },
+  {
+   "path": "Environment/OBJ/Planet_3.mtl",
+   "bytes": 235,
+   "sha256": "256fb51dd3f4b0f3fd5b1e07fb089050434ad4e76a454ee87ef87f97778d33c6"
+  },
+  {
+   "path": "Environment/OBJ/Planet_3.obj",
+   "bytes": 168352,
+   "sha256": "e059666541235d0462f469608d7b930ff067b28e591f564861d2157fe767f5f8"
+  },
+  {
+   "path": "Environment/OBJ/Planet_4.mtl",
+   "bytes": 235,
+   "sha256": "d2e93e2d3a9225e3dfff004ff78bcf64f86d15ee6879750c34ae2d781d519861"
+  },
+  {
+   "path": "Environment/OBJ/Planet_4.obj",
+   "bytes": 186151,
+   "sha256": "ab2612e68785702f21ce2bfedab19077e32e343a50882289dacd80673f119d6e"
+  },
+  {
+   "path": "Environment/OBJ/Planet_5.mtl",
+   "bytes": 235,
+   "sha256": "0404b6f0905a4a5d162a231703e0808baa07b71fdf6a4e2faa84fb67452b1182"
+  },
+  {
+   "path": "Environment/OBJ/Planet_5.obj",
+   "bytes": 103827,
+   "sha256": "b6cf2734dd2287806ef2c95712891546addd5ec373e93060451ff15a04fc0a6e"
+  },
+  {
+   "path": "Environment/OBJ/Planet_6.mtl",
+   "bytes": 235,
+   "sha256": "d94d226f9c6ddb15c164560258b727e103becf042ce00a71fb47aeb9e16ce911"
+  },
+  {
+   "path": "Environment/OBJ/Planet_6.obj",
+   "bytes": 122134,
+   "sha256": "26b12c980d9c51b4d5bf734a966dba72756e4e1635b604e3c674ae4624638c9c"
+  },
+  {
+   "path": "Environment/OBJ/Planet_7.mtl",
+   "bytes": 235,
+   "sha256": "197d87b8e8ba9c49a3916f4f935b6bd4cd19be140d432dc42518103175dff901"
+  },
+  {
+   "path": "Environment/OBJ/Planet_7.obj",
+   "bytes": 158146,
+   "sha256": "3515d1da86ba90b79cd6200d354699d1a8ef9559b98c0c7873df340857217681"
+  },
+  {
+   "path": "Environment/OBJ/Planet_8.mtl",
+   "bytes": 235,
+   "sha256": "fb54520428c4ad44c37b9de84bfb05cf97e5ff53c953549741a37b5b6477e790"
+  },
+  {
+   "path": "Environment/OBJ/Planet_8.obj",
+   "bytes": 92863,
+   "sha256": "9a06c9d52e84a65648e50019844ac341335d7624f42deb614eb43a71f49db1f6"
+  },
+  {
+   "path": "Environment/OBJ/Planet_9.mtl",
+   "bytes": 235,
+   "sha256": "c5df5e57a4a129de2272280fa7a69d88f35f524613e8cd9e233475534f86458d"
+  },
+  {
+   "path": "Environment/OBJ/Planet_9.obj",
+   "bytes": 161013,
+   "sha256": "f52bbcee91589c64c49c28c1a6adc830df36c731ce05f644ae87f30a20e56555"
+  },
+  {
+   "path": "Environment/OBJ/Plant_1.mtl",
+   "bytes": 234,
+   "sha256": "ccbbf563ed1c5f9ee9eb5a40645ae8656536a5d27508ff8be0f04dbe3a36de40"
+  },
+  {
+   "path": "Environment/OBJ/Plant_1.obj",
+   "bytes": 38437,
+   "sha256": "28807d3946dbe88225071eb37b1890261d2426033b2802e99d2aa0dbcb330941"
+  },
+  {
+   "path": "Environment/OBJ/Plant_2.mtl",
+   "bytes": 234,
+   "sha256": "748c90bc8c5bad9e7e2ca9cc68fee9753c6b8a703d1f8c940a130df20035e26f"
+  },
+  {
+   "path": "Environment/OBJ/Plant_2.obj",
+   "bytes": 15727,
+   "sha256": "8a71561c77449bba11fd8467df2265db7bd5d39fd60e0898696f3a655e851fc1"
+  },
+  {
+   "path": "Environment/OBJ/Plant_3.mtl",
+   "bytes": 234,
+   "sha256": "4550e972aefdeac7f52efd3b670e02df4134c24bc14bce2f35a1c3de09bd701d"
+  },
+  {
+   "path": "Environment/OBJ/Plant_3.obj",
+   "bytes": 122725,
+   "sha256": "87e511fc0fad54d907758946dd65a1bed84c2c9c70ca5bc36fc3f616a0e29579"
+  },
+  {
+   "path": "Environment/OBJ/Ramp.mtl",
+   "bytes": 231,
+   "sha256": "8293f1e788b0bdecf5d7b0e2616c0a6c29a6c63ff72781f786d15783e60057a9"
+  },
+  {
+   "path": "Environment/OBJ/Ramp.obj",
+   "bytes": 14671,
+   "sha256": "64b7c99da1a1ff0b4448e0ac28128bc10b98b55952b6403832375caf5ce0b13a"
+  },
+  {
+   "path": "Environment/OBJ/Rock_1.mtl",
+   "bytes": 233,
+   "sha256": "b393a8b9bb4f81b55a1088269f296487047d742ae87103e2de60b1957e896ede"
+  },
+  {
+   "path": "Environment/OBJ/Rock_1.obj",
+   "bytes": 17766,
+   "sha256": "8e2dc6253bc9844827895bc9d3d02e9dcdf72077f48cbed7f8a6070c053be333"
+  },
+  {
+   "path": "Environment/OBJ/Rock_2.mtl",
+   "bytes": 233,
+   "sha256": "e219f3f71fde1035233487f7b7d70c64e9bbd216eb605e5dfc529d1f7775e8b5"
+  },
+  {
+   "path": "Environment/OBJ/Rock_2.obj",
+   "bytes": 17883,
+   "sha256": "d273c6b089918ec7f298f7045c142e0a68d4b159447a1063efd2a10c40c2634b"
+  },
+  {
+   "path": "Environment/OBJ/Rock_3.mtl",
+   "bytes": 233,
+   "sha256": "32250f49152a3797f76df7f2edb1602adae8152dc3acfdb2b70aa0230b0cf34b"
+  },
+  {
+   "path": "Environment/OBJ/Rock_3.obj",
+   "bytes": 17824,
+   "sha256": "ed9ccc1918ff9791ab5bdd42759b3bcc80a0218e12796d7edf8ef62dce5f553c"
+  },
+  {
+   "path": "Environment/OBJ/Rock_4.mtl",
+   "bytes": 233,
+   "sha256": "eede275ffab0d7503d8e519e4e47c81830111e42f904e0ac440f9d263e3c76b9"
+  },
+  {
+   "path": "Environment/OBJ/Rock_4.obj",
+   "bytes": 37276,
+   "sha256": "45230a14a7a15935be4d5ddcb4bbd6d53c630d08c3017816dafd8b0a6d82cb7a"
+  },
+  {
+   "path": "Environment/OBJ/Rock_Large_1.mtl",
+   "bytes": 239,
+   "sha256": "2c22ea1e0d3b03742d1da3993ee3e73a8e1ddea9a201131c391cd8d2443344a6"
+  },
+  {
+   "path": "Environment/OBJ/Rock_Large_1.obj",
+   "bytes": 17695,
+   "sha256": "042a43002974c83ffdad4a879e481f10b02440606ae2a99441ab2e68c790a9f0"
+  },
+  {
+   "path": "Environment/OBJ/Rock_Large_2.mtl",
+   "bytes": 239,
+   "sha256": "1a2d8e11c99f445e89113ce560cdff7693da19e74aca5474f7f63c259765e56f"
+  },
+  {
+   "path": "Environment/OBJ/Rock_Large_2.obj",
+   "bytes": 35831,
+   "sha256": "6b0cf8467e6776f9d7e8577a50025a1c8e504d7cefd130bbcab46f2e9df16225"
+  },
+  {
+   "path": "Environment/OBJ/Rock_Large_3.mtl",
+   "bytes": 239,
+   "sha256": "feb492f4fdb85453401d086131556fc15b1e38eb453893d77c49e36821b115de"
+  },
+  {
+   "path": "Environment/OBJ/Rock_Large_3.obj",
+   "bytes": 36117,
+   "sha256": "0bf5abb1a0d11542da84c5ccac199ee33d1ba55ace2f0e7daf916fda9ed99475"
+  },
+  {
+   "path": "Environment/OBJ/Roof_Antenna.mtl",
+   "bytes": 239,
+   "sha256": "1ae39eb4fe5b64a665cba5b3d40aa1143f5909a018519130be54e8affcea5d6f"
+  },
+  {
+   "path": "Environment/OBJ/Roof_Antenna.obj",
+   "bytes": 31120,
+   "sha256": "74c5fb0456ad8b790352c6cad7fdc51c8ea6439290a8c875c1f51b37da6cfcc7"
+  },
+  {
+   "path": "Environment/OBJ/Roof_Opening.mtl",
+   "bytes": 239,
+   "sha256": "22adc4ad075215137e5dd7a03900d48fb14b9565f69ab76b5593fb5dc2efc2c8"
+  },
+  {
+   "path": "Environment/OBJ/Roof_Opening.obj",
+   "bytes": 22581,
+   "sha256": "7dada7489507b3553f2032ad33355855971ebbb2b211c0694a93b5ecd336e58f"
+  },
+  {
+   "path": "Environment/OBJ/Roof_Radar.mtl",
+   "bytes": 237,
+   "sha256": "c369596b3998f0cfd2a6150a24bf2fb43edd66559355afcb4214cdad5da2b5e3"
+  },
+  {
+   "path": "Environment/OBJ/Roof_Radar.obj",
+   "bytes": 66822,
+   "sha256": "1246d170a89481e9e900be5f75a645f1adcff256c53d9745a4584deca2dd9ba2"
+  },
+  {
+   "path": "Environment/OBJ/Roof_VentL.mtl",
+   "bytes": 237,
+   "sha256": "a08fdfdeb681a7067509b5b148fec0fbdab5a7990879cd31e0d19b852591702d"
+  },
+  {
+   "path": "Environment/OBJ/Roof_VentL.obj",
+   "bytes": 9047,
+   "sha256": "e75be0712bf2f6cab521266cc9a8625bbad104073c44a75a6d8dde5ed63e2652"
+  },
+  {
+   "path": "Environment/OBJ/SolarPanel_Ground.mtl",
+   "bytes": 244,
+   "sha256": "928e4c649d830b7ad1e226575d1a013267bd7536fd52cf66953b43c4f71ff68c"
+  },
+  {
+   "path": "Environment/OBJ/SolarPanel_Ground.obj",
+   "bytes": 22703,
+   "sha256": "ea15b9f8d3931544f0ee1d32e9ef73e270a59ddd274f1bc8cbc1358114317ae1"
+  },
+  {
+   "path": "Environment/OBJ/SolarPanel_Roof.mtl",
+   "bytes": 242,
+   "sha256": "3b78effdd47de129c9f31a51ac1d0aa6b8fa0c10e283195bcbe24ced4a57554a"
+  },
+  {
+   "path": "Environment/OBJ/SolarPanel_Roof.obj",
+   "bytes": 53470,
+   "sha256": "7046df7fd82286488854376f65661aeda1f79753a8e3ce3dceaf3352e145d94b"
+  },
+  {
+   "path": "Environment/OBJ/SolarPanel_Structure.mtl",
+   "bytes": 247,
+   "sha256": "556ea54804c7f0c45052012d6b4d720828beaa54b439ccce7ffd730c0dc7f0ae"
+  },
+  {
+   "path": "Environment/OBJ/SolarPanel_Structure.obj",
+   "bytes": 89106,
+   "sha256": "01b016455de6acf36ea14c2c3954c7c8256e245f760745dadf81c195a07fb254"
+  },
+  {
+   "path": "Environment/OBJ/Stairs.mtl",
+   "bytes": 233,
+   "sha256": "46a26fd60d2c0c3d2c6260333b837a75796440b0be756d1cb465d76592e5487b"
+  },
+  {
+   "path": "Environment/OBJ/Stairs.obj",
+   "bytes": 18148,
+   "sha256": "63790a62e7cf4487a9469a1571dd5739f7b2c5719bb9a69451cf888a66266199"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Blob_1.mtl",
+   "bytes": 238,
+   "sha256": "d75d293e87f04da0e58c4efe5cc0df0fab75ba9cd4be618777d46aea37b2e723"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Blob_1.obj",
+   "bytes": 453302,
+   "sha256": "1539748c819c8c87317a4a4da67756a3ed6251abbbff0a6af10706b9a1138e9c"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Blob_2.mtl",
+   "bytes": 238,
+   "sha256": "ce49de7ee8c3817b3f00a47fc966d35a891dec6f32ea86f88852d3309ae89384"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Blob_2.obj",
+   "bytes": 424433,
+   "sha256": "ed3381f57e6fc62fe72b0b067c980350dc819645b90e6fbc5603d2a65baa4127"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Blob_3.mtl",
+   "bytes": 238,
+   "sha256": "0ada28757b04073da4d9aa830947bfa8a388a01c7c10a66792c7767f836e93a3"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Blob_3.obj",
+   "bytes": 135287,
+   "sha256": "fa9f81e8ee1181790cde647ed3837689b573795e10421be5a54b3af551e5818c"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Floating_1.mtl",
+   "bytes": 242,
+   "sha256": "d95a9105ec7446d274644ac36ba28ad170829fdc67bf0d6f671073821c976c1a"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Floating_1.obj",
+   "bytes": 170615,
+   "sha256": "764df31fe5535ca8c4383d1cdef6aef043b655e8e3bef1f2a6f3e0e87b46c609"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Floating_2.mtl",
+   "bytes": 242,
+   "sha256": "2c7ea67e2e61b0c5849f15f69c6654ef11f55c82ab54ad6a5a2406ea3c3a9c1e"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Floating_2.obj",
+   "bytes": 291901,
+   "sha256": "acc006e3429e69f17ab4cd5b1a6b592f5abed542e6cc04c197f0add867510eda"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Floating_3.mtl",
+   "bytes": 242,
+   "sha256": "be244cf217c9f2b798fe9cdf6f79383782bb78ac3216e3859f0eea368fe8abf4"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Floating_3.obj",
+   "bytes": 293410,
+   "sha256": "8f76d4d8d49f9b479d8cc5bda7e01472abf30bdd0e1e1f280a6009ddcfe0f213"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Lava_1.mtl",
+   "bytes": 238,
+   "sha256": "5b6b23cf3c388d69003215ac29743176870eae22865fb0787fc911215bbdddf8"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Lava_1.obj",
+   "bytes": 90384,
+   "sha256": "4217b338ae485d9de8b9a66581c9f7149c5f7c98f189dc38cee5d8fd61326c1f"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Lava_2.mtl",
+   "bytes": 238,
+   "sha256": "7966b15aa3764f2b79ad54a877fe27a86fa0ee2f5b3763d3a9a6bb20ac07cbcb"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Lava_2.obj",
+   "bytes": 83522,
+   "sha256": "2210c38ea87746fd3d7e3fb1437428bbe89f37d65aeb2022a45b840c5094a6d9"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Lava_3.mtl",
+   "bytes": 238,
+   "sha256": "df129bf228aaa8947676e0bf0efbaeabf556399fb473617b2e8ab7cb7606c5b9"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Lava_3.obj",
+   "bytes": 76434,
+   "sha256": "15f0381beabab1534db1b71b4e363e666d819c9de6933f9b93a52e043397c762"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Light_1.mtl",
+   "bytes": 239,
+   "sha256": "e97790fed16bd345a0b62838c8c0165dbf59c7f5cdd908645713a6abc560d42a"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Light_1.obj",
+   "bytes": 150906,
+   "sha256": "1f0ef55e93b98a4db4582d9a7838c4816917094dce821372701e4491d4da0f72"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Light_2.mtl",
+   "bytes": 239,
+   "sha256": "97da9876e812d44a8be3cc4882eaa5b987826854f9565eaaa8f008db6e708c3f"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Light_2.obj",
+   "bytes": 75414,
+   "sha256": "2b161450cbfa0e137ec29965e54b3bc99e78713d6ba667914faca6d3263a5d6d"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spikes_1.mtl",
+   "bytes": 240,
+   "sha256": "811ae81e8dc28ef8659fce97602790c6eca2fa59f98f81617385d1bdd0b486b9"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spikes_1.obj",
+   "bytes": 181931,
+   "sha256": "6261e48e82a59dfaa814c5d2d4a5f86b91e42bdce2e74a9b61a51566953d587b"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spikes_2.mtl",
+   "bytes": 240,
+   "sha256": "d6f5646f103ca98612bdb619bcb595d3c8b464a9d2ec64807e67c345904c4f41"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spikes_2.obj",
+   "bytes": 121934,
+   "sha256": "58cbc2529d47be9a585d639f350f6255701a376c8ef8531624d87613ebd0de27"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spiral_1.mtl",
+   "bytes": 240,
+   "sha256": "7680dcdc75e1076ef54d33a73b4bb1491b943017515c1a28ca4cb6b3d0a81c73"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spiral_1.obj",
+   "bytes": 59021,
+   "sha256": "a929620dcfb3ab81ffc1e72b51513cbcfa11fb359d5d1168d8371ded3fc62cc3"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spiral_2.mtl",
+   "bytes": 240,
+   "sha256": "d9e68db259807163876280e20b977e05bfed923726f04f484059972e2688a731"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spiral_2.obj",
+   "bytes": 118593,
+   "sha256": "3c04a1e98368a5dfb946dbbcbe742a0a270f1c49af2affedadc39156b9f7432e"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spiral_3.mtl",
+   "bytes": 240,
+   "sha256": "8ac2a310b42d16e578badbb0cc069b618bfa0a9abf87a8e82011f7816c03813b"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Spiral_3.obj",
+   "bytes": 100432,
+   "sha256": "2e755c986f3194801f18c58ccbea987f2818926df582e5ff87845fbd667449c5"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Swirl_1.mtl",
+   "bytes": 239,
+   "sha256": "54b79a08a27086bc024fc49300fb38ab7172217b37b01572b14d4276ea0d9ac9"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Swirl_1.obj",
+   "bytes": 143956,
+   "sha256": "bdc5306032c2551d936522a636532d3fd8b91f91d9af2856ff78d6555606673c"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Swirl_2.mtl",
+   "bytes": 239,
+   "sha256": "2011c4aa5fb95d534ee0e3360918d0ed7ab93b6c20707ef4d228f49a529faa8b"
+  },
+  {
+   "path": "Environment/OBJ/Tree_Swirl_2.obj",
+   "bytes": 77556,
+   "sha256": "9ff1677c48a088494505e498f2e3fd634ba1b84782a942ed7f23565a9a158102"
+  },
+  {
+   "path": "Items/Blends/Atlas.png",
+   "bytes": 5276,
+   "sha256": "516cefca3254dff7655d7cde0af2a21723f1354172ba2436fd748bb0f038a81a"
+  },
+  {
+   "path": "Items/Blends/Pickup_Bullets.blend",
+   "bytes": 560900,
+   "sha256": "d3fc903bb184a7a0e476797bf92627e2a98579202d2671cd9ec258780f9c7c27"
+  },
+  {
+   "path": "Items/Blends/Pickup_Crate.blend",
+   "bytes": 628604,
+   "sha256": "62603864ad87c70c8bb66c5d35520e3f053c798234f9ee2717865550e68b8531"
+  },
+  {
+   "path": "Items/Blends/Pickup_Health.blend",
+   "bytes": 565020,
+   "sha256": "fd32d6f504d297fc931c95c8fdf44507b23a21d03f6fcaca8af224102f070909"
+  },
+  {
+   "path": "Items/Blends/Pickup_Jar.blend",
+   "bytes": 536164,
+   "sha256": "ccd1d300d58f126f0193a9d6638ac1d8d6779476517b693cf81ccbb3388cc940"
+  },
+  {
+   "path": "Items/Blends/Pickup_KeyCard.blend",
+   "bytes": 533328,
+   "sha256": "b35ec0695e9a468871ea84873af97256fbd395edac842c9f931c3d4ef5446df5"
+  },
+  {
+   "path": "Items/Blends/Pickup_Sphere.blend",
+   "bytes": 653620,
+   "sha256": "f1f823f72e975f0b4142919dd095b52ec9bb10ced7be270cc69c3ec20aac0479"
+  },
+  {
+   "path": "Items/Blends/Pickup_Thunder.blend",
+   "bytes": 530804,
+   "sha256": "2c5e31d8e9270dbae13ede94831e63417808a31015ba66943bbaca513d8d60b6"
+  },
+  {
+   "path": "Items/FBX/Pickup_Bullets.fbx",
+   "bytes": 31388,
+   "sha256": "863010cbc6c978ec1bdcb840db8f344508054167d2be4ead6b68c183ac97dc4b"
+  },
+  {
+   "path": "Items/FBX/Pickup_Crate.fbx",
+   "bytes": 51788,
+   "sha256": "322844fc6a91a004785fe81dfe22736ac22ba7b8ff5de97c76b9e915ecd7826f"
+  },
+  {
+   "path": "Items/FBX/Pickup_Health.fbx",
+   "bytes": 27468,
+   "sha256": "a6162ab849b11c7d486560fdae6924acf5253cb67d47d15990fb91f80b6559f8"
+  },
+  {
+   "path": "Items/FBX/Pickup_Jar.fbx",
+   "bytes": 21884,
+   "sha256": "7529083fa3f832e0ebb1a18969d93a50ca5556eb2e4622208514778338ed7e1c"
+  },
+  {
+   "path": "Items/FBX/Pickup_KeyCard.fbx",
+   "bytes": 20924,
+   "sha256": "6c9184b65d8b22b9e28bffd80cad176065380ac28747247cc7c23caec02f040d"
+  },
+  {
+   "path": "Items/FBX/Pickup_Sphere.fbx",
+   "bytes": 59132,
+   "sha256": "e5408ef09e8e2c9be940fef9abc3cc934f6edb7d43e316750453ee7ce2a061aa"
+  },
+  {
+   "path": "Items/FBX/Pickup_Thunder.fbx",
+   "bytes": 21196,
+   "sha256": "59dba1e4f6a78276e27ac8dfa79af34e0c51e14addc383519688624f071f84ee"
+  },
+  {
+   "path": "Items/GLTF/Pickup_Bullets.gltf",
+   "bytes": 36752,
+   "sha256": "5ad85b4b4ec0f50ea98b174d7f296eac18aacdc08dece59783fda4246cb6b937"
+  },
+  {
+   "path": "Items/GLTF/Pickup_Crate.gltf",
+   "bytes": 96016,
+   "sha256": "15e41b46a3d579cff5935c8551e6c78cacf84e9da4a2873dda2dfea965f060ce"
+  },
+  {
+   "path": "Items/GLTF/Pickup_Health.gltf",
+   "bytes": 58187,
+   "sha256": "3138bcb5c2b8d20ac707de06b027988a23729e3d0cb5fda3362b4490bf385aab"
+  },
+  {
+   "path": "Items/GLTF/Pickup_Jar.gltf",
+   "bytes": 22623,
+   "sha256": "a09482732cb221c2ef88b8cafb0f5ab1d10f802e176ac92f7cad8868920d78b0"
+  },
+  {
+   "path": "Items/GLTF/Pickup_KeyCard.gltf",
+   "bytes": 19987,
+   "sha256": "9aa28355518eee845514cc6ae64202ab1672e86401148f3588ba462857ea6963"
+  },
+  {
+   "path": "Items/GLTF/Pickup_Sphere.gltf",
+   "bytes": 92868,
+   "sha256": "0d326c34dd00fe52ac741bc1c38af41e8695c8b6401d0eb283d9ddc5040c8835"
+  },
+  {
+   "path": "Items/GLTF/Pickup_Thunder.gltf",
+   "bytes": 15578,
+   "sha256": "26f40026c4c744cf1bf6660bc2bc005ae791448bcfae1e154684ecc1e659670b"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Bullets.mtl",
+   "bytes": 241,
+   "sha256": "b975065d6a8ab8c529150e97e7dd512b6024f17e90c7b47356ab372402f78b1f"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Bullets.obj",
+   "bytes": 39511,
+   "sha256": "83ce10cc4284be84ab88102844b51d43d7d0aea8c6634f3ec0fcf671d8ac1e89"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Crate.mtl",
+   "bytes": 239,
+   "sha256": "7c8aba64f9b1ecf6aba86e03e0c8e23905f0d5fb84ff61d48c4d37a63d041f00"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Crate.obj",
+   "bytes": 110989,
+   "sha256": "d49deb2fbe34588a4a279801514edaffa471ea679f5ea7de81c02210938bc3f7"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Health.mtl",
+   "bytes": 240,
+   "sha256": "d3ce5058a6587a54662520fc97e9021df22c430f1af32b734e2a13b4d8add049"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Health.obj",
+   "bytes": 42128,
+   "sha256": "141a36c716e14bef5c1cecc11fe12fd63159e4ea22a9ae6bc3b6f56ea6481ff1"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Jar.mtl",
+   "bytes": 237,
+   "sha256": "c847a09de1dc178ba9701d9c761ae92e08603cf2218d01bd5cd5e654764f6ab7"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Jar.obj",
+   "bytes": 20812,
+   "sha256": "1cf519f3e83355197c9be0368019bbc43da1d67f847518184af29d52d70d1c28"
+  },
+  {
+   "path": "Items/OBJ/Pickup_KeyCard.mtl",
+   "bytes": 241,
+   "sha256": "c16aebd2b85766b9a36fea9dea54126c03d53a66b93d56baae9e2c5f534f02f7"
+  },
+  {
+   "path": "Items/OBJ/Pickup_KeyCard.obj",
+   "bytes": 18176,
+   "sha256": "aec4b06e9db43bb848018c09145cb3d973206eefdcf9ced0c3a27c27b0a1249c"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Sphere.mtl",
+   "bytes": 240,
+   "sha256": "84aa10f564d2ce95a0f1c1fdde6d0990d6130a9225261e858c9d6049f0a165f6"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Sphere.obj",
+   "bytes": 124321,
+   "sha256": "4bb539b0d9b2f6f8c8ddb9f4e59a7b81da67b2bc318364d37cd93fe04d758ab6"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Thunder.mtl",
+   "bytes": 241,
+   "sha256": "bec935e12e2abc44f5f3152c0633509bc0a2305db81c57432d438454adf94136"
+  },
+  {
+   "path": "Items/OBJ/Pickup_Thunder.obj",
+   "bytes": 16652,
+   "sha256": "2c50c5cdf5c5bece6756d6ca0c3b7d7325d01b69c89d5227d48e5b6c37c8e2d7"
+  },
+  {
+   "path": "Vehicles/Blends/Atlas.png",
+   "bytes": 5276,
+   "sha256": "516cefca3254dff7655d7cde0af2a21723f1354172ba2436fd748bb0f038a81a"
+  },
+  {
+   "path": "Vehicles/Blends/Rover_1.blend",
+   "bytes": 1075704,
+   "sha256": "45736d962dfe400563029a4736b6ccd28f66e436e13b62f74b2353a02a64afc1"
+  },
+  {
+   "path": "Vehicles/Blends/Rover_2.blend",
+   "bytes": 1132196,
+   "sha256": "527c860b2f73f6a4b53da8623bb945611109cbc3f46b629867238c5136acd646"
+  },
+  {
+   "path": "Vehicles/Blends/Rover_Round.blend",
+   "bytes": 1060280,
+   "sha256": "99712daa52b80ca536b69f1730c0a2b8693c2a4441736bd1f19925f34e7b748d"
+  },
+  {
+   "path": "Vehicles/Blends/Spaceship_BarbaraTheBee.blend",
+   "bytes": 1284680,
+   "sha256": "b17f0fb49b29c6c3046580edf6dbe15d56f0a14e2180f921509ab3b49bfe5616"
+  },
+  {
+   "path": "Vehicles/Blends/Spaceship_FernandoTheFlamingo.blend",
+   "bytes": 858844,
+   "sha256": "32a86cdd095fe36b9f1ec177166ab640968b40945fb136da1b6296022ca030e0"
+  },
+  {
+   "path": "Vehicles/Blends/Spaceship_FinnTheFrog.blend",
+   "bytes": 928732,
+   "sha256": "ccdaf0028aa72143a50369828b253650fa57a14607743bd0baaf6d958159e6c7"
+  },
+  {
+   "path": "Vehicles/Blends/Spaceship_RaeTheRedPanda.blend",
+   "bytes": 717056,
+   "sha256": "dd284a2f8ed3418e37c8df854cbd91a3b9e39bb715372c8cf81f0b1737e992d6"
+  },
+  {
+   "path": "Vehicles/FBX/Rover_1.fbx",
+   "bytes": 216540,
+   "sha256": "ddad77f60347692aabbdda0aa07c297336d7409eab1dfbdf129ec2f2b28fae60"
+  },
+  {
+   "path": "Vehicles/FBX/Rover_2.fbx",
+   "bytes": 239676,
+   "sha256": "c89dec7cfd95e45e826a81f7644ea96ef95c0c90b7e0897dcc178d25f02457a4"
+  },
+  {
+   "path": "Vehicles/FBX/Rover_Round.fbx",
+   "bytes": 212684,
+   "sha256": "594d654b8f7f403f15c8872d15cd6f9e9603e43c70a73a45762435ab5580d3a3"
+  },
+  {
+   "path": "Vehicles/FBX/Spaceship_BarbaraTheBee.fbx",
+   "bytes": 192156,
+   "sha256": "b08aec8e0edf5a92d39dfba89e04d3349cf737ae846a45e6e46586cf81454788"
+  },
+  {
+   "path": "Vehicles/FBX/Spaceship_FernandoTheFlamingo.fbx",
+   "bytes": 88140,
+   "sha256": "b615444de2df413964fc90d1a3d3bd8a088e3b23079574fa25386ffd9ac568e5"
+  },
+  {
+   "path": "Vehicles/FBX/Spaceship_FinnTheFrog.fbx",
+   "bytes": 116156,
+   "sha256": "cad35a366a7189271ccd15351945ac83941021f2fe269f3f523ec11bb3f0346a"
+  },
+  {
+   "path": "Vehicles/FBX/Spaceship_RaeTheRedPanda.fbx",
+   "bytes": 66812,
+   "sha256": "8835a6f7a5042fd532a3fb23d7d4bbb272d48452063c794a42dda9d2874cd253"
+  },
+  {
+   "path": "Vehicles/GLTF/Rover_1.gltf",
+   "bytes": 441623,
+   "sha256": "45851ac7cb29e01f68b6d70b1bb14767ba6ea0920c2eae6b4a19fcea57d1f805"
+  },
+  {
+   "path": "Vehicles/GLTF/Rover_2.gltf",
+   "bytes": 481320,
+   "sha256": "0af82a03b6e19f301a2a0f67ec33c4e6df4a54aeea3457cec3fcf1b6ad1b9665"
+  },
+  {
+   "path": "Vehicles/GLTF/Rover_Round.gltf",
+   "bytes": 412138,
+   "sha256": "5f575251feddafe7c0e4a091c3fa265efb67b389509d02485f279beb78724df1"
+  },
+  {
+   "path": "Vehicles/GLTF/Spaceship_BarbaraTheBee.gltf",
+   "bytes": 347592,
+   "sha256": "f4c87d25e8ae226f42231b8760e73fbc37441d8be8c880b820125130073743e7"
+  },
+  {
+   "path": "Vehicles/GLTF/Spaceship_FernandoTheFlamingo.gltf",
+   "bytes": 220654,
+   "sha256": "91965162f9c6f81064969e2325c4c8f2e264c55328ed27761b5c699e4ad1b1f8"
+  },
+  {
+   "path": "Vehicles/GLTF/Spaceship_FinnTheFrog.gltf",
+   "bytes": 245407,
+   "sha256": "1d34827551a230e009a9c0b1746159d9299cd1de334b516992de8710008a6956"
+  },
+  {
+   "path": "Vehicles/GLTF/Spaceship_RaeTheRedPanda.gltf",
+   "bytes": 142993,
+   "sha256": "5197520f8c0085efefb31e1ead9b37c7f121db5940376460e4e87670016bf7e2"
+  },
+  {
+   "path": "Vehicles/OBJ/Rover_1.mtl",
+   "bytes": 234,
+   "sha256": "469ddea6155d1b2b0c00585fe2370f73f6d2893c88c4554375ae2837ac81983f"
+  },
+  {
+   "path": "Vehicles/OBJ/Rover_1.obj",
+   "bytes": 531432,
+   "sha256": "205ef91899ec6ea9b33e72f6eaf313893a20d236b9e721bb2f058c94d84d9cb4"
+  },
+  {
+   "path": "Vehicles/OBJ/Rover_2.mtl",
+   "bytes": 238,
+   "sha256": "4e2bc1424538141c48a52f556ca917467c7f2393b136958656cf447975acaa82"
+  },
+  {
+   "path": "Vehicles/OBJ/Rover_2.obj",
+   "bytes": 597645,
+   "sha256": "fc85e8e65a1803b38dad82e564f72ea17470f64e69ae2ba243e7cb20ccc09415"
+  },
+  {
+   "path": "Vehicles/OBJ/Rover_Round.mtl",
+   "bytes": 238,
+   "sha256": "6c24fabc78c432edf3ad9fb220a6e41b2875f9a42a85d4bbbbb692b48ae5aa58"
+  },
+  {
+   "path": "Vehicles/OBJ/Rover_Round.obj",
+   "bytes": 520065,
+   "sha256": "dea93fe81e5ed28d2147bf97d33dc582b74be458e7ead576143a6bbfc4564a21"
+  },
+  {
+   "path": "Vehicles/OBJ/Spaceship_BarbaraTheBee.mtl",
+   "bytes": 250,
+   "sha256": "6343d6c3926571e682439296fba81acd3ebfdc069f47699465399b3de8e06777"
+  },
+  {
+   "path": "Vehicles/OBJ/Spaceship_BarbaraTheBee.obj",
+   "bytes": 468496,
+   "sha256": "525d9b596e90490fc58ce51bc04f54a1bf82505eddc364857302fa6732cd1730"
+  },
+  {
+   "path": "Vehicles/OBJ/Spaceship_FernandoTheFlamingo.mtl",
+   "bytes": 256,
+   "sha256": "bb606ea66d7b86d1914741dc601990dff8a3310d35c386c3db30dd5ad2eafe9d"
+  },
+  {
+   "path": "Vehicles/OBJ/Spaceship_FernandoTheFlamingo.obj",
+   "bytes": 186120,
+   "sha256": "6a45d6925add3d0cae77125a5481b15f05b42b6bf7203378b5d6e76f902a373a"
+  },
+  {
+   "path": "Vehicles/OBJ/Spaceship_FinnTheFrog.mtl",
+   "bytes": 248,
+   "sha256": "4a9e8aea6ffba66e5dab2b86e664294312ee45f36649590931eec382afd9b504"
+  },
+  {
+   "path": "Vehicles/OBJ/Spaceship_FinnTheFrog.obj",
+   "bytes": 249112,
+   "sha256": "1a6b2310e3c1b01583c1652f0c2a742dda65e106b874995e425309207eeb04a7"
+  },
+  {
+   "path": "Vehicles/OBJ/Spaceship_RaeTheRedPanda.mtl",
+   "bytes": 251,
+   "sha256": "85fbd5444f2b25996ee5c075154a1565f92a0e797a8d0807fe06f20ef7b15ec2"
+  },
+  {
+   "path": "Vehicles/OBJ/Spaceship_RaeTheRedPanda.obj",
+   "bytes": 131884,
+   "sha256": "0bec8ebe4614014c8e2a9d75836dce5748578fafb1be84f716af7a48b4aa126b"
+  }
+ ]
+}
