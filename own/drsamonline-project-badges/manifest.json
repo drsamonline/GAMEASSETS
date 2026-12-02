@@ -1,0 +1,1196 @@
+{
+ "slug": "drsamonline-project-badges",
+ "source_repo": "https://github.com/drsamonline/drsamonline",
+ "file_count": 198,
+ "total_bytes": 79782,
+ "files": [
+  {
+   "path": "a2z.svg",
+   "bytes": 386,
+   "sha256": "53aa46ada4a613db8e8c0215f52aeca9636611f920d8c1e9b8c7feb279548586",
+   "origin": "drsamonline/assets/pills/a2z.svg"
+  },
+  {
+   "path": "abhilekh.svg",
+   "bytes": 396,
+   "sha256": "fb217540c1ddfd2ff75d975f025c5dfbe5a0c7629a493a72e100af7ae99ddc09",
+   "origin": "drsamonline/assets/pills/abhilekh.svg"
+  },
+  {
+   "path": "accent-oracle.svg",
+   "bytes": 409,
+   "sha256": "91d55ec762300feafa1c56571ce80d6d4e6ad8e544f569c057793e4b538fc2d8",
+   "origin": "drsamonline/assets/pills/accent-oracle.svg"
+  },
+  {
+   "path": "aethelgard-games.svg",
+   "bytes": 415,
+   "sha256": "d4910d0719e86d31bfc816ae8ec5c26ca937aeca9124fa7299a208cc75c5cdfe",
+   "origin": "drsamonline/assets/pills/aethelgard-games.svg"
+  },
+  {
+   "path": "aethelgard-rpg-engine.svg",
+   "bytes": 425,
+   "sha256": "84a1872bc24fd0a5743b6e5e4280fb4529b7c19c8e5a7e68b2a64372816507be",
+   "origin": "drsamonline/assets/pills/aethelgard-rpg-engine.svg"
+  },
+  {
+   "path": "ai-bridge.svg",
+   "bytes": 398,
+   "sha256": "dc108f3defbef792420cc81ed323b82e03fd3b6a3344a09c0e24fc8a0a02af10",
+   "origin": "drsamonline/assets/pills/ai-bridge.svg"
+  },
+  {
+   "path": "all4one.svg",
+   "bytes": 394,
+   "sha256": "e2bb0b1e457b6c1a8f97029bafcf7ca385c723d68e6ef4da85d620a3c0eb31c1",
+   "origin": "drsamonline/assets/pills/all4one.svg"
+  },
+  {
+   "path": "ambient-sound-studio.svg",
+   "bytes": 423,
+   "sha256": "08f69e6b5696102556f7b8ae4f985c926f4c8a2fd4d7f8bd0ab019b830214a99",
+   "origin": "drsamonline/assets/pills/ambient-sound-studio.svg"
+  },
+  {
+   "path": "app-argue.svg",
+   "bytes": 398,
+   "sha256": "fb21432a067b0b73c75a20d14fdf5d19bb038d47fd6f450c5cd9b09881c9e1fb",
+   "origin": "drsamonline/assets/pills/app-argue.svg"
+  },
+  {
+   "path": "app-attention.svg",
+   "bytes": 409,
+   "sha256": "1dbe65f3513773a3e45fadeae1be48bdc075a5080e69712359f0d6fde099e45e",
+   "origin": "drsamonline/assets/pills/app-attention.svg"
+  },
+  {
+   "path": "app-babel.svg",
+   "bytes": 398,
+   "sha256": "e1b31c4297b83935a878d3f44f03789eb79c7fa95f297854a799e689cebf85b6",
+   "origin": "drsamonline/assets/pills/app-babel.svg"
+  },
+  {
+   "path": "app-belief.svg",
+   "bytes": 400,
+   "sha256": "5a1f37d2612792366540a4466c6cc752afc07a479b670d8c5af2ea65c7b664ac",
+   "origin": "drsamonline/assets/pills/app-belief.svg"
+  },
+  {
+   "path": "app-builder.svg",
+   "bytes": 402,
+   "sha256": "52dec7ad1d96cf9177d969f1d8bc32c6ed8864c73ae3f7106b724ce58216b217",
+   "origin": "drsamonline/assets/pills/app-builder.svg"
+  },
+  {
+   "path": "app-calm-room.svg",
+   "bytes": 409,
+   "sha256": "be211a23b5b54eb160e0bcb6fd92969ec1c3e02192461ff31772a354c8598bd4",
+   "origin": "drsamonline/assets/pills/app-calm-room.svg"
+  },
+  {
+   "path": "app-carrier.svg",
+   "bytes": 402,
+   "sha256": "76a7456cc48807f990e81740a116a09e86f7f29c3e72824cca6cffab0a4087aa",
+   "origin": "drsamonline/assets/pills/app-carrier.svg"
+  },
+  {
+   "path": "app-claim.svg",
+   "bytes": 398,
+   "sha256": "126dc31be737e00fb9895de9382ca2261783c30b2cf0c899f3eb6a382bd40274",
+   "origin": "drsamonline/assets/pills/app-claim.svg"
+  },
+  {
+   "path": "app-clip-loom.svg",
+   "bytes": 409,
+   "sha256": "ea97b735cfc9e1afb20ce77a46d52ee8b747fdfb6e712c62768dd396d5ad6726",
+   "origin": "drsamonline/assets/pills/app-clip-loom.svg"
+  },
+  {
+   "path": "app-companion-forge.svg",
+   "bytes": 421,
+   "sha256": "5c850cac2a05a3ab87b5635c68852a6cd5b1c6a7f114874e7e7cc79807b3894c",
+   "origin": "drsamonline/assets/pills/app-companion-forge.svg"
+  },
+  {
+   "path": "app-daily-doodle.svg",
+   "bytes": 415,
+   "sha256": "4a1629dbb37b33d1e24c1e9575af7c4c9db02d2ed8cd016e7d7e193e793e99f3",
+   "origin": "drsamonline/assets/pills/app-daily-doodle.svg"
+  },
+  {
+   "path": "app-decay.svg",
+   "bytes": 398,
+   "sha256": "9427c17650f111ba0ea0f387258a16550e5fdee40388a21cb1763c5226852cdf",
+   "origin": "drsamonline/assets/pills/app-decay.svg"
+  },
+  {
+   "path": "app-doc-diff.svg",
+   "bytes": 404,
+   "sha256": "2dd0fc80fb167c23efd8acb7599f567c94eedb7c5d3b7972776104e6b6cae412",
+   "origin": "drsamonline/assets/pills/app-doc-diff.svg"
+  },
+  {
+   "path": "app-encrypted-case-log.svg",
+   "bytes": 427,
+   "sha256": "885b5231677d552aa04d2d36978911ab2ef8afaec5cd111cefb6f8721a9a95f2",
+   "origin": "drsamonline/assets/pills/app-encrypted-case-log.svg"
+  },
+  {
+   "path": "app-endpoints.svg",
+   "bytes": 409,
+   "sha256": "a693c49d28240c507f3db9228be9aa196b27460c080c4b5df34f224f02da07c7",
+   "origin": "drsamonline/assets/pills/app-endpoints.svg"
+  },
+  {
+   "path": "app-esoteric.svg",
+   "bytes": 404,
+   "sha256": "1ae81b3d583cd71054b2aa660cbec0f5feeabcd7f5db31cc8762552623a1ebb5",
+   "origin": "drsamonline/assets/pills/app-esoteric.svg"
+  },
+  {
+   "path": "app-field-kit.svg",
+   "bytes": 406,
+   "sha256": "4a469b81cd55916f40487f6327526b93fc4b9a2c31111507424a500a18f750b0",
+   "origin": "drsamonline/assets/pills/app-field-kit.svg"
+  },
+  {
+   "path": "app-hearth.svg",
+   "bytes": 400,
+   "sha256": "a88b42b05a44015e6055f17b6ec4d03cee26b555320a61259c805a28d85b68fe",
+   "origin": "drsamonline/assets/pills/app-hearth.svg"
+  },
+  {
+   "path": "app-image-toolkit.svg",
+   "bytes": 417,
+   "sha256": "41c58106c574a8177c9452c8bc8cfc39a68ad93dde4bab67735dbfef3f137814",
+   "origin": "drsamonline/assets/pills/app-image-toolkit.svg"
+  },
+  {
+   "path": "app-jacquard.svg",
+   "bytes": 407,
+   "sha256": "3e23130074489f3791a7083b41664f410444259767f924ef5722af05a7700a41",
+   "origin": "drsamonline/assets/pills/app-jacquard.svg"
+  },
+  {
+   "path": "app-lantern.svg",
+   "bytes": 402,
+   "sha256": "3fcf1c10d3ff1b6e7f98b5b9697f883f6b02745e2e8c5a7547e0000a1bee0c86",
+   "origin": "drsamonline/assets/pills/app-lantern.svg"
+  },
+  {
+   "path": "app-ledger.svg",
+   "bytes": 400,
+   "sha256": "3bce5b82827936c09de1d62b3481829ffc3ffc0488d1c43a69029262ba3b0ae6",
+   "origin": "drsamonline/assets/pills/app-ledger.svg"
+  },
+  {
+   "path": "app-mail-merge.svg",
+   "bytes": 411,
+   "sha256": "73ab235799d9306074146e7ef35e81ce0bf43ab60ead0744a72272115a5c2768",
+   "origin": "drsamonline/assets/pills/app-mail-merge.svg"
+  },
+  {
+   "path": "app-memory-palace.svg",
+   "bytes": 417,
+   "sha256": "bc8ed964e3c82d477dff6a32825a86e624dee26116bcc6e445cf8cc818c10e44",
+   "origin": "drsamonline/assets/pills/app-memory-palace.svg"
+  },
+  {
+   "path": "app-memory.svg",
+   "bytes": 400,
+   "sha256": "d27ca39cff1a057e436e29c8c6e454b02ee035261c7b344db963afcff5142379",
+   "origin": "drsamonline/assets/pills/app-memory.svg"
+  },
+  {
+   "path": "app-mind-kit.svg",
+   "bytes": 404,
+   "sha256": "f0574331a3ddc4adfc5c3979827a061a6d0a8918c0ec4d7e909d1d542425a4c4",
+   "origin": "drsamonline/assets/pills/app-mind-kit.svg"
+  },
+  {
+   "path": "app-minutes.svg",
+   "bytes": 402,
+   "sha256": "62fcf2a6933aab924dbb4aff7fe7397f72b90bfc3612a2fb8f0af85fc7690e8a",
+   "origin": "drsamonline/assets/pills/app-minutes.svg"
+  },
+  {
+   "path": "app-monitor.svg",
+   "bytes": 402,
+   "sha256": "ab3a28f4048844a522b3e71b028e0d2728e828a79dff7b8a4c6ce0c385fcf654",
+   "origin": "drsamonline/assets/pills/app-monitor.svg"
+  },
+  {
+   "path": "app-nearby.svg",
+   "bytes": 400,
+   "sha256": "d49965670715b4f66f368303255046f418e8eb793b27c6d339e4f9efde40920d",
+   "origin": "drsamonline/assets/pills/app-nearby.svg"
+  },
+  {
+   "path": "app-nest.svg",
+   "bytes": 396,
+   "sha256": "341118da2cf15ed2440af210a48d3c8ab322fcca515da83828f617a446ebaba2",
+   "origin": "drsamonline/assets/pills/app-nest.svg"
+  },
+  {
+   "path": "app-opd-register.svg",
+   "bytes": 415,
+   "sha256": "44c99b77cb7d16e516501e5ceadce939a0d48314afd3dbeb5d78ccb0b6cea63c",
+   "origin": "drsamonline/assets/pills/app-opd-register.svg"
+  },
+  {
+   "path": "app-open-when-bad.svg",
+   "bytes": 417,
+   "sha256": "c390ce2ff09362f47595f1f3985a10d789e8bbf4fc1a18e800da61187f0f56fa",
+   "origin": "drsamonline/assets/pills/app-open-when-bad.svg"
+  },
+  {
+   "path": "app-oracle.svg",
+   "bytes": 400,
+   "sha256": "6582258992eda06f145f530bded24b4b3bbd2dc45b24444a31928e9b4ff238e8",
+   "origin": "drsamonline/assets/pills/app-oracle.svg"
+  },
+  {
+   "path": "app-organon-reader.svg",
+   "bytes": 419,
+   "sha256": "7d1a5e432785f70da63c3a5909eb5445e8d39ce02934d7effac7fe499486f8f6",
+   "origin": "drsamonline/assets/pills/app-organon-reader.svg"
+  },
+  {
+   "path": "app-palimpsest.svg",
+   "bytes": 411,
+   "sha256": "aa8a2e89cf44c37c2cd5a7a072652934c798153e2ef3877a4635eda9a83ca067",
+   "origin": "drsamonline/assets/pills/app-palimpsest.svg"
+  },
+  {
+   "path": "app-panchang.svg",
+   "bytes": 407,
+   "sha256": "6c3db4752722bd37f863485dc8d85bfca98f44a765edbc195923885162011d99",
+   "origin": "drsamonline/assets/pills/app-panchang.svg"
+  },
+  {
+   "path": "app-pantry.svg",
+   "bytes": 400,
+   "sha256": "3a611ee45d1e3627ae3fff05bffc98f3be8e6d81b44445cd436b0c2f803cfd8e",
+   "origin": "drsamonline/assets/pills/app-pantry.svg"
+  },
+  {
+   "path": "app-paperwork.svg",
+   "bytes": 409,
+   "sha256": "0125367b700c327ed17d04441675848ceb3ff9ecb266e7860f6bce1a06e07778",
+   "origin": "drsamonline/assets/pills/app-paperwork.svg"
+  },
+  {
+   "path": "app-poets-studio.svg",
+   "bytes": 415,
+   "sha256": "7c61fd587f5fb50daa570218fea085145de60c65075b2a7b88327f25f92f2f34",
+   "origin": "drsamonline/assets/pills/app-poets-studio.svg"
+  },
+  {
+   "path": "app-quorum.svg",
+   "bytes": 400,
+   "sha256": "03f8d93c29c659136a3bc71e1692b3a53920e53b153dbb8648547daf9f8c6ff0",
+   "origin": "drsamonline/assets/pills/app-quorum.svg"
+  },
+  {
+   "path": "app-rally.svg",
+   "bytes": 398,
+   "sha256": "bbd2e0591f81157ca430dc29fa15e2b5bfa830841f2486ccd35b2294149ee727",
+   "origin": "drsamonline/assets/pills/app-rally.svg"
+  },
+  {
+   "path": "app-repair.svg",
+   "bytes": 400,
+   "sha256": "7804865a7da79e8a27373e2a4100c93c13dd6481957dea7f08098979ec46eb9d",
+   "origin": "drsamonline/assets/pills/app-repair.svg"
+  },
+  {
+   "path": "app-rota.svg",
+   "bytes": 396,
+   "sha256": "1817b9b860223172dead5b469d3af030ce8007efebd97bcbbe345364f3622c30",
+   "origin": "drsamonline/assets/pills/app-rota.svg"
+  },
+  {
+   "path": "app-semaphore.svg",
+   "bytes": 409,
+   "sha256": "8a5ca1caa5411ba8e811e3059d71b74280851287feab2cf3d191a272bd996595",
+   "origin": "drsamonline/assets/pills/app-semaphore.svg"
+  },
+  {
+   "path": "app-stethoscope.svg",
+   "bytes": 413,
+   "sha256": "a2c4954f14bdbc6d58273d00f0b4042425cb8b0919aec76dfa74a36c38baf093",
+   "origin": "drsamonline/assets/pills/app-stethoscope.svg"
+  },
+  {
+   "path": "app-story-engine.svg",
+   "bytes": 415,
+   "sha256": "56e94b51346d981b7e6edb71d77d63fd2b32a04509d406801f6897c0624816f2",
+   "origin": "drsamonline/assets/pills/app-story-engine.svg"
+  },
+  {
+   "path": "app-study.svg",
+   "bytes": 398,
+   "sha256": "675e3833b71ef5802c4d4c26a384693891c0497a6d2a0114ec5bcc4bf9d517b4",
+   "origin": "drsamonline/assets/pills/app-study.svg"
+  },
+  {
+   "path": "app-sundial.svg",
+   "bytes": 402,
+   "sha256": "09f364885a99bd1b0db69280a5ec203932341808e17de8944d707a24dc062b8f",
+   "origin": "drsamonline/assets/pills/app-sundial.svg"
+  },
+  {
+   "path": "app-symbiote.svg",
+   "bytes": 407,
+   "sha256": "5bfce96a242cd2bce755e13dcefd9911f5111464772218021b7118b2f24d8f53",
+   "origin": "drsamonline/assets/pills/app-symbiote.svg"
+  },
+  {
+   "path": "app-thermals.svg",
+   "bytes": 407,
+   "sha256": "19543038c6a1b7b6cb25da70b4ece7a771ecfd62f0c76f2287d69b02619d262c",
+   "origin": "drsamonline/assets/pills/app-thermals.svg"
+  },
+  {
+   "path": "app-voice.svg",
+   "bytes": 398,
+   "sha256": "6c129fad4e500f63bb760b919746d71ba7e60fd171e41f6ad80826e95122a16c",
+   "origin": "drsamonline/assets/pills/app-voice.svg"
+  },
+  {
+   "path": "app-weft-puzzles.svg",
+   "bytes": 415,
+   "sha256": "f48475282308807868985b01b5f8714f770d32cff3ab779e294623676df225b1",
+   "origin": "drsamonline/assets/pills/app-weft-puzzles.svg"
+  },
+  {
+   "path": "art-kit.svg",
+   "bytes": 394,
+   "sha256": "e0d25e800473ac665210ed0d7e37adcff111200215b8b544a48386006746c925",
+   "origin": "drsamonline/assets/pills/art-kit.svg"
+  },
+  {
+   "path": "astro-kit.svg",
+   "bytes": 398,
+   "sha256": "cb97a3233c65971b10f2c3aa1926bc094bcd642eaba3b024231970d7b9b60e3f",
+   "origin": "drsamonline/assets/pills/astro-kit.svg"
+  },
+  {
+   "path": "audio-kit.svg",
+   "bytes": 398,
+   "sha256": "f3e708d2dd44786eab9e7bac4ed06854c70caaaefbfc77f1bf9825be2812d1cb",
+   "origin": "drsamonline/assets/pills/audio-kit.svg"
+  },
+  {
+   "path": "audit.svg",
+   "bytes": 390,
+   "sha256": "05a226f78f5567c43be8bdf5d959c094606b996a3f283137be15e22b59da4a71",
+   "origin": "drsamonline/assets/pills/audit.svg"
+  },
+  {
+   "path": "backup.svg",
+   "bytes": 392,
+   "sha256": "b3c9df87abc73fb72f05a3943a3d29e9bae47eaaf9ebc8acc32f0fc690d5edbf",
+   "origin": "drsamonline/assets/pills/backup.svg"
+  },
+  {
+   "path": "base-bench.svg",
+   "bytes": 400,
+   "sha256": "8a30e1393639db9e1b36830ce52ee8ecdce9639435679ae9d5b284d25f2d0a13",
+   "origin": "drsamonline/assets/pills/base-bench.svg"
+  },
+  {
+   "path": "blinkcode-ai.svg",
+   "bytes": 404,
+   "sha256": "02cb945b28bafe9d39349bff0e7e1eb26bfb8d0e1801e18ce11c97e23adb1b81",
+   "origin": "drsamonline/assets/pills/blinkcode-ai.svg"
+  },
+  {
+   "path": "blinktransfer.svg",
+   "bytes": 409,
+   "sha256": "f381719d82c6c612367fdd7213d5387ff1d75c92e734afb514087e124e06c250",
+   "origin": "drsamonline/assets/pills/blinktransfer.svg"
+  },
+  {
+   "path": "bmi-bmr-tdee-macros-fluid-calculator.svg",
+   "bytes": 456,
+   "sha256": "43199457a96469ded8c73ec124a1ad525ab4ba00ff781df81311612161034fa6",
+   "origin": "drsamonline/assets/pills/bmi-bmr-tdee-macros-fluid-calculator.svg"
+  },
+  {
+   "path": "boericke-repertory.svg",
+   "bytes": 419,
+   "sha256": "c24a874942666042e29aed240fa867a4095002350d0b9871b6c2483c7aaa29f4",
+   "origin": "drsamonline/assets/pills/boericke-repertory.svg"
+  },
+  {
+   "path": "book-kit.svg",
+   "bytes": 396,
+   "sha256": "2d42bbea20af166d0c83c4e88219a3bfa83bcec182a79431efc3474cf6f01e1c",
+   "origin": "drsamonline/assets/pills/book-kit.svg"
+  },
+  {
+   "path": "canteen-lan.svg",
+   "bytes": 402,
+   "sha256": "355cbac66f52ff66db938790d93253802b1a441e2481e89b98e6f40f2d33ddbb",
+   "origin": "drsamonline/assets/pills/canteen-lan.svg"
+  },
+  {
+   "path": "case-kit.svg",
+   "bytes": 396,
+   "sha256": "40fe7705052e0a5240318cf107a8cde11a7d01e9bfb4c7681ee8211e5e96ce45",
+   "origin": "drsamonline/assets/pills/case-kit.svg"
+  },
+  {
+   "path": "chalk-lan.svg",
+   "bytes": 398,
+   "sha256": "68f22ffbae54f92a26d161892b008cd651ada62d369b6abd87892a9b90a17e5b",
+   "origin": "drsamonline/assets/pills/chalk-lan.svg"
+  },
+  {
+   "path": "cldr.svg",
+   "bytes": 388,
+   "sha256": "c72cc6cb87f5e25cfa38603a1f118d620638bec97abddbc1af434bff86b33f7f",
+   "origin": "drsamonline/assets/pills/cldr.svg"
+  },
+  {
+   "path": "cobble.svg",
+   "bytes": 392,
+   "sha256": "2a77748b72fdd7aefc2f5ef2b6001f6b3e0ef12565faa81b280713f9b0d4078b",
+   "origin": "drsamonline/assets/pills/cobble.svg"
+  },
+  {
+   "path": "code-kit.svg",
+   "bytes": 396,
+   "sha256": "f422055b50496253d5b220949ca7ff2777dbae8c8791e3b32f8043af3410ddf8",
+   "origin": "drsamonline/assets/pills/code-kit.svg"
+  },
+  {
+   "path": "compfactory.svg",
+   "bytes": 402,
+   "sha256": "c4a9b65f0eedfe8c862d11525fcd51bcc5ab6fd94d5a7c2b2bb12360c200c90a",
+   "origin": "drsamonline/assets/pills/compfactory.svg"
+  },
+  {
+   "path": "compress-kit.svg",
+   "bytes": 404,
+   "sha256": "fdedf0fd739747f09ed7fd17562afd11208c91f860200881bf0c2c3b30c81ee4",
+   "origin": "drsamonline/assets/pills/compress-kit.svg"
+  },
+  {
+   "path": "conqueror-os.svg",
+   "bytes": 407,
+   "sha256": "b4f8c92cbecf672cdce3b42d70309248dbd7dc9d1cdc1466e8714bf25af20de7",
+   "origin": "drsamonline/assets/pills/conqueror-os.svg"
+  },
+  {
+   "path": "control-panel.svg",
+   "bytes": 409,
+   "sha256": "6b4a0a44254227fdfeb25e179aded364486cd2dd513c54b20c65a90f448a10aa",
+   "origin": "drsamonline/assets/pills/control-panel.svg"
+  },
+  {
+   "path": "corefit-md.svg",
+   "bytes": 400,
+   "sha256": "27a7a536b6f5bc4e13679de7229faf3bba6d525f2689f718fab08f0c8c05d4bc",
+   "origin": "drsamonline/assets/pills/corefit-md.svg"
+  },
+  {
+   "path": "corpus-extendum-vault-01.svg",
+   "bytes": 431,
+   "sha256": "70dc8a19bbad63e3155da7e48ea17a6b88066d7ab1971a4a3c29d9111b98e31e",
+   "origin": "drsamonline/assets/pills/corpus-extendum-vault-01.svg"
+  },
+  {
+   "path": "corpus-extendum.svg",
+   "bytes": 413,
+   "sha256": "f2a9cf95e5d6d31ebe198caa0969250b9a37e72b4b86c11869dd33ad66ba78e7",
+   "origin": "drsamonline/assets/pills/corpus-extendum.svg"
+  },
+  {
+   "path": "count-audio.svg",
+   "bytes": 382,
+   "sha256": "09e13b0f8f2eb64c5f0b5292264baf7e70ce4ff9b9308b4e634c2d340e5291a9",
+   "origin": "drsamonline/assets/pills/count-audio.svg"
+  },
+  {
+   "path": "count-business.svg",
+   "bytes": 384,
+   "sha256": "e30b048bd16b000ddd986a919adafb22dccefed5553e92dbd2abf389d797b671",
+   "origin": "drsamonline/assets/pills/count-business.svg"
+  },
+  {
+   "path": "count-chce.svg",
+   "bytes": 382,
+   "sha256": "2cd53b11415cec03112aaca9122c39186b284a57a67bf68c42d2f4d752477611",
+   "origin": "drsamonline/assets/pills/count-chce.svg"
+  },
+  {
+   "path": "count-desktop.svg",
+   "bytes": 384,
+   "sha256": "630473bcbd47dd6659f9d3dbb62b9bcbc5fddb2fea1493129c6810920dad2fe8",
+   "origin": "drsamonline/assets/pills/count-desktop.svg"
+  },
+  {
+   "path": "count-games.svg",
+   "bytes": 384,
+   "sha256": "9d2c1ce441e27c356b34b102d7a437fdf3ebb7f0dd4fc076d2d39f93861c3973",
+   "origin": "drsamonline/assets/pills/count-games.svg"
+  },
+  {
+   "path": "count-health.svg",
+   "bytes": 384,
+   "sha256": "309fdbf33f31a67d2b3e99616d6ed14a1784bf49426f8682c755543110f73a44",
+   "origin": "drsamonline/assets/pills/count-health.svg"
+  },
+  {
+   "path": "count-infra.svg",
+   "bytes": 382,
+   "sha256": "1dcbdeec0c465951ff4bfa39675c2eaaa96f3fa87dbcfd798bb6b2c38cb61d8f",
+   "origin": "drsamonline/assets/pills/count-infra.svg"
+  },
+  {
+   "path": "count-kits.svg",
+   "bytes": 384,
+   "sha256": "d6881e366a3e7d839fbc84004e5e480ee5bf4ce3be8e7c2b9b56fda2be46b08f",
+   "origin": "drsamonline/assets/pills/count-kits.svg"
+  },
+  {
+   "path": "count-learning.svg",
+   "bytes": 384,
+   "sha256": "11c7f383acb4f026a52e26ce6ef98670845d3cc7a76144b9d750dc981d120732",
+   "origin": "drsamonline/assets/pills/count-learning.svg"
+  },
+  {
+   "path": "count-mind.svg",
+   "bytes": 384,
+   "sha256": "35172efadf4bf8320084087ed5ec78ea7f0023616f734a61b919e6215bae9961",
+   "origin": "drsamonline/assets/pills/count-mind.svg"
+  },
+  {
+   "path": "count-other.svg",
+   "bytes": 382,
+   "sha256": "88fc83919014f7f137229f0fbc26536659dcc02cfbfd59b6015d20238bfb51a7",
+   "origin": "drsamonline/assets/pills/count-other.svg"
+  },
+  {
+   "path": "count-weft.svg",
+   "bytes": 382,
+   "sha256": "40cbf6b46135308414026d77f11b28b0ff54003d26a5018ca009d0f252938ff9",
+   "origin": "drsamonline/assets/pills/count-weft.svg"
+  },
+  {
+   "path": "crypto-kit.svg",
+   "bytes": 400,
+   "sha256": "7fbd5622eb6b52f63bf19952115d4b8efbe584aaa93e85b4e274565e508272dc",
+   "origin": "drsamonline/assets/pills/crypto-kit.svg"
+  },
+  {
+   "path": "dance-fight.svg",
+   "bytes": 402,
+   "sha256": "0b48305a405e9ea73ef65a09a8a13725c398cb15957d22f168255603bc070a8d",
+   "origin": "drsamonline/assets/pills/dance-fight.svg"
+  },
+  {
+   "path": "dashboard.svg",
+   "bytes": 398,
+   "sha256": "510954b5f8a1098db7dc43e3b278a9d8e82210affe91c5e06bd7dfbc97b12e32",
+   "origin": "drsamonline/assets/pills/dashboard.svg"
+  },
+  {
+   "path": "daydoc.svg",
+   "bytes": 392,
+   "sha256": "d16193a3cdbde5b17a40308fc597fac6e57df1df99596a0bd852a00b06dc2360",
+   "origin": "drsamonline/assets/pills/daydoc.svg"
+  },
+  {
+   "path": "eon-commando.svg",
+   "bytes": 407,
+   "sha256": "308a1601a9c8f730bf526f31d2932ffe43cd76ec25503118811bae6496c290b0",
+   "origin": "drsamonline/assets/pills/eon-commando.svg"
+  },
+  {
+   "path": "export-kit.svg",
+   "bytes": 400,
+   "sha256": "683c0d7f8bd5d059357db179bded3ccba7181dac6bdfee76cb44fef7a80e982c",
+   "origin": "drsamonline/assets/pills/export-kit.svg"
+  },
+  {
+   "path": "faztest-fast-file-forge.svg",
+   "bytes": 429,
+   "sha256": "52c25c0c84d078a648f7b4c7248d1ea0b24e8624b75ac3da564e3db21804321f",
+   "origin": "drsamonline/assets/pills/faztest-fast-file-forge.svg"
+  },
+  {
+   "path": "feather.svg",
+   "bytes": 394,
+   "sha256": "f9f957e6563015f858d0c96b4f1e554767a52735a8ed952d939ff30b92df14ca",
+   "origin": "drsamonline/assets/pills/feather.svg"
+  },
+  {
+   "path": "form-kit.svg",
+   "bytes": 396,
+   "sha256": "adb55d6729a926452aad345db970fd5d75398c62b94830a4afd1380ec449c689",
+   "origin": "drsamonline/assets/pills/form-kit.svg"
+  },
+  {
+   "path": "frame-kit.svg",
+   "bytes": 398,
+   "sha256": "77286148c76e11a288b8e91e99f1e842e21536ab2579a56eb77d4d29461f3204",
+   "origin": "drsamonline/assets/pills/frame-kit.svg"
+  },
+  {
+   "path": "game-kit.svg",
+   "bytes": 396,
+   "sha256": "f8e397c0dfadc7dd479ac305164ce93d3b472c6213a2abf4e8f8ffbdf93395ec",
+   "origin": "drsamonline/assets/pills/game-kit.svg"
+  },
+  {
+   "path": "gentle-pediatrics-companion.svg",
+   "bytes": 437,
+   "sha256": "c643c97be3bb71248b033382a7a835d4cdcdbc18715f851d247318b828b6682b",
+   "origin": "drsamonline/assets/pills/gentle-pediatrics-companion.svg"
+  },
+  {
+   "path": "hcs.svg",
+   "bytes": 386,
+   "sha256": "9cfb83e3dd6a32b67244af4f613aa4d81c448ec9ab21dc479e7a4432837a7401",
+   "origin": "drsamonline/assets/pills/hcs.svg"
+  },
+  {
+   "path": "heavenzip.svg",
+   "bytes": 398,
+   "sha256": "242cb0f4e842b0fc9d88b5d2270dad44d2efafc35df32f602918822324afcd8a",
+   "origin": "drsamonline/assets/pills/heavenzip.svg"
+  },
+  {
+   "path": "helioprism.svg",
+   "bytes": 400,
+   "sha256": "450835a79431b6df1126f7e6298162154054ed479a04b0dfe0e39585e1f97171",
+   "origin": "drsamonline/assets/pills/helioprism.svg"
+  },
+  {
+   "path": "hellgate.svg",
+   "bytes": 396,
+   "sha256": "3908828c79e1d485fddc39b700deaedd2c6700ef003e96b9ec5c6c7b6c406527",
+   "origin": "drsamonline/assets/pills/hellgate.svg"
+  },
+  {
+   "path": "hms.svg",
+   "bytes": 386,
+   "sha256": "c6bcc8b5ef9526dc6fc5c728c1ef4fd332418c0ac751137cc0afd160cb216a6e",
+   "origin": "drsamonline/assets/pills/hms.svg"
+  },
+  {
+   "path": "holistic.svg",
+   "bytes": 396,
+   "sha256": "fa1c021c7576b64603aea7732707a2f7b4e4ce304b0e562c07a5c2091f5e4900",
+   "origin": "drsamonline/assets/pills/holistic.svg"
+  },
+  {
+   "path": "homoeopathic-materia-medica-repertory-json.svg",
+   "bytes": 468,
+   "sha256": "7e4ff172ea9c3f80c1c7364db6006b096c891ea711763ba8740a84c5ddb90035",
+   "origin": "drsamonline/assets/pills/homoeopathic-materia-medica-repertory-json.svg"
+  },
+  {
+   "path": "idle-city-ages-of-growth.svg",
+   "bytes": 431,
+   "sha256": "529dde1652aef3979018afb0abe55bbe9622eccb87c1c4ad3e4f110e3bb0829c",
+   "origin": "drsamonline/assets/pills/idle-city-ages-of-growth.svg"
+  },
+  {
+   "path": "india.svg",
+   "bytes": 390,
+   "sha256": "055acfc20cf7280823f647531434689dcbc90ecdbbb2cd654671340f2d6fd1f4",
+   "origin": "drsamonline/assets/pills/india.svg"
+  },
+  {
+   "path": "kiln.svg",
+   "bytes": 388,
+   "sha256": "5ea085bb13f5957b934477227e960d9b812591fa5635312a5142fc57a1425aa7",
+   "origin": "drsamonline/assets/pills/kiln.svg"
+  },
+  {
+   "path": "kinemorph.svg",
+   "bytes": 398,
+   "sha256": "a362d12dcf0b39d567e4a51cf40febcd2e74fcc768616f82513ddc1122882a89",
+   "origin": "drsamonline/assets/pills/kinemorph.svg"
+  },
+  {
+   "path": "kinemotif.svg",
+   "bytes": 398,
+   "sha256": "a0f969472202f1e6432d26c1cb66b4045b1446ecd73acbc96394859a59ba6e54",
+   "origin": "drsamonline/assets/pills/kinemotif.svg"
+  },
+  {
+   "path": "kitbox.svg",
+   "bytes": 392,
+   "sha256": "8dc73d4231830b8c16d64c3b3f986cca172b02cca931e59b454adfce8464d20f",
+   "origin": "drsamonline/assets/pills/kitbox.svg"
+  },
+  {
+   "path": "kosh.svg",
+   "bytes": 388,
+   "sha256": "364526638eb4b3c59a16bc88e1269234fab05f01770c11dabc5c8e4476488c01",
+   "origin": "drsamonline/assets/pills/kosh.svg"
+  },
+  {
+   "path": "lan-kit.svg",
+   "bytes": 394,
+   "sha256": "1462cda8f225027a69219571c1f3ca2ef083ef2824419a265e04d88922167ec6",
+   "origin": "drsamonline/assets/pills/lan-kit.svg"
+  },
+  {
+   "path": "large_globe.svg",
+   "bytes": 405,
+   "sha256": "150c790052a1149c67ec2caa42a8b4488dea5ddf64b7c00419ce2ca5795bb19f",
+   "origin": "drsamonline/assets/pills/large_globe.svg"
+  },
+  {
+   "path": "lexora.svg",
+   "bytes": 392,
+   "sha256": "62dfa112305bb40859dd75c535c7e027cd91e3315c0522243f703fa421392186",
+   "origin": "drsamonline/assets/pills/lexora.svg"
+  },
+  {
+   "path": "lm-kit.svg",
+   "bytes": 392,
+   "sha256": "6edf87d8db948945fca6cb78bcf1e3fcf1da8c37643538fd73a46adee45eb0cd",
+   "origin": "drsamonline/assets/pills/lm-kit.svg"
+  },
+  {
+   "path": "lockhtml.svg",
+   "bytes": 396,
+   "sha256": "25691ad1a32664f695c136599e855b3986a8f2754c6e6c21bf8721dd7cf32cfa",
+   "origin": "drsamonline/assets/pills/lockhtml.svg"
+  },
+  {
+   "path": "lofi-studio-pro.svg",
+   "bytes": 413,
+   "sha256": "7bf981c93e588053ef75d381ceb0c769871dab354903c9e74b682e4d86a617d6",
+   "origin": "drsamonline/assets/pills/lofi-studio-pro.svg"
+  },
+  {
+   "path": "lumen.svg",
+   "bytes": 390,
+   "sha256": "ee84d5ce9532bbf2cbac6bd444a1cbe8c2ba03135fbeb767a339076b9ee57fdc",
+   "origin": "drsamonline/assets/pills/lumen.svg"
+  },
+  {
+   "path": "markdown-kit.svg",
+   "bytes": 407,
+   "sha256": "8599a6e27a9ba23a3841fb242ff8eba0f02ccb7174aeeb26310a1854431d0a55",
+   "origin": "drsamonline/assets/pills/markdown-kit.svg"
+  },
+  {
+   "path": "materia-medica-builder.svg",
+   "bytes": 427,
+   "sha256": "932a93975f415b774d977b26aeae175a8070882f739164f60da1b7de18e60ea9",
+   "origin": "drsamonline/assets/pills/materia-medica-builder.svg"
+  },
+  {
+   "path": "matneo.svg",
+   "bytes": 392,
+   "sha256": "c384513449437ce6784bed2400022b974b22c12335cca93bdfe1a6a22ded34e1",
+   "origin": "drsamonline/assets/pills/matneo.svg"
+  },
+  {
+   "path": "ml-kit.svg",
+   "bytes": 392,
+   "sha256": "18aa53c2c67d7c1e189876d0a722d027d9501868e42fff5f06d795604e4395f4",
+   "origin": "drsamonline/assets/pills/ml-kit.svg"
+  },
+  {
+   "path": "mnemosyne-companion.svg",
+   "bytes": 421,
+   "sha256": "8ee5026f956c42bc116919cef5f982b00d4852d5db2235c53cf941c8d87da298",
+   "origin": "drsamonline/assets/pills/mnemosyne-companion.svg"
+  },
+  {
+   "path": "mood-mixer.svg",
+   "bytes": 400,
+   "sha256": "6e5eb5686b1c213e1287e51c14939f990aba38fa6825870638d6de0874418622",
+   "origin": "drsamonline/assets/pills/mood-mixer.svg"
+  },
+  {
+   "path": "motion-kit.svg",
+   "bytes": 400,
+   "sha256": "01ca2fd73c04c9803d16deda57afdc34c3effab9540f9a4bf39e04329868b472",
+   "origin": "drsamonline/assets/pills/motion-kit.svg"
+  },
+  {
+   "path": "music.svg",
+   "bytes": 390,
+   "sha256": "b9400be7d9411e5d76ed68361c175f95c6fb0277f920ad49383ae75406601f40",
+   "origin": "drsamonline/assets/pills/music.svg"
+  },
+  {
+   "path": "musicgen.svg",
+   "bytes": 396,
+   "sha256": "1865ed653fb95c67e246bf0d07194f5f877fdc743eebfc87d320d3f57a7057a3",
+   "origin": "drsamonline/assets/pills/musicgen.svg"
+  },
+  {
+   "path": "mychrome.svg",
+   "bytes": 396,
+   "sha256": "9111da8d23482bda43d1ba20dda0fa4250607970582f3449dca0878abcef904f",
+   "origin": "drsamonline/assets/pills/mychrome.svg"
+  },
+  {
+   "path": "neo.svg",
+   "bytes": 386,
+   "sha256": "5b6057d07c7556e747a27be66ffccb60035e3a160b5dc8f4574b0a7be4b6105a",
+   "origin": "drsamonline/assets/pills/neo.svg"
+  },
+  {
+   "path": "neon-engine.svg",
+   "bytes": 402,
+   "sha256": "99d9f555e51be9413bb274fcacf25d357ae445e6d8898df0ec54106c2308d03d",
+   "origin": "drsamonline/assets/pills/neon-engine.svg"
+  },
+  {
+   "path": "neon-games.svg",
+   "bytes": 400,
+   "sha256": "f7844a6650da1b01917535b8993691722851418ef912bda208dab02bea3cbf57",
+   "origin": "drsamonline/assets/pills/neon-games.svg"
+  },
+  {
+   "path": "neon-runner.svg",
+   "bytes": 402,
+   "sha256": "fff60cb18522de850b5b958f1807a4b7a3b77ea0fd412e50abefc7b60546fff9",
+   "origin": "drsamonline/assets/pills/neon-runner.svg"
+  },
+  {
+   "path": "neon-velocity.svg",
+   "bytes": 409,
+   "sha256": "5a850b7785c971d2dfc9c76cc4bf1f23805415067be17a8cd5ebf80daf0712c4",
+   "origin": "drsamonline/assets/pills/neon-velocity.svg"
+  },
+  {
+   "path": "neonboom.svg",
+   "bytes": 396,
+   "sha256": "135c4df2c6bb2056a9e9fb5b5860ed4b7a898d2fd7b9d33dabd8a89dbc41235b",
+   "origin": "drsamonline/assets/pills/neonboom.svg"
+  },
+  {
+   "path": "nidhi.svg",
+   "bytes": 390,
+   "sha256": "4627fb9f464968eaf41d9983b3f32a1c7ad533c9e615f49ee406564ceacb0550",
+   "origin": "drsamonline/assets/pills/nidhi.svg"
+  },
+  {
+   "path": "nodus.svg",
+   "bytes": 390,
+   "sha256": "a8dc786e48e8162ae11854f41f0ed05e1d37ff58e4e1012f9ff74adcd3a1e29f",
+   "origin": "drsamonline/assets/pills/nodus.svg"
+  },
+  {
+   "path": "offline-pdf-toolkit.svg",
+   "bytes": 421,
+   "sha256": "364c2771b60467bcd93faad8d7fd412dafc10937b98fbde5d1c7a3689a1717d0",
+   "origin": "drsamonline/assets/pills/offline-pdf-toolkit.svg"
+  },
+  {
+   "path": "open-materia-medica.svg",
+   "bytes": 421,
+   "sha256": "20367b46f84776484e429a6d18fa4db8f60d420c223a0f93fa1231523001d0af",
+   "origin": "drsamonline/assets/pills/open-materia-medica.svg"
+  },
+  {
+   "path": "optical-kit.svg",
+   "bytes": 402,
+   "sha256": "cd1af9da9373858bb70505949381d69df30b60934eaa7251c63f6391068a475c",
+   "origin": "drsamonline/assets/pills/optical-kit.svg"
+  },
+  {
+   "path": "pico.svg",
+   "bytes": 388,
+   "sha256": "479b9003d0b2269abd06344fcc0d49c6e8080d1b4b62f42976f1cd488e305c86",
+   "origin": "drsamonline/assets/pills/pico.svg"
+  },
+  {
+   "path": "planner-pro.svg",
+   "bytes": 402,
+   "sha256": "5e1d7859e0acc2b901e2d8bf6a0b494f8039f42d9f0f76b545b6da3228261380",
+   "origin": "drsamonline/assets/pills/planner-pro.svg"
+  },
+  {
+   "path": "profile-kit.svg",
+   "bytes": 402,
+   "sha256": "6f11d80882bdc4ae6f8a0723e6dfef3e2299e6236f59b53cffe395db15d357bc",
+   "origin": "drsamonline/assets/pills/profile-kit.svg"
+  },
+  {
+   "path": "raylib-starter.svg",
+   "bytes": 408,
+   "sha256": "4110c44b2258ea91c88f97e3b7ff49e2144efe4fbbbd91046ed5f1d3f06a17e2",
+   "origin": "drsamonline/assets/pills/raylib-starter.svg"
+  },
+  {
+   "path": "read-live-transform-app.svg",
+   "bytes": 429,
+   "sha256": "44a2070a2af2fe93d87d8e72ae974f5d4c36d1686f32d1de69462927e22a40bd",
+   "origin": "drsamonline/assets/pills/read-live-transform-app.svg"
+  },
+  {
+   "path": "remedy-finder.svg",
+   "bytes": 409,
+   "sha256": "0d880a8606a91f0bd3932c0770b7861524e10fba0c12c7ba36e5c41837edb1f5",
+   "origin": "drsamonline/assets/pills/remedy-finder.svg"
+  },
+  {
+   "path": "remedy-relationship-explorer.svg",
+   "bytes": 439,
+   "sha256": "d61339da849739ca9957d3305caf49a5dba994f67869bdde2a162f596c106434",
+   "origin": "drsamonline/assets/pills/remedy-relationship-explorer.svg"
+  },
+  {
+   "path": "repertorium-publicum.svg",
+   "bytes": 423,
+   "sha256": "dd43398e524add05622c170308241b82aa526f8132ffa4de4f62caff9e86e8f6",
+   "origin": "drsamonline/assets/pills/repertorium-publicum.svg"
+  },
+  {
+   "path": "repertory-kit.svg",
+   "bytes": 406,
+   "sha256": "3efe9930a09fe2520a52f09fadfdeb7f3f9164bbb85954ebfbb8d5d6b9a3b279",
+   "origin": "drsamonline/assets/pills/repertory-kit.svg"
+  },
+  {
+   "path": "repertory-reader.svg",
+   "bytes": 415,
+   "sha256": "032bf23fec9ca49f97435cb5dc48957ad3e3ef757435fd43388b68856815e0cf",
+   "origin": "drsamonline/assets/pills/repertory-reader.svg"
+  },
+  {
+   "path": "retro-strike.svg",
+   "bytes": 404,
+   "sha256": "27d3ab2a43b9c84e9523858b8fb22f05c17ef488e01c398e92bec5fdcfdf7a0a",
+   "origin": "drsamonline/assets/pills/retro-strike.svg"
+  },
+  {
+   "path": "saga-vn-engine.svg",
+   "bytes": 411,
+   "sha256": "91313a8f80755e2ae6de10d4a0401b430b17baa75109440b0a5e11b8949e8df1",
+   "origin": "drsamonline/assets/pills/saga-vn-engine.svg"
+  },
+  {
+   "path": "savehorse.svg",
+   "bytes": 398,
+   "sha256": "75ddc1a256daab313b20b1330544f7a3fe175e53ea8c341ea70d98071b410363",
+   "origin": "drsamonline/assets/pills/savehorse.svg"
+  },
+  {
+   "path": "scrap-and-gun.svg",
+   "bytes": 409,
+   "sha256": "029ce0deb40ba10152ed8fffba56eb696f0237c9ce7d327e01d9b31ee3304d6a",
+   "origin": "drsamonline/assets/pills/scrap-and-gun.svg"
+  },
+  {
+   "path": "seance.svg",
+   "bytes": 392,
+   "sha256": "a85ce6ece99a55661403e7ae61ee5a1d11e10ddfe325b134248a8aa35dcaf889",
+   "origin": "drsamonline/assets/pills/seance.svg"
+  },
+  {
+   "path": "search-kit.svg",
+   "bytes": 400,
+   "sha256": "db491e3741f714692a4af738300014d29977f36117e2575e404869dc83e96ecf",
+   "origin": "drsamonline/assets/pills/search-kit.svg"
+  },
+  {
+   "path": "skills.svg",
+   "bytes": 392,
+   "sha256": "1cd80c5d558df1ee22c266024b3e9bcae1bdd6284a0e2641c3351f3c6c30df1d",
+   "origin": "drsamonline/assets/pills/skills.svg"
+  },
+  {
+   "path": "skin-case-tracker.svg",
+   "bytes": 417,
+   "sha256": "07015293aa6779374b7281e837a05a96286cf8fc09116aaca872207776851d20",
+   "origin": "drsamonline/assets/pills/skin-case-tracker.svg"
+  },
+  {
+   "path": "smartbill-app.svg",
+   "bytes": 409,
+   "sha256": "5ddc2b0cb6c27492bf07ec4b57a4c296713b5700c343401afb171f45e2fdbeb7",
+   "origin": "drsamonline/assets/pills/smartbill-app.svg"
+  },
+  {
+   "path": "smartnote-scheduler.svg",
+   "bytes": 421,
+   "sha256": "2f85f728ed8a6315d1bad2ed0e6ea994d80b63d8f9d1ef58b08bf37a4f44307e",
+   "origin": "drsamonline/assets/pills/smartnote-scheduler.svg"
+  },
+  {
+   "path": "smartnotes.svg",
+   "bytes": 400,
+   "sha256": "1ae1552d6c78e0a9451a8c8a437711c8acb3173b34ad3700ac983c5faaba9fac",
+   "origin": "drsamonline/assets/pills/smartnotes.svg"
+  },
+  {
+   "path": "smlz.svg",
+   "bytes": 388,
+   "sha256": "86d97f9adac1ce666a8fab7bfb5c7a9b6bec051156466388dae9202560069296",
+   "origin": "drsamonline/assets/pills/smlz.svg"
+  },
+  {
+   "path": "sorex.svg",
+   "bytes": 390,
+   "sha256": "9932a4974f0aad73ee9335114bc32fd62b22d2b6a982179ec2a76b2f186c3d1c",
+   "origin": "drsamonline/assets/pills/sorex.svg"
+  },
+  {
+   "path": "sorta.svg",
+   "bytes": 390,
+   "sha256": "95859aa2eee0328ebc76262db590f7b717e3cb6ff22e866a3976955e3aeb58fc",
+   "origin": "drsamonline/assets/pills/sorta.svg"
+  },
+  {
+   "path": "srs-kit.svg",
+   "bytes": 394,
+   "sha256": "f918a83dc07210a2ce6d0ea30769cdb2c1965e36bb85c8d10c46bdb87d53b9ad",
+   "origin": "drsamonline/assets/pills/srs-kit.svg"
+  },
+  {
+   "path": "sui.svg",
+   "bytes": 386,
+   "sha256": "33fd1467fb6304b8a96f670f50af8aa5c476e79e849664b1b555a968a99202ee",
+   "origin": "drsamonline/assets/pills/sui.svg"
+  },
+  {
+   "path": "taskmeet.svg",
+   "bytes": 396,
+   "sha256": "cb4f0905873517844bcb3ebccc425f5058ebd7ccc89ad90828a59ddf8b843f2b",
+   "origin": "drsamonline/assets/pills/taskmeet.svg"
+  },
+  {
+   "path": "tessera-app.svg",
+   "bytes": 402,
+   "sha256": "d34e87043d593f5742dc7140feb9699c207b7393010dd995f5a64fff5468e612",
+   "origin": "drsamonline/assets/pills/tessera-app.svg"
+  },
+  {
+   "path": "tessera.svg",
+   "bytes": 394,
+   "sha256": "ad6fbcf2a6ae06fc5cf4374ca3944407c3404e6d6adac74ce192b0e6ad6aa5f6",
+   "origin": "drsamonline/assets/pills/tessera.svg"
+  },
+  {
+   "path": "the-symphony-companion.svg",
+   "bytes": 427,
+   "sha256": "ef43dec88be4abd91791ce479f512cb28a8d6c22e0cd29caef8effda8d5cce22",
+   "origin": "drsamonline/assets/pills/the-symphony-companion.svg"
+  },
+  {
+   "path": "the_browser.svg",
+   "bytes": 405,
+   "sha256": "737b9a0316791feefccf1636f833c766c848650c6cd88af6ac3e149eb11b67a0",
+   "origin": "drsamonline/assets/pills/the_browser.svg"
+  },
+  {
+   "path": "today-card.svg",
+   "bytes": 400,
+   "sha256": "4ed5ba0d9fc727abcfc33064479f13d1161f3b8c81dc8d3a0626f70614711774",
+   "origin": "drsamonline/assets/pills/today-card.svg"
+  },
+  {
+   "path": "tokens-kit.svg",
+   "bytes": 400,
+   "sha256": "6cfa8c31695b80c7c819fe1d0d65385663c639b8c34da5a84c6bd781b8f20ba2",
+   "origin": "drsamonline/assets/pills/tokens-kit.svg"
+  },
+  {
+   "path": "toolworks.svg",
+   "bytes": 401,
+   "sha256": "2e7702e95568d5c6d1548d3370e41ffc7d3b247afa9126d68e09553262ef2ca9",
+   "origin": "drsamonline/assets/pills/toolworks.svg"
+  },
+  {
+   "path": "ttb.svg",
+   "bytes": 386,
+   "sha256": "3e08fe22da64128afa5a949ee4f8f754493a992a773f3303f51e5fffce6eafd4",
+   "origin": "drsamonline/assets/pills/ttb.svg"
+  },
+  {
+   "path": "ui-kit.svg",
+   "bytes": 392,
+   "sha256": "e919e58251894e075f3f3521bc51d49e310c6772fdd5b9fd3b94060593c233fa",
+   "origin": "drsamonline/assets/pills/ui-kit.svg"
+  },
+  {
+   "path": "ultimate-windows-optimizer.svg",
+   "bytes": 436,
+   "sha256": "e2d5a8771e9353d4db596d1e59dae60df439e9c8e3998ae65c532cde365788ce",
+   "origin": "drsamonline/assets/pills/ultimate-windows-optimizer.svg"
+  },
+  {
+   "path": "unirep.svg",
+   "bytes": 392,
+   "sha256": "49f00d43394edb9d6675df23851c9cb9c1ac352515893b7691818d1e96757e13",
+   "origin": "drsamonline/assets/pills/unirep.svg"
+  },
+  {
+   "path": "unstoppable-mind-companion.svg",
+   "bytes": 435,
+   "sha256": "638b491be45e3d34c0842a356789e39f5b5841c8487ff82a74b805280f66087d",
+   "origin": "drsamonline/assets/pills/unstoppable-mind-companion.svg"
+  },
+  {
+   "path": "volumen.svg",
+   "bytes": 394,
+   "sha256": "26bd581890537583b6af2f8e03c02ce23cf486cfe0eca3f390261d897bfe8a16",
+   "origin": "drsamonline/assets/pills/volumen.svg"
+  },
+  {
+   "path": "web-kit.svg",
+   "bytes": 394,
+   "sha256": "7f2865ca8338432186fabda224d3714ea13d5114aa88b4cffa8d769505fd8ab1",
+   "origin": "drsamonline/assets/pills/web-kit.svg"
+  },
+  {
+   "path": "weft8-classroom.svg",
+   "bytes": 413,
+   "sha256": "87ad07e1cd3ddc5116c898e5f8629c28904ba7e5e0c4653b4f87d3f6e4e3bb70",
+   "origin": "drsamonline/assets/pills/weft8-classroom.svg"
+  },
+  {
+   "path": "weft8-compare.svg",
+   "bytes": 409,
+   "sha256": "73da4cbc3a1cdcf555bae272cde455a5e9f0de2aa901211db9d1676c94eed840",
+   "origin": "drsamonline/assets/pills/weft8-compare.svg"
+  },
+  {
+   "path": "weft8-hardware.svg",
+   "bytes": 411,
+   "sha256": "2578a5e73206d2890a5dd6767bcf21a8ca425469243150dc4fd9e5231472bc30",
+   "origin": "drsamonline/assets/pills/weft8-hardware.svg"
+  },
+  {
+   "path": "weft8-kit.svg",
+   "bytes": 398,
+   "sha256": "950f661f4368289864d37641c615d962a107db50163b717939227443de0a0c58",
+   "origin": "drsamonline/assets/pills/weft8-kit.svg"
+  },
+  {
+   "path": "whispering-body-first-aid.svg",
+   "bytes": 433,
+   "sha256": "e7a0a5d276cd094ea127020edae706439129a1a0c7681c09ec16734bade2f486",
+   "origin": "drsamonline/assets/pills/whispering-body-first-aid.svg"
+  },
+  {
+   "path": "widgets-kit.svg",
+   "bytes": 402,
+   "sha256": "f10ad1bc0bfd5519ea7ad651b1c3a8a6a3a34ba03855cbf45cf50d169f9916c7",
+   "origin": "drsamonline/assets/pills/widgets-kit.svg"
+  },
+  {
+   "path": "ziptastic.svg",
+   "bytes": 398,
+   "sha256": "8515d748b8330622beb84f3dc297a2cd19a6ccc09656aee140cb48ae698cb806",
+   "origin": "drsamonline/assets/pills/ziptastic.svg"
+  }
+ ]
+}
