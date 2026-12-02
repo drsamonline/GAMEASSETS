@@ -1,0 +1,4244 @@
+{
+ "slug": "kenney-fantasy-town-kit",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "kenney_fantasy-town-kit_2.0",
+ "file_count": 847,
+ "total_bytes": 10647704,
+ "files": [
+  {
+   "path": "License.txt",
+   "bytes": 705,
+   "sha256": "fb8e4817197ef9f62215e95b4451a0f09c769c8e03e416e3a2ce108dfa6117e4"
+  },
+  {
+   "path": "Overview.html",
+   "bytes": 27467,
+   "sha256": "80237a7288f5a67dbccdc82f5c048c4541a2c48f9d53de555774e506dacc0d08"
+  },
+  {
+   "path": "Preview (Variation A).png",
+   "bytes": 532359,
+   "sha256": "dcd30f2791cb770e1240624f8c0deeafe526a8dede62d8c01c6a0dbc603f6f8f"
+  },
+  {
+   "path": "Preview.png",
+   "bytes": 151438,
+   "sha256": "2fc8d1701de3037de47b65bf8fb1e6bd6504331fae66d80359d3aafa6d397d5d"
+  },
+  {
+   "path": "Sample.png",
+   "bytes": 144984,
+   "sha256": "ff91a6ef330b802fb352228795fc55f14ad30938e270a9279c3c80a4d7cdd489"
+  },
+  {
+   "path": "View Documentation.url",
+   "bytes": 185,
+   "sha256": "04e97bd6cafb469c1d38fd8c0b7db896d4f40ae14a4892de49690e2339977ef5"
+  },
+  {
+   "path": "Visit Kenney.url",
+   "bytes": 118,
+   "sha256": "773515aff299de98f621b769e3ad1ac5552eed54ea686791f75000014911e203"
+  },
+  {
+   "path": "Visit Patreon.url",
+   "bytes": 55,
+   "sha256": "84be5ef26b07905fa7e196e943c9807bf84138c3a71d87f51c6fd57b85c48c34"
+  },
+  {
+   "path": "Models/FBX format/balcony-wall-fence.fbx",
+   "bytes": 26032,
+   "sha256": "3895f876a8b8676ede952b05ea10f4b0972c16f8948e869c7275b2e207e87ebd"
+  },
+  {
+   "path": "Models/FBX format/balcony-wall.fbx",
+   "bytes": 26704,
+   "sha256": "8519f61f30a5095cdb234cff88bec4835144d2ed9be83e5104b44fb362892959"
+  },
+  {
+   "path": "Models/FBX format/banner-green.fbx",
+   "bytes": 26192,
+   "sha256": "9e2ce929533a21cd5b3a4809cf05dbb0419d495b5f38a5cf3d9ff4ad94a67d0d"
+  },
+  {
+   "path": "Models/FBX format/banner-red.fbx",
+   "bytes": 26096,
+   "sha256": "e5d28fda4f8ccbd1773fe924b6b29c57949886a6ab031e74cd40407b00719687"
+  },
+  {
+   "path": "Models/FBX format/blade.fbx",
+   "bytes": 28432,
+   "sha256": "4c0fd40ef5d114d7f3a73cd3326084f15fe8e581f4246a95d58eec9be88345ba"
+  },
+  {
+   "path": "Models/FBX format/cart-high.fbx",
+   "bytes": 62576,
+   "sha256": "3a0df1888c1824e6c9df28d9d5470f2d9e03450bdc8391fb1841b734cd2cd531"
+  },
+  {
+   "path": "Models/FBX format/cart.fbx",
+   "bytes": 47520,
+   "sha256": "14b183ebd363865ae99bd7b2386ffdd80b19713f437513edc6216da1137acc1b"
+  },
+  {
+   "path": "Models/FBX format/chimney-base.fbx",
+   "bytes": 26832,
+   "sha256": "60ff08733e527c1d8ed7eef9d8cfcd2fca5236d281d74af3eebfcb0b26462d8a"
+  },
+  {
+   "path": "Models/FBX format/chimney-top.fbx",
+   "bytes": 26672,
+   "sha256": "062fdfe5f74438ee2ead96f256619e015ddfb21f5051c9c3d74212cff5ca6c2a"
+  },
+  {
+   "path": "Models/FBX format/chimney.fbx",
+   "bytes": 28192,
+   "sha256": "9197c60e51e77153068817c587f5ee65cfccacf955c45e0cb90f80b85cb57da5"
+  },
+  {
+   "path": "Models/FBX format/fence-broken.fbx",
+   "bytes": 26624,
+   "sha256": "f0f3ec75c7fbc1790012da61b87ca61f1c27641e1ef9272978c8b3a35f00a0b6"
+  },
+  {
+   "path": "Models/FBX format/fence-curved.fbx",
+   "bytes": 30960,
+   "sha256": "306e8ac2f30dc4c8ce1a6a51446c9ac2794ec26b37fe0355ec9eff8d32e840f9"
+  },
+  {
+   "path": "Models/FBX format/fence-gate.fbx",
+   "bytes": 42112,
+   "sha256": "a674d8704f82b54cd7d8b9402884c41da6f824363b8e599a9ad71dc1738fcaa7"
+  },
+  {
+   "path": "Models/FBX format/fence.fbx",
+   "bytes": 26992,
+   "sha256": "9a07e843e62da97651ddbbb985500bd3a52b960bb2b6b1ebbdf35e9f08232823"
+  },
+  {
+   "path": "Models/FBX format/fountain-center.fbx",
+   "bytes": 29408,
+   "sha256": "8975998a7fe6917d408dce51f2d2ecbfb47c601140057735aa33f8f0de10f187"
+  },
+  {
+   "path": "Models/FBX format/fountain-corner-inner-square.fbx",
+   "bytes": 35776,
+   "sha256": "99e23d0164ddb94205f449c95656f2122bf27a4544bce2a6d0f73f518f766e56"
+  },
+  {
+   "path": "Models/FBX format/fountain-corner-inner.fbx",
+   "bytes": 39072,
+   "sha256": "417d02f1f0611af87345fd2aea603edb02c1312020a8a8d76a91ab7e3e807992"
+  },
+  {
+   "path": "Models/FBX format/fountain-corner.fbx",
+   "bytes": 32672,
+   "sha256": "14c0962d8bdc164e846a7c3ea6b2c04226be101e473896d151206f6d13bc2efe"
+  },
+  {
+   "path": "Models/FBX format/fountain-curved.fbx",
+   "bytes": 41056,
+   "sha256": "4b708a9417991c23173d7fbab986970c4b6beb94acae6e7298911115eabfb77d"
+  },
+  {
+   "path": "Models/FBX format/fountain-edge.fbx",
+   "bytes": 33744,
+   "sha256": "ed9c755fc01127947dcd8d95fcb8ea90897b6bafcdae2ac363dde0bd7a138a46"
+  },
+  {
+   "path": "Models/FBX format/fountain-round-detail.fbx",
+   "bytes": 82656,
+   "sha256": "273951f4d9ea296a5dc6c2d34b17b5df2444727d796d7c7f0c92283ff7bb2c97"
+  },
+  {
+   "path": "Models/FBX format/fountain-round.fbx",
+   "bytes": 60144,
+   "sha256": "b1af206e34e8324737df6589a27b515c9ae0cbf705c2d54406203c4362cfd473"
+  },
+  {
+   "path": "Models/FBX format/fountain-square-detail.fbx",
+   "bytes": 39984,
+   "sha256": "8cd0678ca6a7c64442aec0057b4b98a4e3374877475d0d9ebcd2c5fec86a8cf4"
+  },
+  {
+   "path": "Models/FBX format/fountain-square.fbx",
+   "bytes": 37376,
+   "sha256": "09d3349a1be1f18d7db5891566da7feb1e286930b77d2b1add9ead18c3439152"
+  },
+  {
+   "path": "Models/FBX format/hedge-curved.fbx",
+   "bytes": 37104,
+   "sha256": "d06d2d7678bcc051ec6a42d451066bc24be9f2cb4f019caba36e2ce0e895c685"
+  },
+  {
+   "path": "Models/FBX format/hedge-gate.fbx",
+   "bytes": 27488,
+   "sha256": "3198c401e28546c6a0008ad5286722f52520adaa574db96b4ce8912ff3f05eae"
+  },
+  {
+   "path": "Models/FBX format/hedge-large-curved.fbx",
+   "bytes": 38000,
+   "sha256": "ba1738fdcbebff5281b57c2351a5ceec28b6188fe5e11d6e1e9dabcbfec3bbf5"
+  },
+  {
+   "path": "Models/FBX format/hedge-large-gate.fbx",
+   "bytes": 31456,
+   "sha256": "10df718f2afa3297836e0b84a83d2360831e8156b046279a29e9bfa17125c4af"
+  },
+  {
+   "path": "Models/FBX format/hedge-large.fbx",
+   "bytes": 27264,
+   "sha256": "ead62f5f1ff95062f8aa7b465c845b5152b411c693873eb4c35829db48c0dd9c"
+  },
+  {
+   "path": "Models/FBX format/hedge.fbx",
+   "bytes": 27216,
+   "sha256": "a1f5794cab8fd9e8c61614c658ce9650e7d73bf614a49b841c449e0e2485bd28"
+  },
+  {
+   "path": "Models/FBX format/lantern.fbx",
+   "bytes": 29504,
+   "sha256": "4f24fd0340841e82317cf05c841b48c05429f052e17131d129b66e7f4bbab532"
+  },
+  {
+   "path": "Models/FBX format/overhang.fbx",
+   "bytes": 26720,
+   "sha256": "0745c5025b706d7370acd0a6f35048fd35e9a5e1b7a5f08dbc4c199232ba9568"
+  },
+  {
+   "path": "Models/FBX format/pillar-stone.fbx",
+   "bytes": 26560,
+   "sha256": "542672c394e9eeefe6811072390b637a66eaaca516afb7ec756b23a8526ec3ef"
+  },
+  {
+   "path": "Models/FBX format/pillar-wood.fbx",
+   "bytes": 25680,
+   "sha256": "43ea3b04f682e490f95ac5f3af069fd8909401d2d8fded4d72b6acb64c6d0255"
+  },
+  {
+   "path": "Models/FBX format/planks-half.fbx",
+   "bytes": 26640,
+   "sha256": "4fd94a077ed658eaa80282f73d6ead0533c83be4ab80ccc3817a17ee36b9d341"
+  },
+  {
+   "path": "Models/FBX format/planks-opening.fbx",
+   "bytes": 26496,
+   "sha256": "d3a12cf2caf416056e3ee082c123098b53f35b07824dbd2fa8cadf4377809401"
+  },
+  {
+   "path": "Models/FBX format/planks.fbx",
+   "bytes": 25392,
+   "sha256": "255f4272401d5d8435fe66dea72770fef16bff344e4ee55b055ad5dc354ae499"
+  },
+  {
+   "path": "Models/FBX format/poles-horizontal.fbx",
+   "bytes": 28464,
+   "sha256": "fbdd77964a51714c7a1e86604f9315f7de5262becb63d7184e57be80d7698f20"
+  },
+  {
+   "path": "Models/FBX format/poles.fbx",
+   "bytes": 27376,
+   "sha256": "765c63d4b6fd405d366e251a9b8e82fa8bb1064792eeb0b753c80d3d345db366"
+  },
+  {
+   "path": "Models/FBX format/road-bend.fbx",
+   "bytes": 33984,
+   "sha256": "664ff78ebd746c18aefeb09379ed98a249316f427c6ed03ccd3ecfd62f0625df"
+  },
+  {
+   "path": "Models/FBX format/road-corner-inner.fbx",
+   "bytes": 29072,
+   "sha256": "ac8d8b6b87580a3fcd57bc9cbe07875d3aa81998730f42a049a1f2758e6f37bf"
+  },
+  {
+   "path": "Models/FBX format/road-corner.fbx",
+   "bytes": 28992,
+   "sha256": "90aec76ffb9812f718b7d3c1bbc5291e34bbdc3f84f9bb3c05673bf7e08b21c4"
+  },
+  {
+   "path": "Models/FBX format/road-curb-end.fbx",
+   "bytes": 27872,
+   "sha256": "2f33211eb7438650e8ebbe30f5b1c26d58b0ca76c5692dd1896a326f1a36d989"
+  },
+  {
+   "path": "Models/FBX format/road-curb.fbx",
+   "bytes": 27488,
+   "sha256": "cd09241066f4a0176be763cac3f5afa288e5784646a563eabab061dfec28bfc2"
+  },
+  {
+   "path": "Models/FBX format/road-edge-slope.fbx",
+   "bytes": 28000,
+   "sha256": "8d630b169c11ada516ba8caa454fc84f61bd8aff4c3fb78d43d512aeaa3e7b5e"
+  },
+  {
+   "path": "Models/FBX format/road-edge.fbx",
+   "bytes": 27584,
+   "sha256": "795331241b27bc34107795379e0cc93f7cc4ca2fdf53ad34d0f0369389607c7a"
+  },
+  {
+   "path": "Models/FBX format/road-slope.fbx",
+   "bytes": 27488,
+   "sha256": "716ba71fa8bfd6f3860dfe11c9b08c1a52d0b9476846a13d32f027b3ef6a17cc"
+  },
+  {
+   "path": "Models/FBX format/road.fbx",
+   "bytes": 27472,
+   "sha256": "1ff68bdf18c1e505d43f8d328a0279cd8ab62053d2abb423e3eb32f765d93464"
+  },
+  {
+   "path": "Models/FBX format/rock-large.fbx",
+   "bytes": 30368,
+   "sha256": "e6dd727c41f2c67d8022ea27d5d00898b0ad0348b1f893328290911abb4e2e55"
+  },
+  {
+   "path": "Models/FBX format/rock-small.fbx",
+   "bytes": 28128,
+   "sha256": "43867d7847eb4902a8199b4f9b049c656caedf46839fe5869b93711c03020d08"
+  },
+  {
+   "path": "Models/FBX format/rock-wide.fbx",
+   "bytes": 28784,
+   "sha256": "414d413d20c6c22f06554d60c713388618d2d9ddff24fb622454b1802e714d70"
+  },
+  {
+   "path": "Models/FBX format/roof-corner-inner.fbx",
+   "bytes": 27888,
+   "sha256": "ab89bf16c39d9cf3e567a5a63702fb30925d71cf2e628bfecc8b8f5e56c8ca7c"
+  },
+  {
+   "path": "Models/FBX format/roof-corner-round.fbx",
+   "bytes": 26544,
+   "sha256": "56e9d244f230f3959a0883af866e74c5086b679f91f93c9713de353670d8a422"
+  },
+  {
+   "path": "Models/FBX format/roof-corner.fbx",
+   "bytes": 27824,
+   "sha256": "5356bc5c80b94f0cb1010e0a671a8158b4a33b1f6c8a9b59205a29aaf6f018a8"
+  },
+  {
+   "path": "Models/FBX format/roof-flat.fbx",
+   "bytes": 26272,
+   "sha256": "1451fda077da576f573d6250919aa5f3f3852b47c8e6ecc69ae156b52a1ad9b5"
+  },
+  {
+   "path": "Models/FBX format/roof-gable-detail.fbx",
+   "bytes": 26272,
+   "sha256": "f55d22f8e21e44cd9c5722a3d0634632f9fc13a662cb510b02c43010734ad8d3"
+  },
+  {
+   "path": "Models/FBX format/roof-gable-end.fbx",
+   "bytes": 25968,
+   "sha256": "58197070e0916f9ead4d63f6acbc4079839131b64d8bcc2803df15c663c51f30"
+  },
+  {
+   "path": "Models/FBX format/roof-gable-top.fbx",
+   "bytes": 26304,
+   "sha256": "12c73bef6484c86fe739a0f76ffd0cfe196fdbce6f0a22efdee214b69da102a8"
+  },
+  {
+   "path": "Models/FBX format/roof-gable.fbx",
+   "bytes": 26848,
+   "sha256": "3eeadd1fba05db6be2124679877931a8b968c581cac8934bcf8e51d933f59f7e"
+  },
+  {
+   "path": "Models/FBX format/roof-high-corner-round.fbx",
+   "bytes": 27120,
+   "sha256": "bea4f02c3a7e945eeb42e070944964e5f8fb709f1a4cf578c490fda671f353f9"
+  },
+  {
+   "path": "Models/FBX format/roof-high-corner.fbx",
+   "bytes": 27984,
+   "sha256": "25c4a75137c2940fcea31bdca5eaf71eaf6ca235f6124b2f54015e128510a0a7"
+  },
+  {
+   "path": "Models/FBX format/roof-high-cornerinner.fbx",
+   "bytes": 27648,
+   "sha256": "d23e9b2befe8a8ef16e831a36eb6d84eba60f7cadb86b3f2587f62ff5b7d703d"
+  },
+  {
+   "path": "Models/FBX format/roof-high-flat.fbx",
+   "bytes": 26272,
+   "sha256": "980e8763facbf1e2dbd23bad6f5166ec15a4e1920262887ced3a411455fbe8c6"
+  },
+  {
+   "path": "Models/FBX format/roof-high-gable-detail.fbx",
+   "bytes": 26464,
+   "sha256": "59d414639493b5942b07d9c8964b38bd122be0dba7bbab3af38c80393291647e"
+  },
+  {
+   "path": "Models/FBX format/roof-high-gable-end.fbx",
+   "bytes": 26032,
+   "sha256": "04bc1d1f8994974daa1f17b1f6fa0b11db4f0fa7b4d66ceefaffe54cf65b1bc8"
+  },
+  {
+   "path": "Models/FBX format/roof-high-gable-top.fbx",
+   "bytes": 26240,
+   "sha256": "919e27f7c776c709b5979eff5b0c0312f6b6b4eb0fbc0c865185a3eb4d8debc9"
+  },
+  {
+   "path": "Models/FBX format/roof-high-gable.fbx",
+   "bytes": 26800,
+   "sha256": "9b6c0f3a2be54c3386f86ad8ce22b6aafa2b2448f166c1c3458556c7499972fd"
+  },
+  {
+   "path": "Models/FBX format/roof-high-left.fbx",
+   "bytes": 26800,
+   "sha256": "4c40bf4371708962970e0663d437af9f237da7af6eda914d66a746a06b00f3ee"
+  },
+  {
+   "path": "Models/FBX format/roof-high-point.fbx",
+   "bytes": 26752,
+   "sha256": "24aa41d46aa027fce3b79125a98f5770a69756a9695f5804c736df645f1e65c7"
+  },
+  {
+   "path": "Models/FBX format/roof-high-right.fbx",
+   "bytes": 26800,
+   "sha256": "1c18204272fe469e5c0f551c6340f571c6f6d3b3e736e4e509f90e7b06853d2e"
+  },
+  {
+   "path": "Models/FBX format/roof-high-window.fbx",
+   "bytes": 29040,
+   "sha256": "1515d9426e66f1bbfc9f0a3acd0d6d0f0f6d2f996a17a86ad7c9990adf9325f5"
+  },
+  {
+   "path": "Models/FBX format/roof-high.fbx",
+   "bytes": 26448,
+   "sha256": "7aa0c29b39952ab72d23272809a481a0c7f37dac34a5b96fea573a409eccc833"
+  },
+  {
+   "path": "Models/FBX format/roof-left.fbx",
+   "bytes": 26768,
+   "sha256": "ebdaf376ba0e8d08346120860f53feecaca94df72a0486b3fa640025d1b98eae"
+  },
+  {
+   "path": "Models/FBX format/roof-point.fbx",
+   "bytes": 26736,
+   "sha256": "1c581b7bbc5e943e44bdb31a0c44e907e3b42e97e82b31a95e8c461d5d08d9b3"
+  },
+  {
+   "path": "Models/FBX format/roof-right.fbx",
+   "bytes": 26784,
+   "sha256": "a343bb0821186fd0eebaca3a0b47a2d41010eb5de267d424678ec3989017df7a"
+  },
+  {
+   "path": "Models/FBX format/roof-window.fbx",
+   "bytes": 27408,
+   "sha256": "46b40bb8872795e46084710ea3b3151e1b1b2df03ac0c301661bad4f171f91d5"
+  },
+  {
+   "path": "Models/FBX format/roof.fbx",
+   "bytes": 26512,
+   "sha256": "2eaca993bb218d41c2d6466a78fc5b27eaf5ccb3d46b5d5746e7f1c8bbb4cba0"
+  },
+  {
+   "path": "Models/FBX format/stairs-full-corner-inner.fbx",
+   "bytes": 26896,
+   "sha256": "1ce8bfe99041af1824d383cca5df8af6c23e68856e8b60ffe437fb3c6cff9d52"
+  },
+  {
+   "path": "Models/FBX format/stairs-full-corner-outer.fbx",
+   "bytes": 26080,
+   "sha256": "51b2ec5e58595160162037264d633c8d86884c69e6887b463c74ecc4ceb2b91a"
+  },
+  {
+   "path": "Models/FBX format/stairs-full.fbx",
+   "bytes": 26640,
+   "sha256": "ffd4af95a2462adc317b52b8ae2f3ad633b8d5a730420790eed22b8e000d8310"
+  },
+  {
+   "path": "Models/FBX format/stairs-stone-corner.fbx",
+   "bytes": 26752,
+   "sha256": "0396e58fde22e175b20a1ec820d510d453f02d4fabb4939684d3913b7dfb0263"
+  },
+  {
+   "path": "Models/FBX format/stairs-stone-handrail.fbx",
+   "bytes": 29232,
+   "sha256": "c989763002efd9e5e27e4e0160165e9d1243d80244a6349a1b5fe34603155055"
+  },
+  {
+   "path": "Models/FBX format/stairs-stone-round.fbx",
+   "bytes": 30208,
+   "sha256": "af86c89c9f41da4d68ecbba2f7e93569d8f1769452aac9fd5b642890b839ef30"
+  },
+  {
+   "path": "Models/FBX format/stairs-stone.fbx",
+   "bytes": 26416,
+   "sha256": "957edbd36e31c95a2cc43fd7daa06270993ee71eb737e52a3206adbe41ea961c"
+  },
+  {
+   "path": "Models/FBX format/stairs-wide-stone-handrail.fbx",
+   "bytes": 29328,
+   "sha256": "df778d77ae75c3139ed947c90c7653b85045d42fdd3b8561b1b2c8ce83789bc3"
+  },
+  {
+   "path": "Models/FBX format/stairs-wide-stone.fbx",
+   "bytes": 26464,
+   "sha256": "879a9f18b5bb368ee6696213f5a3bd5c6e2dc34b99dacb2b4e7a6b4b9f93f564"
+  },
+  {
+   "path": "Models/FBX format/stairs-wide-wood-handrail.fbx",
+   "bytes": 34016,
+   "sha256": "0029560a411b77197087feb7959e363c31312d68a60f8c2f8b883925414fbac3"
+  },
+  {
+   "path": "Models/FBX format/stairs-wide-wood.fbx",
+   "bytes": 31216,
+   "sha256": "6173845d5bcb2015a7fb3c789310486e65467dddcfc10fdc419948458e7b123a"
+  },
+  {
+   "path": "Models/FBX format/stairs-wood-handrail.fbx",
+   "bytes": 34176,
+   "sha256": "5ad4436a07ac023815ee6aad7edec783c7f5e7f490cf471a081270e17056b1f9"
+  },
+  {
+   "path": "Models/FBX format/stairs-wood.fbx",
+   "bytes": 31392,
+   "sha256": "cf00879c65a4b5bcec2e35a7ec8f204349fc9d5e9855e0c6d43ee535e9b91aee"
+  },
+  {
+   "path": "Models/FBX format/stall-bench.fbx",
+   "bytes": 27072,
+   "sha256": "470763a3b1ac43c3fe45beda2ac41cb28e279746b46dab6c892e84dfa7542b80"
+  },
+  {
+   "path": "Models/FBX format/stall-green.fbx",
+   "bytes": 30176,
+   "sha256": "0200dd0e85fe061618fe221e72c8f1b6337a36024d0922efe5cefd68ea75be57"
+  },
+  {
+   "path": "Models/FBX format/stall-red.fbx",
+   "bytes": 29792,
+   "sha256": "d282f6ac4b8dd5e305f044b50aa6e0768eeb30ae01899a0ce478cefde99fe861"
+  },
+  {
+   "path": "Models/FBX format/stall-stool.fbx",
+   "bytes": 27088,
+   "sha256": "ba3eb63187cd071c7b0b9dce85467fad53732d40bedb46529c7eee3717f3d9db"
+  },
+  {
+   "path": "Models/FBX format/stall.fbx",
+   "bytes": 26096,
+   "sha256": "acc93ef833cd5d1dc3347e8d363597e03e9ab22f625238cdbae5550532f9afeb"
+  },
+  {
+   "path": "Models/FBX format/tree-crooked.fbx",
+   "bytes": 35984,
+   "sha256": "06eff5ccca46b41f6612a05c63b37f5bd220794462adb7862ce747fc1da5fb9a"
+  },
+  {
+   "path": "Models/FBX format/tree-high-crooked.fbx",
+   "bytes": 36976,
+   "sha256": "24de52d31da0b754e59e80daeebfef4d09e32e521879be8f0861791c3c0b4370"
+  },
+  {
+   "path": "Models/FBX format/tree-high-round.fbx",
+   "bytes": 29552,
+   "sha256": "1cb6bfae82525828a0973db828b3bd0161dd23966ab5ef328eb0ac682424c65b"
+  },
+  {
+   "path": "Models/FBX format/tree-high.fbx",
+   "bytes": 32688,
+   "sha256": "dcfe380b5524a95642a3b0fd44610f321ea82728b5995b85bffb653d10c2a9d8"
+  },
+  {
+   "path": "Models/FBX format/tree.fbx",
+   "bytes": 31456,
+   "sha256": "1b39d4f72e82f9aad5174917192282f848e0895f40b83f6d2de51e605c4777e4"
+  },
+  {
+   "path": "Models/FBX format/wall-arch-top-detail.fbx",
+   "bytes": 28144,
+   "sha256": "036bdc5e5f6f842e2d7cca233f1db01e419d74d043d01437b006a41ca72d9e5f"
+  },
+  {
+   "path": "Models/FBX format/wall-arch-top.fbx",
+   "bytes": 27104,
+   "sha256": "9e00cb4f2922fff7daeae3c9faca52d085010e60c48514ab294e18ca1f015c21"
+  },
+  {
+   "path": "Models/FBX format/wall-arch.fbx",
+   "bytes": 27296,
+   "sha256": "b274964ecd0b75553cf1ebb2d95bd8ca0dea1e6b87cfbf9ba39041a80e9f5f7e"
+  },
+  {
+   "path": "Models/FBX format/wall-block-half.fbx",
+   "bytes": 26400,
+   "sha256": "5e374319a2a220ef68bec7a525d450e8cc8be5914c41a61728365a8f2bf5a023"
+  },
+  {
+   "path": "Models/FBX format/wall-block.fbx",
+   "bytes": 26368,
+   "sha256": "e14e4120d285f72e211702b1fc632d3a81543ba5f60a5f4afb56746e492f5dbb"
+  },
+  {
+   "path": "Models/FBX format/wall-broken.fbx",
+   "bytes": 26960,
+   "sha256": "2f2c95b8fe3854c4be68949582054f2a4ef998816f825ed92a157f578e437443"
+  },
+  {
+   "path": "Models/FBX format/wall-corner-detail.fbx",
+   "bytes": 27600,
+   "sha256": "dd3705de8c63660fdff9456c5fd5bb7e8142ba7ecfb78c5f2ff35cfe78ffaddb"
+  },
+  {
+   "path": "Models/FBX format/wall-corner-diagonal-half.fbx",
+   "bytes": 28416,
+   "sha256": "a8e396a0cd2bffcd70dfa4aba88581cb36a4933449403633c0c9e3c9b3c3204e"
+  },
+  {
+   "path": "Models/FBX format/wall-corner-diagonal.fbx",
+   "bytes": 25856,
+   "sha256": "7c5ee8310660ebe7259421e06b0a74d014899cafe472ae1d6f3fbd5c55a98a04"
+  },
+  {
+   "path": "Models/FBX format/wall-corner-edge.fbx",
+   "bytes": 28304,
+   "sha256": "d479994c006c3759391b79edf8b917534e42d65e41ade94e92e9ed4127f9e7a6"
+  },
+  {
+   "path": "Models/FBX format/wall-corner.fbx",
+   "bytes": 26192,
+   "sha256": "e6519b7df6f1a5c9e74c1b5f6be9a9d73ba70dfee33f515dcff886b387822f0d"
+  },
+  {
+   "path": "Models/FBX format/wall-curved.fbx",
+   "bytes": 26512,
+   "sha256": "6299e0ca20556007f10d0687836cfa8617e4a493c10fa9e8ef0c41837b30a416"
+  },
+  {
+   "path": "Models/FBX format/wall-detail-cross.fbx",
+   "bytes": 26528,
+   "sha256": "7128f7e0b9aa43d7a19e8d4246cb35bbfec8e9865e411660c53db924e060f3ee"
+  },
+  {
+   "path": "Models/FBX format/wall-detail-diagonal.fbx",
+   "bytes": 26320,
+   "sha256": "a068b7b0463810ddd08fc2ef974621d4a65ce8faed12f5f8077671e96aa13474"
+  },
+  {
+   "path": "Models/FBX format/wall-detail-horizontal.fbx",
+   "bytes": 25952,
+   "sha256": "537ae232e531ee177a90715c8bd0f8a64f388e6b6e5430ce8a14d28f9fae13c8"
+  },
+  {
+   "path": "Models/FBX format/wall-diagonal.fbx",
+   "bytes": 28016,
+   "sha256": "aff28554fcb12133a4cb0f1e4a23f1ba2047ccecd37a60663f28ae98e8ad2161"
+  },
+  {
+   "path": "Models/FBX format/wall-door.fbx",
+   "bytes": 36112,
+   "sha256": "4dc0f26f6eaa79a227a4ece70541a8b9beb89628b87d51487c8a095a1af5f121"
+  },
+  {
+   "path": "Models/FBX format/wall-doorway-base.fbx",
+   "bytes": 25840,
+   "sha256": "0584b7873d6b523e23c16c96c5610b2627e587806d6a62c8458bbacea605fe6a"
+  },
+  {
+   "path": "Models/FBX format/wall-doorway-round.fbx",
+   "bytes": 27296,
+   "sha256": "dd16ba785ead96b4dee11689571725b9c6ac5510e475f796717cde32f93f1da9"
+  },
+  {
+   "path": "Models/FBX format/wall-doorway-square-wide-curved.fbx",
+   "bytes": 27520,
+   "sha256": "952d6b5369c64290a78905c58d854ea0b56cfdbdc1b494682ba41d5443081d3a"
+  },
+  {
+   "path": "Models/FBX format/wall-doorway-square-wide.fbx",
+   "bytes": 25776,
+   "sha256": "306f3607275cffd0f50f94e3a6846679ac3eabf8ff1c671d11b05ef7cffc8fc8"
+  },
+  {
+   "path": "Models/FBX format/wall-doorway-square.fbx",
+   "bytes": 26016,
+   "sha256": "fb24bbbf26e71cadf3c86cc2a5b3a460e36ba380d88cdef17151fa488070ba18"
+  },
+  {
+   "path": "Models/FBX format/wall-half.fbx",
+   "bytes": 27296,
+   "sha256": "aaddab5537bd1181c6bc2b9016eb5e15fb4f48ea5c3a11550d29e8f4bdfdaa95"
+  },
+  {
+   "path": "Models/FBX format/wall-rounded.fbx",
+   "bytes": 26832,
+   "sha256": "45425378897a0ce47f285e6789d1a3cb37197dfebf9112c9ed035c7e53a6a980"
+  },
+  {
+   "path": "Models/FBX format/wall-side.fbx",
+   "bytes": 26656,
+   "sha256": "268ea5d16fd3dd1dc9d43a50bd247441b9f779b157de7fbe21b27894baf86c91"
+  },
+  {
+   "path": "Models/FBX format/wall-slope.fbx",
+   "bytes": 27344,
+   "sha256": "034f662ac6e02db5bf7dceec8776f6eb2dae1902c7306e57ed6c071280e4c673"
+  },
+  {
+   "path": "Models/FBX format/wall-window-glass.fbx",
+   "bytes": 27296,
+   "sha256": "f52a487b2593906cc4cbef7c56d34bb60a90967505e12e018210faa5641cdcb1"
+  },
+  {
+   "path": "Models/FBX format/wall-window-round.fbx",
+   "bytes": 30080,
+   "sha256": "a8b7f8ab25bc56aa0733d9f7067766d273721a4b03871a437cdb72085ba7b182"
+  },
+  {
+   "path": "Models/FBX format/wall-window-shutters.fbx",
+   "bytes": 29984,
+   "sha256": "e4bc2e60e7816d2a6579cf47bc3f7cb1c9b18c07dee33878264690198e02e356"
+  },
+  {
+   "path": "Models/FBX format/wall-window-small.fbx",
+   "bytes": 25584,
+   "sha256": "689333427b958d9d64cfb8150d6432abf0f89978192e00e5369a9cd9df265389"
+  },
+  {
+   "path": "Models/FBX format/wall-window-stone.fbx",
+   "bytes": 26704,
+   "sha256": "08a920d805ad52e266de942f94f7b6f83e771128d056e3463dba0328c92758e9"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-arch-top-detail.fbx",
+   "bytes": 28176,
+   "sha256": "c4dae4714fc05e6ccaecd600644f0377cdef8474b649168b12f447fd746d6e2d"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-arch-top.fbx",
+   "bytes": 27136,
+   "sha256": "775ff054788dcea4c6cc4fb320a8a742472e45da924434f22874e9b47ecc7b20"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-arch.fbx",
+   "bytes": 27296,
+   "sha256": "4f982c54ef36547bf9a3b90261691e888c61004ad847778a43806656c0dbd989"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-block-half.fbx",
+   "bytes": 26400,
+   "sha256": "6cfaab649891a3bb8588180abb5c9401d0c92a172fe8ad911659eac0fb2e51f5"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-block.fbx",
+   "bytes": 26384,
+   "sha256": "77bfe2a43ff25e4b2cc57b04dcee8ebe01db6fe3431e25d319cdbb99f712410e"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-broken.fbx",
+   "bytes": 27056,
+   "sha256": "ef23c72778ea0b02b8d3e79ecc09e342e0329e4df24580623bd8d66480d71f5f"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-corner-diagonal-half.fbx",
+   "bytes": 28432,
+   "sha256": "5fefa1682d5beb718853173ec80e6afb07bfcb876e4777c1b7064b9cab46d10d"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-corner-diagonal.fbx",
+   "bytes": 25856,
+   "sha256": "3e9b5dc1018ce2ff9813ec9ae18c6f34f7c48a93a728d358aa0818398c94b301"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-corner-edge.fbx",
+   "bytes": 28320,
+   "sha256": "e8c6da17d2aafc3c81d555235c2030d1e04da77b01f8a233d3f465135369155d"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-corner.fbx",
+   "bytes": 26192,
+   "sha256": "44c245555a28e179363c424b983dedfeaaee3ed9b07ddb8f07a385ae99db3b98"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-curved.fbx",
+   "bytes": 26528,
+   "sha256": "2aeb56fb19cc75ae5d68717e039c16ea3a5f4c42d924373ff1ab1054b3af28f6"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-detail-cross.fbx",
+   "bytes": 26544,
+   "sha256": "946f09023e3b74b37d4e3e68f7a1e395ab57ae3eefa64dfdd37c6a521c30a0f3"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-detail-diagonal.fbx",
+   "bytes": 26320,
+   "sha256": "476dcfbba851ec9cbd1fb0fee9c0cd26cbc56950fdc0ecac68ef91db8f257661"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-detail-horizontal.fbx",
+   "bytes": 25952,
+   "sha256": "21fbddbf9f39cf7e268c1ccadc1115ef08e16bc7fd9276d9900a4eaf942fa7a3"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-diagonal.fbx",
+   "bytes": 28016,
+   "sha256": "50bf92f914a1b68bd9ca6295d81391242a365e0d1d29406a098cd5b74ec8cb65"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-door.fbx",
+   "bytes": 36608,
+   "sha256": "1843685693d30b9afe28d43057daad0182b3730c6c9eca7ddec059eb37ccdadf"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-doorway-base.fbx",
+   "bytes": 25856,
+   "sha256": "c71bbbd128e1e25c9c440f29402639d70c6cd4fcb1480b3422119955f67968af"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-doorway-round.fbx",
+   "bytes": 27392,
+   "sha256": "4f0a0486929c2bc97d6738067f666b566e0cb33067f8556f32599d49c5ea2993"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-doorway-square-wide-curved.fbx",
+   "bytes": 27520,
+   "sha256": "f21b477e4d44a43e95e7045d42b11f1d053c5993119041e47d04a55a7948c622"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-doorway-square-wide.fbx",
+   "bytes": 25776,
+   "sha256": "ce0139fdcd98031a469e62c1a66f4fdd2631f8dccb65dc32d9d1a485fba242e1"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-doorway-square.fbx",
+   "bytes": 26608,
+   "sha256": "83841d08586241391a1ec0105dffe9d3d949c323b50cc3b3a494e3a16561892e"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-half.fbx",
+   "bytes": 27296,
+   "sha256": "847099c00bc7a53141f22ff122c2b8a4a9bd4cee9b3d53cb7b8b009e589c89ad"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-rounded.fbx",
+   "bytes": 26848,
+   "sha256": "0da35b09cdcb89d845b7aaf4e30db782343d7a602a925ec02919d14343a04445"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-side.fbx",
+   "bytes": 26672,
+   "sha256": "8042c4eb680021f21bb230e2e8e779cf60b5f08cf9dc3e0550b2a0ea2e3ce967"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-slope.fbx",
+   "bytes": 27024,
+   "sha256": "90beed2cd02f4463bfe20679968c3fd9080b63d62abf0365814f9edf5b94fbb3"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-window-glass.fbx",
+   "bytes": 26192,
+   "sha256": "8f467945393ddb0cb0d6489db7e41c1138ffb569c368715db98a86ecd4624d77"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-window-round.fbx",
+   "bytes": 30512,
+   "sha256": "a0037cfd853f6141b781ca8f13a038c2904a39a666c28b72d348cca4822cfd24"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-window-shutters.fbx",
+   "bytes": 25936,
+   "sha256": "1ddef54ccbf6d5aa4221901bc718e14100cfba5a64ff4031eba94c0c768890b2"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-window-small.fbx",
+   "bytes": 26192,
+   "sha256": "d54c4a9845392207a451203add8200340f1d23970630f45d4163f4f574dfedc2"
+  },
+  {
+   "path": "Models/FBX format/wall-wood-window-stone.fbx",
+   "bytes": 27760,
+   "sha256": "cfcf913f8db096bd9d37f6dde81afd7471bfc964e5a12cde33073e17c1fab27d"
+  },
+  {
+   "path": "Models/FBX format/wall-wood.fbx",
+   "bytes": 27280,
+   "sha256": "dddbb478341216c732aaa64d3daaa9f86ccce8a04fb516aea2e7db87383c9277"
+  },
+  {
+   "path": "Models/FBX format/wall.fbx",
+   "bytes": 27280,
+   "sha256": "f95918b35138bce71eb4d53538145a2b174bef663d09ff31b7000642e3c9f524"
+  },
+  {
+   "path": "Models/FBX format/watermill-wide.fbx",
+   "bytes": 41200,
+   "sha256": "dbb6e7d17bb36a3bb7287e4e0c514fc19a33f6b65a6cda1007fa795d12d8d623"
+  },
+  {
+   "path": "Models/FBX format/watermill.fbx",
+   "bytes": 41216,
+   "sha256": "dd368ddcc41286d12fd57f73d7b7e3591a39325075020155e5a03a550867d32e"
+  },
+  {
+   "path": "Models/FBX format/wheel.fbx",
+   "bytes": 30160,
+   "sha256": "4cd22693e497a4e59e3d458115e325827a04f33f984da99715a62fb4a3b18a95"
+  },
+  {
+   "path": "Models/FBX format/windmill.fbx",
+   "bytes": 43648,
+   "sha256": "5bc9be64b303a4756273757c7a0c12cb49b1178743d5f8d24506c2bb88eef72a"
+  },
+  {
+   "path": "Models/FBX format/Textures/colormap.png",
+   "bytes": 11143,
+   "sha256": "4aac939dc33195e35caf8c382ee3cb170054da763577f22d3c22692ec6afccdf"
+  },
+  {
+   "path": "Models/GLB format/balcony-wall-fence.glb",
+   "bytes": 11236,
+   "sha256": "16c43dfd257121fb93767e973b0fde09672502ca85383028c916e48126c049bc"
+  },
+  {
+   "path": "Models/GLB format/balcony-wall.glb",
+   "bytes": 7424,
+   "sha256": "3d504c3facb858d3110dcb2bba88af2c5be57d82bb07d52334a49195d022b84c"
+  },
+  {
+   "path": "Models/GLB format/banner-green.glb",
+   "bytes": 10200,
+   "sha256": "5c9a1bb7d564270306fe438fd4a141fc6de0d102b355bbd1d2710249c489868a"
+  },
+  {
+   "path": "Models/GLB format/banner-red.glb",
+   "bytes": 9988,
+   "sha256": "4e4a83de16e5979d2b34bb206d3bf3703a9039711bc658b37e3738d43090703d"
+  },
+  {
+   "path": "Models/GLB format/blade.glb",
+   "bytes": 18792,
+   "sha256": "ef54ee87322191f18f7bf93d065add896fc584578c4c913eb99ea0bb18495a14"
+  },
+  {
+   "path": "Models/GLB format/cart-high.glb",
+   "bytes": 88560,
+   "sha256": "4b0bce37e8645f3719a9032bf4d49048b7779ac891758ae6e2693238911c5eec"
+  },
+  {
+   "path": "Models/GLB format/cart.glb",
+   "bytes": 52920,
+   "sha256": "63503cd0a7398310e01aabc8e3663f711a7517394d23d179d0695157fee99d40"
+  },
+  {
+   "path": "Models/GLB format/chimney-base.glb",
+   "bytes": 8408,
+   "sha256": "f7da0ca85be73a00f65aa297023e136e6bed93b7667ef49861a97ce89fd3a6e9"
+  },
+  {
+   "path": "Models/GLB format/chimney-top.glb",
+   "bytes": 7896,
+   "sha256": "639eb7e9add8e491aa64aac94bd4ecbf1e67f8c628f3e0173f029f1c667b7590"
+  },
+  {
+   "path": "Models/GLB format/chimney.glb",
+   "bytes": 4656,
+   "sha256": "a15cdbd13860092f6d793e5b785043eb90a49cdaa725bb71df9fd154ca68dac6"
+  },
+  {
+   "path": "Models/GLB format/fence-broken.glb",
+   "bytes": 11960,
+   "sha256": "caa25191602fd94389e022c8e1f6a4963dd3b1457768e3ccff1dc8dbf4671aa4"
+  },
+  {
+   "path": "Models/GLB format/fence-curved.glb",
+   "bytes": 25408,
+   "sha256": "be132586a950f4e4830815b909d9d53fb7e8653ff14c9f03c38c9fc550f4e797"
+  },
+  {
+   "path": "Models/GLB format/fence-gate.glb",
+   "bytes": 46340,
+   "sha256": "cee58694ea5fdcca18e01318b355bfcd38eac6fad21b83f860039c287b150cc6"
+  },
+  {
+   "path": "Models/GLB format/fence.glb",
+   "bytes": 7672,
+   "sha256": "92261b9419108d84f3db0def5eadeffa783032029897562b1f512e4a7570ef48"
+  },
+  {
+   "path": "Models/GLB format/fountain-center.glb",
+   "bytes": 3280,
+   "sha256": "bd2337361b7ce93c73b69d2a8d6fbf4fe6bcffea6469f16d1643c960781fa2ba"
+  },
+  {
+   "path": "Models/GLB format/fountain-corner-inner-square.glb",
+   "bytes": 6908,
+   "sha256": "76c96385cddbe153a75088d717f63624ac5e1dd948e84f6ae540140d23825ec2"
+  },
+  {
+   "path": "Models/GLB format/fountain-corner-inner.glb",
+   "bytes": 15000,
+   "sha256": "d92a3d5aa8e5fd8dd3c4b1349171b549c57b6fe7e49e3c4776ad5d0106ec37ee"
+  },
+  {
+   "path": "Models/GLB format/fountain-corner.glb",
+   "bytes": 8272,
+   "sha256": "fb63467da36c0e14799ac2071791f9cb537eb2558206c81abf0e280753e19176"
+  },
+  {
+   "path": "Models/GLB format/fountain-curved.glb",
+   "bytes": 25048,
+   "sha256": "aec3a6ebb4eda01f392054d3ee203d8cee74c9c45d584d3d9e5e2052949bca3e"
+  },
+  {
+   "path": "Models/GLB format/fountain-edge.glb",
+   "bytes": 6024,
+   "sha256": "e75beda6d401c6c5f6a55ddc40f560a51f901156cc7ec17ad6a8150dfaec5650"
+  },
+  {
+   "path": "Models/GLB format/fountain-round-detail.glb",
+   "bytes": 136888,
+   "sha256": "05cdd740e3175c2d3208d4cb6630a279a9b4cbc48393b28c92e3e40cca2a5d6b"
+  },
+  {
+   "path": "Models/GLB format/fountain-round.glb",
+   "bytes": 84848,
+   "sha256": "8d19741e2cca6cbdce114b950b4aa12af625979bbc17b2910ef2366834af5565"
+  },
+  {
+   "path": "Models/GLB format/fountain-square-detail.glb",
+   "bytes": 32092,
+   "sha256": "c201d8e39a8699c5551c543f5dae7779b1303cce71d7769661e66282cd628f63"
+  },
+  {
+   "path": "Models/GLB format/fountain-square.glb",
+   "bytes": 27104,
+   "sha256": "bc5613a8f1f514fac805f29f2f8f1ba3dd4cb64b449f51dd02cf565a3e5c9523"
+  },
+  {
+   "path": "Models/GLB format/hedge-curved.glb",
+   "bytes": 26312,
+   "sha256": "60e7a954c1dc308193f8330d624e59d8bd2f688d1d7c5b0c1da608eb5cd431c2"
+  },
+  {
+   "path": "Models/GLB format/hedge-gate.glb",
+   "bytes": 8432,
+   "sha256": "688772aecf1c61410bfe0a257f51082bccaabed65d1794bad04226d444e7629e"
+  },
+  {
+   "path": "Models/GLB format/hedge-large-curved.glb",
+   "bytes": 25024,
+   "sha256": "aee5d522711385fbc66f39c4f91e955a806b31128522ba2285c5d3374fbc9047"
+  },
+  {
+   "path": "Models/GLB format/hedge-large-gate.glb",
+   "bytes": 18072,
+   "sha256": "22525eeeb1075a220d552085100620b8f0de6877bb903e3407c455d365d89a33"
+  },
+  {
+   "path": "Models/GLB format/hedge-large.glb",
+   "bytes": 9568,
+   "sha256": "f3aafd7064fcb53a1783cb04997d2f676038a55e0941bada74f39bcc7c86afd3"
+  },
+  {
+   "path": "Models/GLB format/hedge.glb",
+   "bytes": 6524,
+   "sha256": "12001b57dbd3ccaddd217c49e541620137d3e835d873ce0bcedc0e01180a08a9"
+  },
+  {
+   "path": "Models/GLB format/lantern.glb",
+   "bytes": 14984,
+   "sha256": "f270637e3083d6e84a30626ee05df2b09597a642985a7f5c3e4ab5bb1c7a8d55"
+  },
+  {
+   "path": "Models/GLB format/overhang.glb",
+   "bytes": 7648,
+   "sha256": "515edba27d8c6326cee6f5912b7270224672f9f3dd61e43e85e1d504913ef19c"
+  },
+  {
+   "path": "Models/GLB format/pillar-stone.glb",
+   "bytes": 11324,
+   "sha256": "1eda742ccbc67ead6edead25c687f55d8671b88786b9e23c08ae7982bccb4b7c"
+  },
+  {
+   "path": "Models/GLB format/pillar-wood.glb",
+   "bytes": 5312,
+   "sha256": "569c83dade6063399576640e80db35c34e422817ec132419fc2e2695189be5cf"
+  },
+  {
+   "path": "Models/GLB format/planks-half.glb",
+   "bytes": 10164,
+   "sha256": "fe096b7ed7b29104724feab61d65ebc06966075955bf6e044eea635ef1076043"
+  },
+  {
+   "path": "Models/GLB format/planks-opening.glb",
+   "bytes": 16360,
+   "sha256": "20540c1d80f8b4af816e139a31f6a385f436dbf2d03314176ab99ca35452e11c"
+  },
+  {
+   "path": "Models/GLB format/planks.glb",
+   "bytes": 11148,
+   "sha256": "619705afa7ad290bfa499a701fd7ea07210ad535126cb3abc245b6f16e1420ab"
+  },
+  {
+   "path": "Models/GLB format/poles-horizontal.glb",
+   "bytes": 5660,
+   "sha256": "058d3816d57dca64dbc1e9a30e85c6e5e3aca2561bf57083acdce0ed3f375b29"
+  },
+  {
+   "path": "Models/GLB format/poles.glb",
+   "bytes": 4212,
+   "sha256": "5e6e9cbbcf29b042191781f830f928471c57f1dc7843ee33e2f7c1bff3edf522"
+  },
+  {
+   "path": "Models/GLB format/road-bend.glb",
+   "bytes": 25044,
+   "sha256": "a4d8fbe9080849dccb45de7ac5f5ded2e17a3d893b8c07338e24193b28e1f03f"
+  },
+  {
+   "path": "Models/GLB format/road-corner-inner.glb",
+   "bytes": 13552,
+   "sha256": "0a998ac30f4be6f3a7d9f2e1f4e61edf35c5d9d99201b1389024921d45038661"
+  },
+  {
+   "path": "Models/GLB format/road-corner.glb",
+   "bytes": 13736,
+   "sha256": "96525a726a15410faf52bb4b813a985704fdbca37aec6d93808b8c18b9ec1e7d"
+  },
+  {
+   "path": "Models/GLB format/road-curb-end.glb",
+   "bytes": 4828,
+   "sha256": "d3381ca4cae823dfa3f5f361810b6259197486e73c083793ac62ca312f182f6e"
+  },
+  {
+   "path": "Models/GLB format/road-curb.glb",
+   "bytes": 2804,
+   "sha256": "236faeba46e3a0f5e3ec2b80f8ed57048e5b95a1a407526ebda35a3da143317c"
+  },
+  {
+   "path": "Models/GLB format/road-edge-slope.glb",
+   "bytes": 5724,
+   "sha256": "afbdfd9ef63c5c1dc9a99bb4f3ecbc94308300995b7958483014cd7f234484fc"
+  },
+  {
+   "path": "Models/GLB format/road-edge.glb",
+   "bytes": 4912,
+   "sha256": "fdefb02b17eddb4543379841a727c41a9ca0b800953a681974e63798f80ce410"
+  },
+  {
+   "path": "Models/GLB format/road-slope.glb",
+   "bytes": 2820,
+   "sha256": "97d7e6c5aa5762de408c2053ceed88b4be77ac6d3ca79588d11ab3e1e0fa9094"
+  },
+  {
+   "path": "Models/GLB format/road.glb",
+   "bytes": 2788,
+   "sha256": "85630c89588bdc19285a7b5e894c1ddac69d7ce2b069966453800519e446f900"
+  },
+  {
+   "path": "Models/GLB format/rock-large.glb",
+   "bytes": 18876,
+   "sha256": "425bea0dd3c8d9198a067a2faad1df8860c5b9eb53560ce5c67347a79852b9d1"
+  },
+  {
+   "path": "Models/GLB format/rock-small.glb",
+   "bytes": 12620,
+   "sha256": "2f2ca3e9970124b81bde77cec3b1a337410a5c76336ce5dec5760aff1b415316"
+  },
+  {
+   "path": "Models/GLB format/rock-wide.glb",
+   "bytes": 15172,
+   "sha256": "236082a8c9dec4cef61f00f7f77e4a2050d1083852af65d27dd3c16a53c54b64"
+  },
+  {
+   "path": "Models/GLB format/roof-corner-inner.glb",
+   "bytes": 4464,
+   "sha256": "2b2f61d1695b88acdef05f0263ed20fb3a4f8d5c6aee12d3f9e5cebe29e08d9c"
+  },
+  {
+   "path": "Models/GLB format/roof-corner-round.glb",
+   "bytes": 5836,
+   "sha256": "86285841d25d70921548bce543ecde08b66e1171c49ee1cc6f6ddf23d7aa7577"
+  },
+  {
+   "path": "Models/GLB format/roof-corner.glb",
+   "bytes": 4996,
+   "sha256": "122d00bf873e5928eecf334785f1daf005c6f04033552258e97bf1cb1000b353"
+  },
+  {
+   "path": "Models/GLB format/roof-flat.glb",
+   "bytes": 3448,
+   "sha256": "48bc045365398c92291f65ab80038670b14f85974aadedc3d17847254a0881b5"
+  },
+  {
+   "path": "Models/GLB format/roof-gable-detail.glb",
+   "bytes": 12028,
+   "sha256": "41ffddc760e9599428310188d96a44af80f23a243f9255748f418fd70123fdc2"
+  },
+  {
+   "path": "Models/GLB format/roof-gable-end.glb",
+   "bytes": 6056,
+   "sha256": "2ee635e8550180bb7840f7fdfff0b0835a34a425ffb903f19657cde65c261704"
+  },
+  {
+   "path": "Models/GLB format/roof-gable-top.glb",
+   "bytes": 6572,
+   "sha256": "584761438f511db6c0c36a602b0cb7a84484acaebf94b96c722d6c8f188d57e9"
+  },
+  {
+   "path": "Models/GLB format/roof-gable.glb",
+   "bytes": 7632,
+   "sha256": "4bb6bdbcadbb8ebeb69d720e29f6c2e57c99d98966baa41fd86914d3c13d6039"
+  },
+  {
+   "path": "Models/GLB format/roof-high-corner-round.glb",
+   "bytes": 6056,
+   "sha256": "fa4736aa73d17b55b20b5cfcbfc83160c4a18a4e9563ede334d0c7d2327ed727"
+  },
+  {
+   "path": "Models/GLB format/roof-high-corner.glb",
+   "bytes": 5008,
+   "sha256": "3ecd2f3fadaed67a2c713b272c7b8f73f60709752f8529bb34f9f92925123a4f"
+  },
+  {
+   "path": "Models/GLB format/roof-high-cornerinner.glb",
+   "bytes": 4284,
+   "sha256": "e1ab3e28f921d131c6f6ede216f6df1a0497ce1556fcfa94cacdce44b7ec31b3"
+  },
+  {
+   "path": "Models/GLB format/roof-high-flat.glb",
+   "bytes": 3464,
+   "sha256": "ff3cff6e3fa40a6f82271b82c425d732f32374e14c1c63f7e9c0db1d55d54cb2"
+  },
+  {
+   "path": "Models/GLB format/roof-high-gable-detail.glb",
+   "bytes": 12840,
+   "sha256": "d0b95f79cca6bc347d9479fa7a80dfc2b65b56f0f1ed00799893a21b0d9b5f68"
+  },
+  {
+   "path": "Models/GLB format/roof-high-gable-end.glb",
+   "bytes": 6268,
+   "sha256": "5f31970df848c6ffa95de3300f786bec2a331c63b1cb505ad893027ca67bf187"
+  },
+  {
+   "path": "Models/GLB format/roof-high-gable-top.glb",
+   "bytes": 6568,
+   "sha256": "5e94a86388c83c330f2b7178e6fb96bdb6674528538e1c5b29d4acfca3de995a"
+  },
+  {
+   "path": "Models/GLB format/roof-high-gable.glb",
+   "bytes": 7456,
+   "sha256": "21c54b2645ba33846f43410e6cef4d4f9239bc172bfb12f3227a6ec232977e2d"
+  },
+  {
+   "path": "Models/GLB format/roof-high-left.glb",
+   "bytes": 11376,
+   "sha256": "f4cf3fc08e5155015af7bd28dca8b2effe96fe3743276a5561119a3e7368cba4"
+  },
+  {
+   "path": "Models/GLB format/roof-high-point.glb",
+   "bytes": 6192,
+   "sha256": "dd26c8d572f05a4725317de01415a17819b2d12cf01c8907bb2116b4ad8e85e9"
+  },
+  {
+   "path": "Models/GLB format/roof-high-right.glb",
+   "bytes": 10996,
+   "sha256": "1c04bb5ecf61a660126cf28d64f2d06ddbf645a9e76598bb7af5828325968f79"
+  },
+  {
+   "path": "Models/GLB format/roof-high-window.glb",
+   "bytes": 20732,
+   "sha256": "b5bea885f9dc0a2b1195748a1c4b9994e16256ab740b6cdc6783ebbcf8b96946"
+  },
+  {
+   "path": "Models/GLB format/roof-high.glb",
+   "bytes": 8088,
+   "sha256": "7d39cd8fdcb8bd652d8a40f5f54e5e3d2c41bc1bb84691334f75bc411024cb12"
+  },
+  {
+   "path": "Models/GLB format/roof-left.glb",
+   "bytes": 12904,
+   "sha256": "ff3fdc7d3572ee0f20746ae4d5b02a6ad26c185468b48fd0950852231cf81f15"
+  },
+  {
+   "path": "Models/GLB format/roof-point.glb",
+   "bytes": 6180,
+   "sha256": "a7dfd157128e04105e976d7a47f772e95e4bd9f3d73b87a00b43861f406b94f8"
+  },
+  {
+   "path": "Models/GLB format/roof-right.glb",
+   "bytes": 13004,
+   "sha256": "5f88d69d73a0beb5d74a69928adcb8aa6464c4ec3ad34b7c154c4ddcb17ad5f3"
+  },
+  {
+   "path": "Models/GLB format/roof-window.glb",
+   "bytes": 15524,
+   "sha256": "9c95c71b7ea2a284f9ea37d0f684fe5aa654cdff14815969bc97d234014bbd53"
+  },
+  {
+   "path": "Models/GLB format/roof.glb",
+   "bytes": 9324,
+   "sha256": "8f245dfc04b8e76b2833081462f7530c2aea9114a703161c1d9a4a975927347d"
+  },
+  {
+   "path": "Models/GLB format/stairs-full-corner-inner.glb",
+   "bytes": 8304,
+   "sha256": "4065d32494ad3ffca8d4d351f27f7927ff0c4c8f8deb99a2464210bcef58a208"
+  },
+  {
+   "path": "Models/GLB format/stairs-full-corner-outer.glb",
+   "bytes": 9440,
+   "sha256": "61431fa509a2ea13c43c5cb532dae2c70a08f56267ba83fe2ad76fa2e53ddb68"
+  },
+  {
+   "path": "Models/GLB format/stairs-full.glb",
+   "bytes": 7064,
+   "sha256": "d2ebf8c1ec86f75024d9f7931951d7e8fc4665349365b9e6886fadebbd108e9d"
+  },
+  {
+   "path": "Models/GLB format/stairs-stone-corner.glb",
+   "bytes": 12792,
+   "sha256": "4fd7ab97b286ab1c57ae66ab62eb0325a0f9b25880eeb24767a42036146bb5d7"
+  },
+  {
+   "path": "Models/GLB format/stairs-stone-handrail.glb",
+   "bytes": 23428,
+   "sha256": "715e36185b27fcc37a84c345740584a10897a9148ba66050cda4a49eae4f7262"
+  },
+  {
+   "path": "Models/GLB format/stairs-stone-round.glb",
+   "bytes": 17840,
+   "sha256": "78794e160a030dedc6b5b7a376d50b129f7052683b3cdae9904a4ad5dbe96f38"
+  },
+  {
+   "path": "Models/GLB format/stairs-stone.glb",
+   "bytes": 12172,
+   "sha256": "ce92a069280c069d675f030a7258a50f5271cd8070e84339c120faa6c115e61d"
+  },
+  {
+   "path": "Models/GLB format/stairs-wide-stone-handrail.glb",
+   "bytes": 23440,
+   "sha256": "def3d44694a5393d3ddc1c002d09db90387dcef820286961ac506b0b9fc7009b"
+  },
+  {
+   "path": "Models/GLB format/stairs-wide-stone.glb",
+   "bytes": 12188,
+   "sha256": "b28dae600de5c1759993dd363e18eebb40db6db544d94f7f56fb8829bc7f38be"
+  },
+  {
+   "path": "Models/GLB format/stairs-wide-wood-handrail.glb",
+   "bytes": 43904,
+   "sha256": "474816e2464c0a4a2e0b1d15ac999b9aa4b4f9a47a3521342cd8fdb77599a872"
+  },
+  {
+   "path": "Models/GLB format/stairs-wide-wood.glb",
+   "bytes": 33060,
+   "sha256": "33f06f1d5f926997e2709741884fd1f4bd86ce4cfc753a74257d2a9e3efffdb6"
+  },
+  {
+   "path": "Models/GLB format/stairs-wood-handrail.glb",
+   "bytes": 44228,
+   "sha256": "206895c4887b620590c9e31ce00aa57179c042f6b1756c0d03c21a17a0431bbf"
+  },
+  {
+   "path": "Models/GLB format/stairs-wood.glb",
+   "bytes": 33384,
+   "sha256": "f6be9e5f77572d493dce374b68d231f116800ce388a3dcb0d646032162ccadd9"
+  },
+  {
+   "path": "Models/GLB format/stall-bench.glb",
+   "bytes": 14168,
+   "sha256": "5a4b379488241394916991c4b482ec4863c05bb548ca8751f5c3935f1f6e5b9c"
+  },
+  {
+   "path": "Models/GLB format/stall-green.glb",
+   "bytes": 27120,
+   "sha256": "2da2f7b31cde5d943d7c08c457bbb39797ef0a607921fde0b8455f338ce40205"
+  },
+  {
+   "path": "Models/GLB format/stall-red.glb",
+   "bytes": 24304,
+   "sha256": "aa20a630f417032c46aaefbc779fd2b3355b451bf05d31acc36fd664146866b1"
+  },
+  {
+   "path": "Models/GLB format/stall-stool.glb",
+   "bytes": 14172,
+   "sha256": "50c6b512d810687f40e27c7a43b2864e5f7bc84f16ff7a4112cea4807676c336"
+  },
+  {
+   "path": "Models/GLB format/stall.glb",
+   "bytes": 11500,
+   "sha256": "f0a636fccb7d57c38f5acd58881c468f4872f1bcda1e9fd9b1118e76110565a1"
+  },
+  {
+   "path": "Models/GLB format/tree-crooked.glb",
+   "bytes": 19252,
+   "sha256": "da4349701dd3fc474f7bb03cfe8b230bec0919025d8d1ecac0d1061a23c5e910"
+  },
+  {
+   "path": "Models/GLB format/tree-high-crooked.glb",
+   "bytes": 21744,
+   "sha256": "a9af8768a5328c62694a42f67858a88eea974ad4540c5c3c54a7a70fdead7505"
+  },
+  {
+   "path": "Models/GLB format/tree-high-round.glb",
+   "bytes": 13176,
+   "sha256": "7f372e338cbf5514a41e8d2afda81acd67277a4c5ad4e6e35a9acfa4a6e3bc4b"
+  },
+  {
+   "path": "Models/GLB format/tree-high.glb",
+   "bytes": 20700,
+   "sha256": "2dbb718a81d9c3697c069495f58840f6c2002c8cdd13388be560c2199f6d03e7"
+  },
+  {
+   "path": "Models/GLB format/tree.glb",
+   "bytes": 18188,
+   "sha256": "e8d81b97297de62699b92559cee7b247da84b1815df2515e42fd5a318a30b8d7"
+  },
+  {
+   "path": "Models/GLB format/wall-arch-top-detail.glb",
+   "bytes": 16076,
+   "sha256": "24457e03e5dff3e074a79f9789953dd7fbb93bbd89254cdb751ddf4363a9a6de"
+  },
+  {
+   "path": "Models/GLB format/wall-arch-top.glb",
+   "bytes": 12876,
+   "sha256": "ae5f068bed777a7a698a770011b340e62b590751ebcc61d662b5b4a48369b698"
+  },
+  {
+   "path": "Models/GLB format/wall-arch.glb",
+   "bytes": 4840,
+   "sha256": "18076d2770925a570c10708c2726e92f99226a940beb8435b21dfb71e20adcf9"
+  },
+  {
+   "path": "Models/GLB format/wall-block-half.glb",
+   "bytes": 8564,
+   "sha256": "c875a1d86faf9eab5af9152c0fd06b91cea4693e92780f949d505a5186925e32"
+  },
+  {
+   "path": "Models/GLB format/wall-block.glb",
+   "bytes": 8532,
+   "sha256": "daa35e5b32d7941f3dc61f64f6f9630b70441478d652989cd6c02a908b84af86"
+  },
+  {
+   "path": "Models/GLB format/wall-broken.glb",
+   "bytes": 16904,
+   "sha256": "043f74b83254c32379d0fe60b066c5ded7f3396ccc91df443aea1763d492fa23"
+  },
+  {
+   "path": "Models/GLB format/wall-corner-detail.glb",
+   "bytes": 15748,
+   "sha256": "2382ce760563264c57e3e5fcccd9b31a80a97dc316b289813558d053ec22495b"
+  },
+  {
+   "path": "Models/GLB format/wall-corner-diagonal-half.glb",
+   "bytes": 4788,
+   "sha256": "3e689a3e266865a44030d22fd645dd7605a1b6e7fb679bbb2355c18da6258344"
+  },
+  {
+   "path": "Models/GLB format/wall-corner-diagonal.glb",
+   "bytes": 6032,
+   "sha256": "6218647612c1138f1897d4cde4774f399570a91411cca28d4095ee4d1e19f1e4"
+  },
+  {
+   "path": "Models/GLB format/wall-corner-edge.glb",
+   "bytes": 5416,
+   "sha256": "dd8d24f82cd3d4d0ac9776a4d54aaefb69312d834bcfb0907bf8e63d1699ffda"
+  },
+  {
+   "path": "Models/GLB format/wall-corner.glb",
+   "bytes": 6788,
+   "sha256": "d67d4c6210d5e877ce24ccfb42cb3eab1576f7addb689924e7776d6b73e4165a"
+  },
+  {
+   "path": "Models/GLB format/wall-curved.glb",
+   "bytes": 11432,
+   "sha256": "d55b3e931383c0f9f6311a586a01cca57d64e06146d260c8d08a9d39987f6d59"
+  },
+  {
+   "path": "Models/GLB format/wall-detail-cross.glb",
+   "bytes": 8464,
+   "sha256": "7af8fba9e7022c500289bee84fcbe02a1fdad0c2afc0276155a82c1021d6456d"
+  },
+  {
+   "path": "Models/GLB format/wall-detail-diagonal.glb",
+   "bytes": 6672,
+   "sha256": "c568992d9f558b0f8778124c965770a7486d5ca7b371dc2fb3154cd6c0dfd528"
+  },
+  {
+   "path": "Models/GLB format/wall-detail-horizontal.glb",
+   "bytes": 6240,
+   "sha256": "ff7607024a93d3e7256dc4975afb038e9299a08bdfb40a544fcabe40c9be29e4"
+  },
+  {
+   "path": "Models/GLB format/wall-diagonal.glb",
+   "bytes": 5212,
+   "sha256": "b1be46b9aae995aa34101e6aa62987624fbf9b3d814a67b4cb48d57958e38290"
+  },
+  {
+   "path": "Models/GLB format/wall-door.glb",
+   "bytes": 29276,
+   "sha256": "79b2d40db110ca96a6e77d4261da665fdf8c68f4c20c2afef5bce1c28ad72857"
+  },
+  {
+   "path": "Models/GLB format/wall-doorway-base.glb",
+   "bytes": 8028,
+   "sha256": "4e2629d59e471e96c6661e29044cd32567191745671d00d75666328b2c7e1a05"
+  },
+  {
+   "path": "Models/GLB format/wall-doorway-round.glb",
+   "bytes": 13332,
+   "sha256": "773ccde0f2b39d7fa61e5093fc4f11b137732a5becbe278c9dae03917895fe98"
+  },
+  {
+   "path": "Models/GLB format/wall-doorway-square-wide-curved.glb",
+   "bytes": 14316,
+   "sha256": "d29b18fafb53b9280c7781b79514c5b3059a12c26586a78e0391eb055135b4a2"
+  },
+  {
+   "path": "Models/GLB format/wall-doorway-square-wide.glb",
+   "bytes": 5864,
+   "sha256": "74bd794d5b0b45902541da75555d60cc690359390d05f5cf364606347a0dd9ba"
+  },
+  {
+   "path": "Models/GLB format/wall-doorway-square.glb",
+   "bytes": 7844,
+   "sha256": "1ad6ca0f201c602d7ead56f395744ffd87ba8e5d6e16148d60d0c13e31cf85f3"
+  },
+  {
+   "path": "Models/GLB format/wall-half.glb",
+   "bytes": 4808,
+   "sha256": "b64b5d8a8d3aa472162e3c00197fc24253a791a6100b8b63590d42eb2fb62eb4"
+  },
+  {
+   "path": "Models/GLB format/wall-rounded.glb",
+   "bytes": 12616,
+   "sha256": "a09474e4d3992b5656e4999ceafa8c92500373b82c17f83216563c80dd6f6b54"
+  },
+  {
+   "path": "Models/GLB format/wall-side.glb",
+   "bytes": 3852,
+   "sha256": "0ac077f8aa296060f548614e82a7fbfe6a09b5f8bad3453c7c6bb27e7df95119"
+  },
+  {
+   "path": "Models/GLB format/wall-slope.glb",
+   "bytes": 4812,
+   "sha256": "a7a1ea684f57370a796009353fb469b3f8eb676be544b7980e1b1059ddb5d2af"
+  },
+  {
+   "path": "Models/GLB format/wall-window-glass.glb",
+   "bytes": 15708,
+   "sha256": "b0d666b1850d0b92734bdea736a062b4424fd909d13495f4a73719eb51bb41f4"
+  },
+  {
+   "path": "Models/GLB format/wall-window-round.glb",
+   "bytes": 22356,
+   "sha256": "ec911d8b3bd041ff46d5f5b21a04c2e1bcd006c51262866da94dc24a2c21e41c"
+  },
+  {
+   "path": "Models/GLB format/wall-window-shutters.glb",
+   "bytes": 23892,
+   "sha256": "58a641a03fc4a5a225663969cc257fcf4f2fc63c199b4aca16b612142ff9eed0"
+  },
+  {
+   "path": "Models/GLB format/wall-window-small.glb",
+   "bytes": 9376,
+   "sha256": "44516aac3d06ee8d2694cfd57d0c6e1e27ca2d0bc45b738ea1f0d1821da10110"
+  },
+  {
+   "path": "Models/GLB format/wall-window-stone.glb",
+   "bytes": 12484,
+   "sha256": "7ed37c9b795febc8b414d75ccdf9e8c04a94a791a9adbf6e548ed6ddbf0aba3c"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-arch-top-detail.glb",
+   "bytes": 16092,
+   "sha256": "6ad402b907878ba59bb148610eb50fa8439ac27b78eb3ede2e621f2d12235621"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-arch-top.glb",
+   "bytes": 12892,
+   "sha256": "595a0235499eb7adc79c4bb8ddd49cda81e170d70632e22bfa83756909eae345"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-arch.glb",
+   "bytes": 4856,
+   "sha256": "bdfa9cfc79b0e7fd272d726acd8f087e97acbd2db7ec36348c2736b7bb7c046a"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-block-half.glb",
+   "bytes": 8580,
+   "sha256": "8a31ac1fba82a195a02ef225f83e0bbe35208b604b4bd733142aa3c26810b490"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-block.glb",
+   "bytes": 8548,
+   "sha256": "c405053f4ac8ae0c85e9973613d205f0bc9dff0a5fe95a4910823384e131e824"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-broken.glb",
+   "bytes": 16344,
+   "sha256": "53b61a341f0d6bd82256955f8dc29c4c714fcee115a9e803b28938fcfe1ae597"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-corner-diagonal-half.glb",
+   "bytes": 4804,
+   "sha256": "712d57235e7d58e5b38b6766681834cb196c4efac5ffae5f0b5e5e270fdd91f6"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-corner-diagonal.glb",
+   "bytes": 6048,
+   "sha256": "43926de9d29254661bb5ee5cd939c3a32d495e763139c321d5c0a41fc362d801"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-corner-edge.glb",
+   "bytes": 5432,
+   "sha256": "f70b92efea5af19f4ac9c0c19af7727e8105f28a4c415313e8878fc4bde9d326"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-corner.glb",
+   "bytes": 6804,
+   "sha256": "f4c38de352c80c110874fabe7323577d985af191c25242887574238146dc7d82"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-curved.glb",
+   "bytes": 11444,
+   "sha256": "2b7a46fea0256cb09262242a32e4842ca78a33d4e9feb89aeed0e7da3b67327f"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-detail-cross.glb",
+   "bytes": 8480,
+   "sha256": "0335f9f55d541a2c044d11242103d5de70359ca5758e6734c8936ec27ab58043"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-detail-diagonal.glb",
+   "bytes": 6684,
+   "sha256": "3b1ef50674432944f3f9561e511c0867571393c58e3c73d475d383c5bfc469fc"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-detail-horizontal.glb",
+   "bytes": 6256,
+   "sha256": "ee27ac4f7b2a9dd944e1d3ee3e52d0018281033c768017afbc248b66e0d99764"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-diagonal.glb",
+   "bytes": 5228,
+   "sha256": "760c3c9b8a3330a47c895e653e811ebf8be530a08a694d93514a601632a6c79e"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-door.glb",
+   "bytes": 30744,
+   "sha256": "2aa4e982fcb6434be4e6051fcee7972799ff5350a3f36ca8bf71530b84608123"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-doorway-base.glb",
+   "bytes": 8044,
+   "sha256": "041c898ba4de75f1b1b163dd379b126d72abcd319ba5fa9b510521742543cb5e"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-doorway-round.glb",
+   "bytes": 15068,
+   "sha256": "5dcc990fa07242d74dc4382ed3f95a22f29777068c1c1795b22ef5d4448ac127"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-doorway-square-wide-curved.glb",
+   "bytes": 14332,
+   "sha256": "a246e8c19492085694a4874634b6027e12dfc8aea189872dee0b9085baf296b6"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-doorway-square-wide.glb",
+   "bytes": 5876,
+   "sha256": "572c223df38d8b1e206446983dd9e3c92c944e7719c655a65880690a78ae0b14"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-doorway-square.glb",
+   "bytes": 8664,
+   "sha256": "58b8f042cb1bafc282887d216340f406220b3407685f94e33c6a2f127dc68380"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-half.glb",
+   "bytes": 4824,
+   "sha256": "4b56875dcb488a0c17c01ebe8ce7337e891b3326860799b49f163f793cb882df"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-rounded.glb",
+   "bytes": 12632,
+   "sha256": "79fcfcfcf37716139ae76cc5fde7aea993a542751aa0df90a39cb569b2f319b8"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-side.glb",
+   "bytes": 3868,
+   "sha256": "2d0ae2509f596a929ae6ca24ff27ab96c0a2dbdd43847b02a2b8732106e9356c"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-slope.glb",
+   "bytes": 8544,
+   "sha256": "56bdc7b8755fab80c753c1f6a7c856be15442fd89d0e53a1588ac2baba2401b8"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-window-glass.glb",
+   "bytes": 11184,
+   "sha256": "e0bb383a908d473181ad89ad7c676a0632f7ecd0f23e5f912216391d3e62bb69"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-window-round.glb",
+   "bytes": 23636,
+   "sha256": "8bc2d9ce7246b1c9896ff2b285668f908755131faf2c2096b23b4a411f7e9aa9"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-window-shutters.glb",
+   "bytes": 10612,
+   "sha256": "c45a63690760cd5de3842ffbe222092e8cd483524679c4ba92fef4d1e52f7248"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-window-small.glb",
+   "bytes": 11808,
+   "sha256": "3c9118d167d8e75ee78f884b9edb90101f9c1928d4fcc2afaedcc349bf8c672b"
+  },
+  {
+   "path": "Models/GLB format/wall-wood-window-stone.glb",
+   "bytes": 16844,
+   "sha256": "d40eb3fe491c09e48fe17168d2445d60ca6d6b4ecc7c2f1caeafa22051000d98"
+  },
+  {
+   "path": "Models/GLB format/wall-wood.glb",
+   "bytes": 4808,
+   "sha256": "8699614fdbc99f565942709c0977c964e2c12f3b3c60098a6e2c397c973f08db"
+  },
+  {
+   "path": "Models/GLB format/wall.glb",
+   "bytes": 4792,
+   "sha256": "cab1dff37610e2a214237cc62ec0b1506e8fd76bb66c29f6c585b4b643b569c4"
+  },
+  {
+   "path": "Models/GLB format/watermill-wide.glb",
+   "bytes": 53872,
+   "sha256": "3644d4092799f5ff672a5b07ff124f68259c8c9bd45d37f9659eea4426534b7d"
+  },
+  {
+   "path": "Models/GLB format/watermill.glb",
+   "bytes": 53856,
+   "sha256": "177e76c12f43845303638d1375c323675c3937b053b8762042fe19d3d7d27c5d"
+  },
+  {
+   "path": "Models/GLB format/wheel.glb",
+   "bytes": 17184,
+   "sha256": "c049e479d0fa31d7cae7a3f4fe239172e7117789fdd10be4be5bddde6239d59f"
+  },
+  {
+   "path": "Models/GLB format/windmill.glb",
+   "bytes": 71160,
+   "sha256": "72562df164f5fd36670521462da8f4161cf2c4c1c889799443f0fb44532ad5db"
+  },
+  {
+   "path": "Models/GLB format/Textures/colormap.png",
+   "bytes": 11143,
+   "sha256": "4aac939dc33195e35caf8c382ee3cb170054da763577f22d3c22692ec6afccdf"
+  },
+  {
+   "path": "Models/OBJ format/balcony-wall-fence.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/balcony-wall-fence.obj",
+   "bytes": 7700,
+   "sha256": "97334efb2588a6f0ce39323f8225d6de0cd5eb772fb7c6e9d88a7eb24e470804"
+  },
+  {
+   "path": "Models/OBJ format/balcony-wall.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/balcony-wall.obj",
+   "bytes": 4709,
+   "sha256": "c2ca1ba3f1bbf097e23cb01c07d880152a7a624d3bddde67cc5c84f99a91afbb"
+  },
+  {
+   "path": "Models/OBJ format/banner-green.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/banner-green.obj",
+   "bytes": 8131,
+   "sha256": "7df5a047c99a2a0ee2f14134a314d8a0ddd782a2420e77954547d854bc610929"
+  },
+  {
+   "path": "Models/OBJ format/banner-red.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/banner-red.obj",
+   "bytes": 7979,
+   "sha256": "1991c196bf0cee651954d631b1745631c2ff940709dd3edca5a8346fd57c14f8"
+  },
+  {
+   "path": "Models/OBJ format/blade.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/blade.obj",
+   "bytes": 14443,
+   "sha256": "933c307fbdd57fbdfb38f0335c7cecb4671e84203ce4bf026850fb9440f63d7e"
+  },
+  {
+   "path": "Models/OBJ format/cart-high.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/cart-high.obj",
+   "bytes": 75264,
+   "sha256": "d1a44d6785bff9a0ae1cbce2d7019cda51eb7d0d16b46b5e9cdd9b8e938e9e2c"
+  },
+  {
+   "path": "Models/OBJ format/cart.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/cart.obj",
+   "bytes": 36183,
+   "sha256": "42d4e032447a0a3c77308a9c4409c6e167a016c20a54f1bd1b7b8b843f8459e6"
+  },
+  {
+   "path": "Models/OBJ format/chimney-base.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/chimney-base.obj",
+   "bytes": 5953,
+   "sha256": "8ee68d0a7be04b5671ad8bb24b1ff0c7fd7182fdcfc1fb20868b0ebd71d5d42e"
+  },
+  {
+   "path": "Models/OBJ format/chimney-top.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/chimney-top.obj",
+   "bytes": 5727,
+   "sha256": "58f13a15b23df2a5bf020a72883399b51f82c5fbf8db2623d538ae6752e1318d"
+  },
+  {
+   "path": "Models/OBJ format/chimney.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/chimney.obj",
+   "bytes": 2393,
+   "sha256": "a8c2a85c3c072b89bd7d5fb1581d51b4a5a2999f3f6d6c0b8398cd3c983c33bb"
+  },
+  {
+   "path": "Models/OBJ format/fence-broken.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/fence-broken.obj",
+   "bytes": 9092,
+   "sha256": "5c9d7e709165124080cb8f3407ea07eda1ee4106a881948138cb2acc163b43ec"
+  },
+  {
+   "path": "Models/OBJ format/fence-curved.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/fence-curved.obj",
+   "bytes": 22475,
+   "sha256": "7e35392de61bd0e5794372f858087e58d850171c8615b21fb61348c60b2a4745"
+  },
+  {
+   "path": "Models/OBJ format/fence-gate.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/fence-gate.obj",
+   "bytes": 33700,
+   "sha256": "b8a7d27923d21fd7098d7e568691e593fa731c9c57f129c30263ebbf8360458d"
+  },
+  {
+   "path": "Models/OBJ format/fence.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/fence.obj",
+   "bytes": 5300,
+   "sha256": "0d271ad2449eb0b8ea7ba12b9004059e685a7e51215619fa76c06afce729e4b0"
+  },
+  {
+   "path": "Models/OBJ format/fountain-center.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-center.obj",
+   "bytes": 615,
+   "sha256": "91d47fef6b9fc5cea19200013119ae65a209880c25d3a7a18d293d79245b03fb"
+  },
+  {
+   "path": "Models/OBJ format/fountain-corner-inner-square.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-corner-inner-square.obj",
+   "bytes": 3844,
+   "sha256": "e24a0746c59c554008148365eb361e83216dc5f70d2c241c386e1b17c29b7635"
+  },
+  {
+   "path": "Models/OBJ format/fountain-corner-inner.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-corner-inner.obj",
+   "bytes": 12163,
+   "sha256": "bae783086b4ab8c75b355f95445fa7dc3c5b3fd9f784b28ab812780f5db14890"
+  },
+  {
+   "path": "Models/OBJ format/fountain-corner.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-corner.obj",
+   "bytes": 4492,
+   "sha256": "6f86cccfd623b6dbe587806fe0f03513bc1e8ff7f84f45d8484e92d25bf49a75"
+  },
+  {
+   "path": "Models/OBJ format/fountain-curved.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-curved.obj",
+   "bytes": 21537,
+   "sha256": "697428f3fce8019b165c2634118c78377d2a4f3467070ffe818d4675f5779d5c"
+  },
+  {
+   "path": "Models/OBJ format/fountain-edge.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-edge.obj",
+   "bytes": 2764,
+   "sha256": "9a24f2e15eb83d2a23c2b1c968b67c362b5a5e35c4c2b42c8fb270d58a1d6484"
+  },
+  {
+   "path": "Models/OBJ format/fountain-round-detail.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-round-detail.obj",
+   "bytes": 145429,
+   "sha256": "53690b991c7c51d5bd17f72a8ed80e30ee68a35c423520fd3a1a12014d2e3b26"
+  },
+  {
+   "path": "Models/OBJ format/fountain-round.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-round.obj",
+   "bytes": 84889,
+   "sha256": "229985e865f3d5184e8175bdc6f43178e69eb14aedf98eb236189be88e8d2a14"
+  },
+  {
+   "path": "Models/OBJ format/fountain-square-detail.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-square-detail.obj",
+   "bytes": 24867,
+   "sha256": "337ebb2abc260f4658d34107b061dbca0bd7aefec17afde0108f4a304666e39d"
+  },
+  {
+   "path": "Models/OBJ format/fountain-square.mtl",
+   "bytes": 137,
+   "sha256": "dfb8d91b6e73e7057517d31492fb6c1bcfff48e79e0c452b2d307cbb4f1367d3"
+  },
+  {
+   "path": "Models/OBJ format/fountain-square.obj",
+   "bytes": 20022,
+   "sha256": "669e00a23e147be10ac3d5c260a76400aca995df2a6d71eabc44eeba6de20651"
+  },
+  {
+   "path": "Models/OBJ format/hedge-curved.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/hedge-curved.obj",
+   "bytes": 23578,
+   "sha256": "e2ef6e793b9bab265a69abcd362fef435472bc0db7f322b39e7ec2a8125ef300"
+  },
+  {
+   "path": "Models/OBJ format/hedge-gate.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/hedge-gate.obj",
+   "bytes": 6112,
+   "sha256": "a843564b10732813947281b472f0a0d6fc980061a36b73a99f963061c571f1c7"
+  },
+  {
+   "path": "Models/OBJ format/hedge-large-curved.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/hedge-large-curved.obj",
+   "bytes": 22652,
+   "sha256": "44651ab94d63093cb594e4dd58e503d06c1b4e3dc150346a9a817c5dbbf46319"
+  },
+  {
+   "path": "Models/OBJ format/hedge-large-gate.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/hedge-large-gate.obj",
+   "bytes": 13975,
+   "sha256": "286c8c78d9ab1a763e8b48c438efc22bd62464960fb3ef3d0989222534998b5c"
+  },
+  {
+   "path": "Models/OBJ format/hedge-large.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/hedge-large.obj",
+   "bytes": 7042,
+   "sha256": "08b8fe305849831b160e0caaf619a3017ab9e23367e127e8a8e1563dcb5d0c3a"
+  },
+  {
+   "path": "Models/OBJ format/hedge.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/hedge.obj",
+   "bytes": 4239,
+   "sha256": "20c1aa7dc3b0ebd9fa0e7636f0278c3c81a4e669d06923bb7efae58c9f75d779"
+  },
+  {
+   "path": "Models/OBJ format/lantern.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/lantern.obj",
+   "bytes": 14264,
+   "sha256": "16c1e904fee1868757c2c80938fea161cc8904240f5f68dde988e17ddd9a033c"
+  },
+  {
+   "path": "Models/OBJ format/overhang.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/overhang.obj",
+   "bytes": 4563,
+   "sha256": "28e4b37074a48dff286b2fedbd9a5032d310c1bb80037d3aeca094f9c3552676"
+  },
+  {
+   "path": "Models/OBJ format/pillar-stone.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/pillar-stone.obj",
+   "bytes": 8510,
+   "sha256": "8a7b480514b917b581daeefb6d209340f8682d777b69d11bd793cf70d033be86"
+  },
+  {
+   "path": "Models/OBJ format/pillar-wood.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/pillar-wood.obj",
+   "bytes": 3210,
+   "sha256": "adc5e4629aa60f48b713e5c4fdd044572fecac7a5c7f7ec32e792b4dec311ae1"
+  },
+  {
+   "path": "Models/OBJ format/planks-half.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/planks-half.obj",
+   "bytes": 6201,
+   "sha256": "1cc46ac490f1a04a5c36cee902cbcbac111a29d790ee905f285728bac9eb2de8"
+  },
+  {
+   "path": "Models/OBJ format/planks-opening.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/planks-opening.obj",
+   "bytes": 10008,
+   "sha256": "af711a08b5433b3e24ec62d65c7bb9f4e809c34049764741f73a79fc26ccf2c7"
+  },
+  {
+   "path": "Models/OBJ format/planks.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/planks.obj",
+   "bytes": 6552,
+   "sha256": "7ceced2900086e631950ec0f0e2898e6fb579cd768ebb33aafe4e86a6b009272"
+  },
+  {
+   "path": "Models/OBJ format/poles-horizontal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/poles-horizontal.obj",
+   "bytes": 2945,
+   "sha256": "3cc630af8f5fe1468aae8128639ffd97ea5b660d6f2e23b1f09f4263b2f978e2"
+  },
+  {
+   "path": "Models/OBJ format/poles.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/poles.obj",
+   "bytes": 1850,
+   "sha256": "a8bfb3c281240e1723a9e0f34c73f6da4ab8f899470c88ec70c52064b4278acf"
+  },
+  {
+   "path": "Models/OBJ format/road-bend.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road-bend.obj",
+   "bytes": 22869,
+   "sha256": "ec83c0dbb78a31aa9abfe1f399d5822e98743ca482a6d97a7135b0b87896ba82"
+  },
+  {
+   "path": "Models/OBJ format/road-corner-inner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road-corner-inner.obj",
+   "bytes": 11747,
+   "sha256": "56cf693654c9af119813edd39472289ccb60cabd537314e9a0421bf2eefb8f9f"
+  },
+  {
+   "path": "Models/OBJ format/road-corner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road-corner.obj",
+   "bytes": 12522,
+   "sha256": "e54fa27422c5cfccb082ef519d11821a1d7fb61504f91f5ed9182d65820e18eb"
+  },
+  {
+   "path": "Models/OBJ format/road-curb-end.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road-curb-end.obj",
+   "bytes": 2716,
+   "sha256": "8ffc148dabb036f9fd400ce0f39da60f7114ffeb37fcfa4921ef3118592e01f5"
+  },
+  {
+   "path": "Models/OBJ format/road-curb.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road-curb.obj",
+   "bytes": 899,
+   "sha256": "3a5dfb09c4c0a0a869f37186590f3c2a52722ea4432ec71d13e7cae71225a94b"
+  },
+  {
+   "path": "Models/OBJ format/road-edge-slope.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road-edge-slope.obj",
+   "bytes": 2650,
+   "sha256": "e5c0281266355a99c18cf9ede1c39c2ae1b754e6fdda896b5a280c412970dad7"
+  },
+  {
+   "path": "Models/OBJ format/road-edge.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road-edge.obj",
+   "bytes": 2461,
+   "sha256": "81130ad2764ddc856e937dac554cea3a16f3bf5c6b349d582a83ae19dfb7bb59"
+  },
+  {
+   "path": "Models/OBJ format/road-slope.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road-slope.obj",
+   "bytes": 923,
+   "sha256": "14bc0505076f4f4ef3cd8adcbe5c646de7208b90b6fa57e9e6d1a7f9dff57191"
+  },
+  {
+   "path": "Models/OBJ format/road.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/road.obj",
+   "bytes": 888,
+   "sha256": "f482cc35d699a650092f1dc379019ea830c408e6475982ac9a765a9f723d41a2"
+  },
+  {
+   "path": "Models/OBJ format/rock-large.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/rock-large.obj",
+   "bytes": 19264,
+   "sha256": "080bbbc3365afde7235b6eb54357a3d7abffdcb14284e78cedd7ad1a82dcbe52"
+  },
+  {
+   "path": "Models/OBJ format/rock-small.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/rock-small.obj",
+   "bytes": 11553,
+   "sha256": "af951d82913c3d4076feb487bd4860b386a50c0f5006ad3fe2ac38c3074a34a5"
+  },
+  {
+   "path": "Models/OBJ format/rock-wide.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/rock-wide.obj",
+   "bytes": 14686,
+   "sha256": "5787a867872dd426cd7ace4f34b21dd14dce86ea2496f77fe96fc91d41ba34d1"
+  },
+  {
+   "path": "Models/OBJ format/roof-corner-inner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-corner-inner.obj",
+   "bytes": 2491,
+   "sha256": "db9e8ea41abdfbeb4026f187b975eb8b228103e993803fc1232abdf8a1b54b8b"
+  },
+  {
+   "path": "Models/OBJ format/roof-corner-round.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-corner-round.obj",
+   "bytes": 4265,
+   "sha256": "1ea35d396c6909ebfb146195507793025786d68c6bc2f09a4b7324f8a4ac5253"
+  },
+  {
+   "path": "Models/OBJ format/roof-corner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-corner.obj",
+   "bytes": 3085,
+   "sha256": "45958726ba4c6e7242dc3adf998ca89f2091bf15af3067500cc2143498ad5273"
+  },
+  {
+   "path": "Models/OBJ format/roof-flat.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-flat.obj",
+   "bytes": 1530,
+   "sha256": "2b4fd7b1a22dbc2e2a844cbcca748907243fb5fffbca991c5a5265718f09b90e"
+  },
+  {
+   "path": "Models/OBJ format/roof-gable-detail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-gable-detail.obj",
+   "bytes": 9495,
+   "sha256": "8d378474d6340a2d51a2a7deffe00bd50d96e21c6cf16cf777f8e6fe850a4a17"
+  },
+  {
+   "path": "Models/OBJ format/roof-gable-end.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-gable-end.obj",
+   "bytes": 4121,
+   "sha256": "039172dbecd5b57efd681e84aa2dd937e56e0daef8f8decd27db3f758d5aa9aa"
+  },
+  {
+   "path": "Models/OBJ format/roof-gable-top.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-gable-top.obj",
+   "bytes": 4337,
+   "sha256": "d34054f6feb60f56fb130eb634404083d6ae5c801110bf805eda7763dce3a066"
+  },
+  {
+   "path": "Models/OBJ format/roof-gable.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-gable.obj",
+   "bytes": 5304,
+   "sha256": "ddebb8c724d6423ed9c852d5174c1887d9c197012b95d246b892d3933aa571f8"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-corner-round.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-corner-round.obj",
+   "bytes": 4799,
+   "sha256": "cdeb8701a2b169461c95057b6c75f4f75e67ed72c08ce0408295c0c959a45da0"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-corner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-corner.obj",
+   "bytes": 3217,
+   "sha256": "d79a8b8158c86f7983cc2d9533430f75581415ea045781cb571372078ab7fb11"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-cornerinner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-cornerinner.obj",
+   "bytes": 2329,
+   "sha256": "0786296cf97f40e3dbf8c61a4da99df387b7ba2585261027bc266fd428870751"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-flat.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-flat.obj",
+   "bytes": 1553,
+   "sha256": "21a6866f4438eb1d5e6430d8c4f97e1c2ab4f4c93d095923f8a8d8cd1af52a6c"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-gable-detail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-gable-detail.obj",
+   "bytes": 10426,
+   "sha256": "f1156376df431e28eba41fe1dd7e97dd6da2b66595728104f5c49e6aee4a8992"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-gable-end.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-gable-end.obj",
+   "bytes": 4248,
+   "sha256": "0fce97c10d8ba5ad425aebd5fcbf8d9de483589792c84b1ec3532010df4f3d1a"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-gable-top.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-gable-top.obj",
+   "bytes": 4235,
+   "sha256": "6d67e2c22884caf34c2a9daaa8c69fe19c98d86ea3b44a08944cebadfab7316a"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-gable.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-gable.obj",
+   "bytes": 5461,
+   "sha256": "15f0efb691db5f0da903d1e484f88e335f9d6a7ae36cdf1fca25fa6dc96f3902"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-left.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-left.obj",
+   "bytes": 6498,
+   "sha256": "93445c5728ded2cf73c365fa53dbf73e81c2d61663718e0ac6a21309b4ce17b8"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-point.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-point.obj",
+   "bytes": 3967,
+   "sha256": "224c1984e01779eab153ff678d09c26341c198ecb3386504618648914066d649"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-right.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-right.obj",
+   "bytes": 6434,
+   "sha256": "136c88e3d4763939a768ebba0b880329a3d0395ed38cc67f86a99b806e6d4a69"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-window.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high-window.obj",
+   "bytes": 20482,
+   "sha256": "495f5cdbb779cf0886a34635be784aabc4bc2d652d493dd0138b5e0a862593a6"
+  },
+  {
+   "path": "Models/OBJ format/roof-high.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-high.obj",
+   "bytes": 4567,
+   "sha256": "effb40ba87b0827dbd212c990f9b1ac6b523398598f21d5af98596538afd59fc"
+  },
+  {
+   "path": "Models/OBJ format/roof-left.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-left.obj",
+   "bytes": 6455,
+   "sha256": "02aacb10bd19f9fb0e53c7ec17b04a2c4b9be6778ec858b387b351a872166b61"
+  },
+  {
+   "path": "Models/OBJ format/roof-point.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-point.obj",
+   "bytes": 3964,
+   "sha256": "85e9b0281a054e9cd3a2a69c2377d78307785d04702041bb29d05185ce4a05d0"
+  },
+  {
+   "path": "Models/OBJ format/roof-right.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-right.obj",
+   "bytes": 6478,
+   "sha256": "5a5f12dfd660db590f34915993738dec5cba859428ddb391a3d07754f4bd43fc"
+  },
+  {
+   "path": "Models/OBJ format/roof-window.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof-window.obj",
+   "bytes": 14021,
+   "sha256": "5114b8a5141b2ef48fce5531694ef4d67f01a979f70281f81e2e10abd2c754c4"
+  },
+  {
+   "path": "Models/OBJ format/roof.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/roof.obj",
+   "bytes": 4721,
+   "sha256": "89ea10919d63f830c8670994799eb9c32afeab515a04792c6423c05b7b4b9005"
+  },
+  {
+   "path": "Models/OBJ format/stairs-full-corner-inner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-full-corner-inner.obj",
+   "bytes": 5565,
+   "sha256": "f9a9b2e0113a7c0a4857b7cf2b3ef0666269348f5df480a205771d139cdd2825"
+  },
+  {
+   "path": "Models/OBJ format/stairs-full-corner-outer.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-full-corner-outer.obj",
+   "bytes": 6561,
+   "sha256": "a9d428393d0d55fd8177d0f7aa0eed9d4d8c33f5201815cebc1209e145536172"
+  },
+  {
+   "path": "Models/OBJ format/stairs-full.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-full.obj",
+   "bytes": 4481,
+   "sha256": "46b9e0690544a6f75a14ed0de51d0284a7bcfa17cec7087533a0ec6d52516d81"
+  },
+  {
+   "path": "Models/OBJ format/stairs-stone-corner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-stone-corner.obj",
+   "bytes": 9955,
+   "sha256": "0813da5e713dfc32dc2df773acf2917589a4a7381dc6c092e64fe09dbb688946"
+  },
+  {
+   "path": "Models/OBJ format/stairs-stone-handrail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-stone-handrail.obj",
+   "bytes": 19787,
+   "sha256": "235f405e7984d146ceee9c233211d5cd05fb9d4284a1d9c15db0be299bae6ef8"
+  },
+  {
+   "path": "Models/OBJ format/stairs-stone-round.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-stone-round.obj",
+   "bytes": 13597,
+   "sha256": "e50fd4ad8ae95bee8c48f258d4989a0a8456e3c0f46a705f5bc00dd8b331fae6"
+  },
+  {
+   "path": "Models/OBJ format/stairs-stone.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-stone.obj",
+   "bytes": 9327,
+   "sha256": "6cb1aa1f082957477a391ebcd39472855cf86be93899f424abfcc7c8f2703df7"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wide-stone-handrail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wide-stone-handrail.obj",
+   "bytes": 19730,
+   "sha256": "6eb930715d62e1fe1497003e1d335162ce1cf254200732aef08746046f7afb21"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wide-stone.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wide-stone.obj",
+   "bytes": 9272,
+   "sha256": "0a5d6660ad25dda854ae6e52c9d49df11027f7c3941d4d45af35bd14ee55b7b6"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wide-wood-handrail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wide-wood-handrail.obj",
+   "bytes": 40779,
+   "sha256": "b51109646c9cf493e9a19e011d1cf6434f32669789bd13581a04fc2d0ad922cd"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wide-wood.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wide-wood.obj",
+   "bytes": 30116,
+   "sha256": "2087f01c27b4a2c3ce9ddbb6abe1883713739d613e0d70d8397a5596834d181a"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wood-handrail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wood-handrail.obj",
+   "bytes": 41478,
+   "sha256": "0f9ee8fde98c8e42e4af009cf5bf623b252940ba83fa1ffaf101b7533e649edd"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wood.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stairs-wood.obj",
+   "bytes": 30815,
+   "sha256": "9579e2cb69f72838ff585cbe0f56405c0eec0c6a77f8c80a21b5ec0df92283cf"
+  },
+  {
+   "path": "Models/OBJ format/stall-bench.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stall-bench.obj",
+   "bytes": 11741,
+   "sha256": "3cdc4d1a518e7e748ea87a5642582f6429e098cc572592dd2a94b6bfb55f0952"
+  },
+  {
+   "path": "Models/OBJ format/stall-green.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stall-green.obj",
+   "bytes": 26205,
+   "sha256": "bb1a866f0cc8713bb59007706418af09134ab966cafdf50de9a74667c4464a00"
+  },
+  {
+   "path": "Models/OBJ format/stall-red.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stall-red.obj",
+   "bytes": 22276,
+   "sha256": "eea00988cc374085a1e940d4619f5ad96902155530b3806d7b47c3dd403b6c2f"
+  },
+  {
+   "path": "Models/OBJ format/stall-stool.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stall-stool.obj",
+   "bytes": 11773,
+   "sha256": "4b984208f15717b8c101d1c50f603593e54a2bf9b0835d7f03193acd10797945"
+  },
+  {
+   "path": "Models/OBJ format/stall.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/stall.obj",
+   "bytes": 8178,
+   "sha256": "66158b90729e9ede3134dd64d1b456988086a3c6ab91650b95db4b6226c8d0f1"
+  },
+  {
+   "path": "Models/OBJ format/tree-crooked.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/tree-crooked.obj",
+   "bytes": 20118,
+   "sha256": "988b7d099345e6aec8db7f2524d27c70b3cd18d9ec2060d1b57272b8c48fcc48"
+  },
+  {
+   "path": "Models/OBJ format/tree-high-crooked.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/tree-high-crooked.obj",
+   "bytes": 23293,
+   "sha256": "dc7dc881725de0453f1ca87665cc1ccb39009dbb3b8d933296439e753111d3a3"
+  },
+  {
+   "path": "Models/OBJ format/tree-high-round.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/tree-high-round.obj",
+   "bytes": 11722,
+   "sha256": "95f2b33976c1ab9325997127a09b08b474f8b014ad48f23892a82e00a0b963f0"
+  },
+  {
+   "path": "Models/OBJ format/tree-high.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/tree-high.obj",
+   "bytes": 19594,
+   "sha256": "37025d472e025c8359ca09b198afbfe0e782596d418b417378521c0e4eaf637b"
+  },
+  {
+   "path": "Models/OBJ format/tree.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/tree.obj",
+   "bytes": 15698,
+   "sha256": "858aa4138245b4d487d93e57010ae4fab41ff3ff8aeeda1ce0850d443910656a"
+  },
+  {
+   "path": "Models/OBJ format/wall-arch-top-detail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-arch-top-detail.obj",
+   "bytes": 15506,
+   "sha256": "3b3490bd14d9393c436bd964a3d98aad2a8107cd9fcd4d3226f704e454d10e4e"
+  },
+  {
+   "path": "Models/OBJ format/wall-arch-top.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-arch-top.obj",
+   "bytes": 12412,
+   "sha256": "30ec4ec9d9cf1d4701c33267f61859fb4a3633dcfdb036ab56f685482aaba7b5"
+  },
+  {
+   "path": "Models/OBJ format/wall-arch.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-arch.obj",
+   "bytes": 2339,
+   "sha256": "f48918c65f59ef611f492329ca0d51ad32fab27fe2724f2162cccc955fc1a37c"
+  },
+  {
+   "path": "Models/OBJ format/wall-block-half.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-block-half.obj",
+   "bytes": 5815,
+   "sha256": "158df0f8d9451a70f42fa69b9552f82505c33d52450a2a7299fc94d5df3506f8"
+  },
+  {
+   "path": "Models/OBJ format/wall-block.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-block.obj",
+   "bytes": 5428,
+   "sha256": "1b584c0c348d8e7e79ee48bb5676a14d12b6ea769c9a0e7ac055b6138835eba0"
+  },
+  {
+   "path": "Models/OBJ format/wall-broken.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-broken.obj",
+   "bytes": 11969,
+   "sha256": "9915a02f8911b55ca8e2954716f9d703c32e466cb7d12bb3ddb1864d69429ea0"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner-detail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner-detail.obj",
+   "bytes": 11148,
+   "sha256": "0f61fa4096970e5bd54c47367985a54d1b2d3843701a77187d6bcaf899b528ed"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner-diagonal-half.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner-diagonal-half.obj",
+   "bytes": 2448,
+   "sha256": "3a3db9405f849bb79b2c414c066c7038b3dc1cf01b3f7e05e56083938bacf230"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner-diagonal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner-diagonal.obj",
+   "bytes": 3294,
+   "sha256": "3ed9976b3deb8861b1be9796d74395e34392c1e32c868f9d48db718d12ba2c41"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner-edge.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner-edge.obj",
+   "bytes": 2880,
+   "sha256": "f68b18641767fd72ccac602c678973ff6b6906a5beb70a71f5404baa8f68dfbb"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-corner.obj",
+   "bytes": 3633,
+   "sha256": "f70957ce799aa443bbac6b4ba1717fa0ce526803e166da0e1d8ecc5f8ff8d4e0"
+  },
+  {
+   "path": "Models/OBJ format/wall-curved.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-curved.obj",
+   "bytes": 9029,
+   "sha256": "fb4d75d35a8a9132c4cd822af5d73f2836b97777bf2eb085b061babe4e1bf40a"
+  },
+  {
+   "path": "Models/OBJ format/wall-detail-cross.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-detail-cross.obj",
+   "bytes": 5731,
+   "sha256": "015c207a05ee54cd9f38b2fce19073eb8846642314ab1415c401989be94cbff3"
+  },
+  {
+   "path": "Models/OBJ format/wall-detail-diagonal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-detail-diagonal.obj",
+   "bytes": 4012,
+   "sha256": "4da8b48eab527f02cb872d76f0a83d75b11f7c1b7bdf26546ee62bf146cd24a2"
+  },
+  {
+   "path": "Models/OBJ format/wall-detail-horizontal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-detail-horizontal.obj",
+   "bytes": 3356,
+   "sha256": "9c44936418441bd1dcaf310bf83cf9ec88a6ea600337e6ddf62c9978f15a88a5"
+  },
+  {
+   "path": "Models/OBJ format/wall-diagonal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-diagonal.obj",
+   "bytes": 2737,
+   "sha256": "ed8cd8d481542dd3ebfe53b610b5ddd72a2bdf67102e6d6e590d8ecdbc9ffab4"
+  },
+  {
+   "path": "Models/OBJ format/wall-door.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-door.obj",
+   "bytes": 25176,
+   "sha256": "9c1bbb544062e39dbeaa10520e1b22b66312bbd452df26691a2b21274a526153"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-base.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-base.obj",
+   "bytes": 4407,
+   "sha256": "680752cb604560ccae7eb44ce072de2ea790f22670f40db9958c86e6eb911130"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-round.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-round.obj",
+   "bytes": 13276,
+   "sha256": "01b07ef410be569214569fbab6db37e796d48d123365de67b623d474eee744d0"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-square-wide-curved.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-square-wide-curved.obj",
+   "bytes": 13928,
+   "sha256": "b4df968bd36c1ba3d414902a4748820a8f2cee2bd900a516264b9d92a9f4e13c"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-square-wide.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-square-wide.obj",
+   "bytes": 3241,
+   "sha256": "f2f41aa121d73b3a4b09d3f456f244269baad419b674d3d321b297cf1b175bdd"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-square.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-doorway-square.obj",
+   "bytes": 4632,
+   "sha256": "afd0184c3bcef458e80eb6813249eb7a10b5b1f435a88ed2894e0d9c82298bbc"
+  },
+  {
+   "path": "Models/OBJ format/wall-half.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-half.obj",
+   "bytes": 2243,
+   "sha256": "88852644aa37d077fa3aeb76479ecfe57d7b984de32389d6bea14ec6b4baa434"
+  },
+  {
+   "path": "Models/OBJ format/wall-rounded.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-rounded.obj",
+   "bytes": 9682,
+   "sha256": "8cc6a5fe5a4f14c74f6765cc2ab36f4514714b13025ee41c2e5ad9f307363dae"
+  },
+  {
+   "path": "Models/OBJ format/wall-side.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-side.obj",
+   "bytes": 1627,
+   "sha256": "ff84b09248ffa00c0e62d2e03602dd9bebd14e306dd4e9a1b770956891866b8c"
+  },
+  {
+   "path": "Models/OBJ format/wall-slope.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-slope.obj",
+   "bytes": 2278,
+   "sha256": "d4c90ed54136cc08655026ca5fe6a7bd686c9abd4481621adbd300fb5096c811"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-glass.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-glass.obj",
+   "bytes": 12128,
+   "sha256": "9b013811ea334ca9b04d3922c070baaaf954e027725ad78210a4be903be3dc0b"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-round.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-round.obj",
+   "bytes": 20365,
+   "sha256": "12c854665493af62c3d9191cbaf3b5a241561a6eaaa545cd3fd6aaa46900e47a"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-shutters.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-shutters.obj",
+   "bytes": 22507,
+   "sha256": "1a772f3ad28c6caa4f37bac11b45d77ffa36d25e41f80655cd59c995215d02df"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-small.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-small.obj",
+   "bytes": 6637,
+   "sha256": "cda80318ed222f4dc67b109433ccd659c94485bb9ca14f30724845dde8174604"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-stone.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-window-stone.obj",
+   "bytes": 9325,
+   "sha256": "f5c1012c64e0ff418892b6fff78352a58072d2624b6ff4c6f2c5e383aa518fff"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-arch-top-detail.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-arch-top-detail.obj",
+   "bytes": 15523,
+   "sha256": "5d6a4b80e74c1dbb6ab9b0c0c2ef5a2dab6edb40e6c7c713d25f2743a4f70b8c"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-arch-top.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-arch-top.obj",
+   "bytes": 12428,
+   "sha256": "0f95aa0980c0e53ee841fa4ad1fb1fa0e3d17f3b3f24f4e0a19fc93cb2aea2de"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-arch.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-arch.obj",
+   "bytes": 2354,
+   "sha256": "d0a8a5748249b58aa7e9af5fd04702754ad839630e87823e3e0145b9de75e313"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-block-half.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-block-half.obj",
+   "bytes": 5830,
+   "sha256": "925aef98125ae6512488657f5976f43e8abb4104f3233f621848b45e8237d479"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-block.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-block.obj",
+   "bytes": 5443,
+   "sha256": "46390357e0a334c2e4c8a053a5fbccfbf89b8b6c67ac4e14f45d1cd41ff5cc18"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-broken.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-broken.obj",
+   "bytes": 12203,
+   "sha256": "1b32cf778279f94367db3511114a63c0b66a1eba41e3562eef538901b5ad5b24"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-corner-diagonal-half.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-corner-diagonal-half.obj",
+   "bytes": 2463,
+   "sha256": "d8043c178b0702ab4103bac9c8a7f1c323d686e05cafec0c25f2a31a293535bc"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-corner-diagonal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-corner-diagonal.obj",
+   "bytes": 3309,
+   "sha256": "7e5a25e616aa815061baa3a3dd8b6fe2d5e3b3ad620d97c5556c649dad237654"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-corner-edge.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-corner-edge.obj",
+   "bytes": 2895,
+   "sha256": "79ca6d5e3bd3d98060cbac40a3503a8474cd30fe2c8d90592b6bcea0a2bf415c"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-corner.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-corner.obj",
+   "bytes": 3648,
+   "sha256": "ae4175d7dd903cb5da5828e22d741a0f6f7451926d3610b2582d71024c6db14d"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-curved.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-curved.obj",
+   "bytes": 9044,
+   "sha256": "b0a920b841ac01cee69458b4cff6a534cb6d8740341ad2c6f6b702373ca91236"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-detail-cross.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-detail-cross.obj",
+   "bytes": 5746,
+   "sha256": "d6699fd4a48bb835f3dd700f65d35f7420b331c083eaee0a570de1e10b0600dd"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-detail-diagonal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-detail-diagonal.obj",
+   "bytes": 4027,
+   "sha256": "a902a6c3d721d385e9ad452013bf5fdd17b2ce7cc64444e40ff83e052cf73b0b"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-detail-horizontal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-detail-horizontal.obj",
+   "bytes": 3371,
+   "sha256": "aa6c43d8b7144b0c378bcfee3f0add687ce4d9b8e94c7eaab09c4c64f8580e26"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-diagonal.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-diagonal.obj",
+   "bytes": 2752,
+   "sha256": "7554ebbd3a520aa4394fa698061065e1243a301fea70555af94245f395645827"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-door.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-door.obj",
+   "bytes": 25109,
+   "sha256": "1271c6e653fcd358a473a88087c84c7db4639b5c84e890411a2d3bfee1073696"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-base.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-base.obj",
+   "bytes": 4422,
+   "sha256": "1ca1577910e125e2538df2b049e4c1b400ff1c18aa1f9602c4040d673d8356f8"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-round.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-round.obj",
+   "bytes": 13635,
+   "sha256": "54048a6f8c52cf5c6fe8d4416cbc98a47f1988a2d517a1e3f2863669fee96c2c"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-square-wide-curved.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-square-wide-curved.obj",
+   "bytes": 13945,
+   "sha256": "036a20d3eede4e0cec27d9f6b0e5858f3b957161b406ff1eda78b3082252959e"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-square-wide.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-square-wide.obj",
+   "bytes": 3256,
+   "sha256": "c2c0ac1b75b373fdda8658538a4cccbf69e770ab3d88e41e1df2a818441aa250"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-square.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-doorway-square.obj",
+   "bytes": 5569,
+   "sha256": "504568d7b5812e788e0c84b3c3832d7d2e55aee904ce762b6c5443ff142e65b8"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-half.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-half.obj",
+   "bytes": 2258,
+   "sha256": "6ae54edea4c0a3769eba52ecc09c18cb71e56d27560a70514837650737679ec9"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-rounded.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-rounded.obj",
+   "bytes": 9697,
+   "sha256": "5ba79ce51b82a170adea9c46c0f037a159d96ecbd0abc1227fe0ea3efd6ad186"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-side.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-side.obj",
+   "bytes": 1642,
+   "sha256": "04d94c2326e7024989df98d44715b7a057e685706d6068e3025fbb6c43fdf507"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-slope.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-slope.obj",
+   "bytes": 6655,
+   "sha256": "fafbfd6a5744d7be379ad0e9289e4eebbcdd4b8b454f48b761334aa34a448c96"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-glass.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-glass.obj",
+   "bytes": 8046,
+   "sha256": "46f397e441304fbc6db3e5d13d068c4d63096b964361fd685efd9d846e08b41e"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-round.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-round.obj",
+   "bytes": 21861,
+   "sha256": "d8075f06035bdab3d0756f7b0b3e4a3c53206f5841f5100d4017e06743a9e5f0"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-shutters.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-shutters.obj",
+   "bytes": 7809,
+   "sha256": "9f84a0e885fbd29974ea30d65e30878b13cc14e08f3b9de082eacfd5e38cc4f5"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-small.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-small.obj",
+   "bytes": 8681,
+   "sha256": "215c198b5d78798f147f137ca890f94cf93733e40e87ffb5afb21af9bbe59a3a"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-stone.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood-window-stone.obj",
+   "bytes": 13669,
+   "sha256": "a2d9a7e279c45440496c78189d08b52071e46eb33e2ef8107a5a2a6c636c78d3"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall-wood.obj",
+   "bytes": 2219,
+   "sha256": "1a94c9eaed75df954fff2a56db32cff17f6b8fdb7d531a7c7d008dde72e918b7"
+  },
+  {
+   "path": "Models/OBJ format/wall.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wall.obj",
+   "bytes": 2204,
+   "sha256": "cc8cf7693bd228b72ca956cded7354e9aed167df3acb479aeaf87ee4d1598751"
+  },
+  {
+   "path": "Models/OBJ format/watermill-wide.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/watermill-wide.obj",
+   "bytes": 53945,
+   "sha256": "8483a3b31f17b04a0456c2afcd039eb3b1696f42cacd06285fbf02ed217cce75"
+  },
+  {
+   "path": "Models/OBJ format/watermill.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/watermill.obj",
+   "bytes": 53930,
+   "sha256": "3561655eb1471ffacbacaf568c89a69225bed7a1944cd3e71b38b1e24cbd0e39"
+  },
+  {
+   "path": "Models/OBJ format/wheel.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/wheel.obj",
+   "bytes": 17455,
+   "sha256": "11d1b3bee06bb8ebf91b73ea216319df0520568bd08e80cc03621bb31cf15fd3"
+  },
+  {
+   "path": "Models/OBJ format/windmill.mtl",
+   "bytes": 98,
+   "sha256": "45a6736aa344a0c7e286b9c43c6a48f25b6a2f78d8c5949e430c3b4a93b4e060"
+  },
+  {
+   "path": "Models/OBJ format/windmill.obj",
+   "bytes": 64519,
+   "sha256": "2783db95e80e8e6137602b7729dfad9ed01c91e80d58a15a6e391e63510bffd2"
+  },
+  {
+   "path": "Models/OBJ format/Textures/colormap.png",
+   "bytes": 11143,
+   "sha256": "4aac939dc33195e35caf8c382ee3cb170054da763577f22d3c22692ec6afccdf"
+  },
+  {
+   "path": "Models/Textures/variation-a.png",
+   "bytes": 11243,
+   "sha256": "d644fc35249e78f4436101d9e59795e42ecf4628a887e3cea5d2237317d51aff"
+  },
+  {
+   "path": "Previews/balcony-wall-fence.png",
+   "bytes": 1869,
+   "sha256": "5947706de9648e5ccf30f1589704364eb56dbadeefc3b1a6d9235ac35976e5d8"
+  },
+  {
+   "path": "Previews/balcony-wall.png",
+   "bytes": 1492,
+   "sha256": "51969790e8df78a6ad627331e7fe329547b0f0bdbd5376061ffc19c985813af6"
+  },
+  {
+   "path": "Previews/banner-green.png",
+   "bytes": 1552,
+   "sha256": "bfd8d616946a24e1da39068bdbfaa229f5c854c6cfb61a731e6c4094a4d4e724"
+  },
+  {
+   "path": "Previews/banner-red.png",
+   "bytes": 1438,
+   "sha256": "71490fd230ca984b1c2cea6767e1330c40fdbbf3d8633374d1cf14d85e812015"
+  },
+  {
+   "path": "Previews/blade.png",
+   "bytes": 1219,
+   "sha256": "472a6069284f55a6fd00619269f091c6a49f7d612bbef8fe74a9b83e4b9b59f9"
+  },
+  {
+   "path": "Previews/cart-high.png",
+   "bytes": 1990,
+   "sha256": "606c997956ecfb45b53c9b234e6c5ae6ea3cd2888e2ebb3935882d25f1ad9555"
+  },
+  {
+   "path": "Previews/cart.png",
+   "bytes": 1859,
+   "sha256": "d05f0a7ea9c648ea1da95f3fc85de9ba47d933384d8cda4e99b0a85ed9f36d44"
+  },
+  {
+   "path": "Previews/chimney-base.png",
+   "bytes": 1575,
+   "sha256": "ae3dd9fed5365cc32d035bce2e4c82936a68fba924255401486c3fb27f4d20a2"
+  },
+  {
+   "path": "Previews/chimney-top.png",
+   "bytes": 1626,
+   "sha256": "c537be202d3d2fe31390e7c07068d76200af4795c51b0b7f172cca64ea3bcf86"
+  },
+  {
+   "path": "Previews/chimney.png",
+   "bytes": 1396,
+   "sha256": "77f405b35c3280463e91d7880af5cfdacb8f0970279c315c0139e46023d4eda3"
+  },
+  {
+   "path": "Previews/fence-broken.png",
+   "bytes": 1671,
+   "sha256": "8261404e784302395c35a3adadb6062194ef27ab3a2b238d20df1467d1b2187d"
+  },
+  {
+   "path": "Previews/fence-curved.png",
+   "bytes": 1664,
+   "sha256": "d64c39988c42614be0885e139ecac9a0fbfda2c6e84d2b2d609f15715af88279"
+  },
+  {
+   "path": "Previews/fence-gate.png",
+   "bytes": 1936,
+   "sha256": "be4195e00cdcd838f312303985de273cb7f378449c0c73a9774c63cf3a8581ad"
+  },
+  {
+   "path": "Previews/fence.png",
+   "bytes": 1526,
+   "sha256": "9516c344a93d10085e69f21dad0904e75523b12fb558633862de4f55a65f597c"
+  },
+  {
+   "path": "Previews/fountain-center.png",
+   "bytes": 1214,
+   "sha256": "7d68cb3d1d7acd3ca78ffd2b033a72f3fb8eed856b9a975216de91516f48aa82"
+  },
+  {
+   "path": "Previews/fountain-corner-inner-square.png",
+   "bytes": 1566,
+   "sha256": "a7bb01a5f7c148a434f16797fef76a516d658da8d35ee877d484e0a329c3bb82"
+  },
+  {
+   "path": "Previews/fountain-corner-inner.png",
+   "bytes": 1474,
+   "sha256": "f88d12048777abcf4c65255016c99f05718186f1c9e50b3681c458a510bde419"
+  },
+  {
+   "path": "Previews/fountain-corner.png",
+   "bytes": 1741,
+   "sha256": "021b5259d1485cfa3a95960d161b2d1abeccfec3a5c3d90055b472a77029cc7a"
+  },
+  {
+   "path": "Previews/fountain-curved.png",
+   "bytes": 1696,
+   "sha256": "630172b79c86f10ea4c643789e3f3cd81b98f6b006a44880ecf68c6b1f2db733"
+  },
+  {
+   "path": "Previews/fountain-edge.png",
+   "bytes": 1683,
+   "sha256": "99ce1aac83e3c04178d94aa95c1bd38d5c032dc36483293413aca307f8c7eea2"
+  },
+  {
+   "path": "Previews/fountain-round-detail.png",
+   "bytes": 2045,
+   "sha256": "c41a59687f334faed538fa2075d85e31ed3f6fff0d0dcf08807ef9c32028013a"
+  },
+  {
+   "path": "Previews/fountain-round.png",
+   "bytes": 1950,
+   "sha256": "7fba73ea698b5ff160d7bc2b97b928aa2ce9a6933fa0fe8602a63327f35ea7fd"
+  },
+  {
+   "path": "Previews/fountain-square-detail.png",
+   "bytes": 1958,
+   "sha256": "482ce0b8d01bbdd682b3a43142a9944466ffd86f14e0805b426e28b8a5a60d72"
+  },
+  {
+   "path": "Previews/fountain-square.png",
+   "bytes": 1825,
+   "sha256": "1da99aeb5ad5cd2489cc00b330ea48326f7e9216d0f638451c4e374e0f622a9c"
+  },
+  {
+   "path": "Previews/hedge-curved.png",
+   "bytes": 1645,
+   "sha256": "429a1dd49a33ababde254f13f6285c8f7b4900b8f8161bedf367275b94ae2bd8"
+  },
+  {
+   "path": "Previews/hedge-gate.png",
+   "bytes": 1505,
+   "sha256": "375bb9a45b341506fb5ce8062dfa2ca42f835093a96f020e7bb90b338141fa74"
+  },
+  {
+   "path": "Previews/hedge-large-curved.png",
+   "bytes": 2078,
+   "sha256": "1f52dfdec4dcbc151dd3bb81e55292dc8fe7f34fcd303a605433a92dc385b1ad"
+  },
+  {
+   "path": "Previews/hedge-large-gate.png",
+   "bytes": 1803,
+   "sha256": "7d634da31558f6ee3800d25dfe4d31590b7317aa67afb5198920752dc2ab3899"
+  },
+  {
+   "path": "Previews/hedge-large.png",
+   "bytes": 1852,
+   "sha256": "c42917b70b1b2f3bbd4bc43d5351686ed1069728853d095e844633601385171e"
+  },
+  {
+   "path": "Previews/hedge.png",
+   "bytes": 1592,
+   "sha256": "3b7c9cd873c2da1493cddf53041b2b67ef0a18b3c2b8f88e91d63c3c18376684"
+  },
+  {
+   "path": "Previews/lantern.png",
+   "bytes": 1032,
+   "sha256": "665a64ca26accecd0c3f603eca7eb25114b6a3265d22020a6d09c322b505fa33"
+  },
+  {
+   "path": "Previews/overhang.png",
+   "bytes": 946,
+   "sha256": "2b7478b9a8a55add4b705f4bb033141f4d6451889bbe3107b64406b7c5948677"
+  },
+  {
+   "path": "Previews/pillar-stone.png",
+   "bytes": 1274,
+   "sha256": "51b44efbc6e345ffe96e4a66a3cf09105dd8cf9e584023ab49b3f4a24c8a4618"
+  },
+  {
+   "path": "Previews/pillar-wood.png",
+   "bytes": 1070,
+   "sha256": "7d3c29492d832628618800562c10013bc35c8f8e4ff5eb4dcdac66e637ef887b"
+  },
+  {
+   "path": "Previews/planks-half.png",
+   "bytes": 1207,
+   "sha256": "4b82f2b48fbd23a2247385a7d72fc19a1d78bf16d52e74e5a9668cad4aaf9d9a"
+  },
+  {
+   "path": "Previews/planks-opening.png",
+   "bytes": 1324,
+   "sha256": "233a2513f9d3b7c347171c016507a1956015b4f03da6543791ef0f10bdeadbf9"
+  },
+  {
+   "path": "Previews/planks.png",
+   "bytes": 1040,
+   "sha256": "647e3312f1b4ed3636a6cbd809713d2847a4a0fdaa29ed024881276ba8f3cc0c"
+  },
+  {
+   "path": "Previews/poles-horizontal.png",
+   "bytes": 1706,
+   "sha256": "0e8406312a3b6012ff7a4bc419dca700d52a5d4662aceea74fe3ea94a7267173"
+  },
+  {
+   "path": "Previews/poles.png",
+   "bytes": 1488,
+   "sha256": "394de3e81ed4c33ad1a86ec9f517c46bea2117f1a24dcadfcd5eeba7bb9a50a9"
+  },
+  {
+   "path": "Previews/road-bend.png",
+   "bytes": 1181,
+   "sha256": "22000454371994bf84e72c0d907de6b8e29049cebda0cd012777a0e690f28198"
+  },
+  {
+   "path": "Previews/road-corner-inner.png",
+   "bytes": 1131,
+   "sha256": "f28322c88ddc12715e0d1d844a22a8929f8658be4710f37a1e49fb8406808c9e"
+  },
+  {
+   "path": "Previews/road-corner.png",
+   "bytes": 1046,
+   "sha256": "8fffd4e7c927cbf74b63d07b9746a419c3823dc2e6f8be287080277644828e1c"
+  },
+  {
+   "path": "Previews/road-curb-end.png",
+   "bytes": 1053,
+   "sha256": "fe8f85537752b2b8ec0cfd1c75166ab4fcc6437e9ceb8984b5bc08f82f1367f2"
+  },
+  {
+   "path": "Previews/road-curb.png",
+   "bytes": 795,
+   "sha256": "f9322418dbafce33c50ab0929ae45efba4a4025cba5ce9bac172f096a6777035"
+  },
+  {
+   "path": "Previews/road-edge-slope.png",
+   "bytes": 1098,
+   "sha256": "693bde70aa2ceeb1968dbcd0cbd539cf4b5557b4033b5c92c94cc8eb1bbf40c1"
+  },
+  {
+   "path": "Previews/road-edge.png",
+   "bytes": 1032,
+   "sha256": "84af88150709659e66e18be4f0a80dcb9b74e46395d37846d323b66ca4df0fec"
+  },
+  {
+   "path": "Previews/road-slope.png",
+   "bytes": 813,
+   "sha256": "d4011acf9f8216fdf782eac9329debc691fa432b5323ac13c1f31768cf183ef8"
+  },
+  {
+   "path": "Previews/road.png",
+   "bytes": 740,
+   "sha256": "f785eda48f4bd289dd72ed8970135543bf504f7ee71bbb6fb044b85ddf7e5b75"
+  },
+  {
+   "path": "Previews/rock-large.png",
+   "bytes": 1685,
+   "sha256": "055c854832c2190ea7a3fa13036ceeba7de6b766a6d34b979eaf8ca349825130"
+  },
+  {
+   "path": "Previews/rock-small.png",
+   "bytes": 1630,
+   "sha256": "7fab08d035e35d3bbaea30185743b56a9fa359bf121bf813cf7859314825e551"
+  },
+  {
+   "path": "Previews/rock-wide.png",
+   "bytes": 1823,
+   "sha256": "7a48e1879673d12e79999fbe93795e2838fd44f75dccce48eb502fdba90723ce"
+  },
+  {
+   "path": "Previews/roof-corner-inner.png",
+   "bytes": 1867,
+   "sha256": "11638b76be41c3d14d604a52873bf6f145fa82be00dd04bd7e6541abbfbbc870"
+  },
+  {
+   "path": "Previews/roof-corner-round.png",
+   "bytes": 2101,
+   "sha256": "50dfaa0dff9f4bf820f1303be8769155b2791ef36650d336e03445b49b2d8a91"
+  },
+  {
+   "path": "Previews/roof-corner.png",
+   "bytes": 1719,
+   "sha256": "0ae4bad14c15135596ad1189eaaef5a122d6e2eeabe7b67f800cce49d8482f66"
+  },
+  {
+   "path": "Previews/roof-flat.png",
+   "bytes": 1310,
+   "sha256": "5d5fd6f7721a7306d18a0e42564e039d2512e6d2f3d0c7881d4a112be912fb0f"
+  },
+  {
+   "path": "Previews/roof-gable-detail.png",
+   "bytes": 1713,
+   "sha256": "345659bc7d44d8635a31022806641fab8d143762f0b392adb0244b86b350d8b3"
+  },
+  {
+   "path": "Previews/roof-gable-end.png",
+   "bytes": 1801,
+   "sha256": "74ad16dca64bab3aec2ab3fcfd11584c1b8243ffbe4c9f37ef7e4f3db8a7eda4"
+  },
+  {
+   "path": "Previews/roof-gable-top.png",
+   "bytes": 1718,
+   "sha256": "cca3c0b00828057b47b7f73362991db8242ab42f169bb96bb13f7bc1522a707b"
+  },
+  {
+   "path": "Previews/roof-gable.png",
+   "bytes": 1662,
+   "sha256": "7c02ab1cfb53c03c2cd7bf6d87fdf95c57277a6447f01cf7e6ab3b0f4354268a"
+  },
+  {
+   "path": "Previews/roof-high-corner-round.png",
+   "bytes": 1735,
+   "sha256": "fabe2c8490a10114758795e5f59cf2dd44980423ab467f3a7321af7cd7a01ecf"
+  },
+  {
+   "path": "Previews/roof-high-corner.png",
+   "bytes": 1365,
+   "sha256": "518537f509577f8e0e180f243b22e4243ab6c8ff2ddc20fd7a516c25a09575e7"
+  },
+  {
+   "path": "Previews/roof-high-cornerinner.png",
+   "bytes": 1770,
+   "sha256": "ea58e794fc788b37f81af1940033a97e1adb25e3512bc35cbd187e4d4a3d36a0"
+  },
+  {
+   "path": "Previews/roof-high-flat.png",
+   "bytes": 1472,
+   "sha256": "494de2b292c861d7ecf9c7e78f0b38755e547298d9353dc0918ad47fb6d970f9"
+  },
+  {
+   "path": "Previews/roof-high-gable-detail.png",
+   "bytes": 1573,
+   "sha256": "8c753bec8d817bef393e059584aecc1456bad54947efc4f4b7372dab5bdddf88"
+  },
+  {
+   "path": "Previews/roof-high-gable-end.png",
+   "bytes": 1401,
+   "sha256": "a1537c36df71d3e67c3cf145960c136bfd166f831e08618c8ae812d808d359d0"
+  },
+  {
+   "path": "Previews/roof-high-gable-top.png",
+   "bytes": 1682,
+   "sha256": "75f0758e870ae043761b5e8a37b7fe22d452d60fa1ca1a20b730b0532bba73d5"
+  },
+  {
+   "path": "Previews/roof-high-gable.png",
+   "bytes": 1411,
+   "sha256": "85825b4e8329ad28df0094a070d7b56aec8c01bdc8db8c16e2999c14287d59aa"
+  },
+  {
+   "path": "Previews/roof-high-left.png",
+   "bytes": 1660,
+   "sha256": "e7b3125abbcd3efee2fa4787acfcacf08f92b7538de4124622cc090145cd562f"
+  },
+  {
+   "path": "Previews/roof-high-point.png",
+   "bytes": 1687,
+   "sha256": "f9ae41c71b3b382709f44f0b47fe0691fb35173893ca8ea27dd6d4c8d8de270d"
+  },
+  {
+   "path": "Previews/roof-high-right.png",
+   "bytes": 1550,
+   "sha256": "1fdb8ef8cd051b8ee5f98cb4c4c2ff0dba592d2d57df0fd8694846ff97ef9ac6"
+  },
+  {
+   "path": "Previews/roof-high-window.png",
+   "bytes": 1792,
+   "sha256": "8606067cbeff924a70d2bcb08addd4efd5e0be2d43d964e21333017b6aacf3e8"
+  },
+  {
+   "path": "Previews/roof-high.png",
+   "bytes": 1528,
+   "sha256": "630517b63e0ccf6fcd4ed1242fcb6fd327f67055273a9cf17438123d27b7f06c"
+  },
+  {
+   "path": "Previews/roof-left.png",
+   "bytes": 1794,
+   "sha256": "9a127edf09dfccd72a5c1660bf69000c752fabb3add2b5f2ae3e32a7d78df48d"
+  },
+  {
+   "path": "Previews/roof-point.png",
+   "bytes": 1872,
+   "sha256": "7ac703340902ae1a81fca7bc51ee72a347df8dc2cb99535a11c34739641b98aa"
+  },
+  {
+   "path": "Previews/roof-right.png",
+   "bytes": 1730,
+   "sha256": "c351df9d5378c5ec17dfce8af26a0043968aaa6b59c15e57d6f82b7ed7df6aac"
+  },
+  {
+   "path": "Previews/roof-window.png",
+   "bytes": 1890,
+   "sha256": "b713a967ca1603d7b5057d6a350b9cbc8b952782786038cb5f74d865981aed1f"
+  },
+  {
+   "path": "Previews/roof.png",
+   "bytes": 1750,
+   "sha256": "48bca2aeb46ba619d0e7a05a2d3ba1b74ebaa6248f5a306ece6f692d52402d1a"
+  },
+  {
+   "path": "Previews/stairs-full-corner-inner.png",
+   "bytes": 1675,
+   "sha256": "bf470179a3f139453ed5e1b95ec2d5ee248bf273e5788eb1ea3263d361362246"
+  },
+  {
+   "path": "Previews/stairs-full-corner-outer.png",
+   "bytes": 1750,
+   "sha256": "50049c465ffcadbb4d5d88a6b65c07963f9549f965e331220f610a109d1f609b"
+  },
+  {
+   "path": "Previews/stairs-full.png",
+   "bytes": 1734,
+   "sha256": "e39124fe7c9bc24765b130e00a8bf0c8263a3b2bc639f23770efffb540825518"
+  },
+  {
+   "path": "Previews/stairs-stone-corner.png",
+   "bytes": 1767,
+   "sha256": "7d81f9b3898645a33b11a295af43e559e306a0a4f363d91cb2024ed8d9f12069"
+  },
+  {
+   "path": "Previews/stairs-stone-handrail.png",
+   "bytes": 1492,
+   "sha256": "ff45fb2bf4339b25e6897145b17d2a46feea3a1726c818fdfff5c876784cc52e"
+  },
+  {
+   "path": "Previews/stairs-stone-round.png",
+   "bytes": 1521,
+   "sha256": "994ba9116df9e22160c5e8d636a272119078fcf4b518505f1786561ced5afa6c"
+  },
+  {
+   "path": "Previews/stairs-stone.png",
+   "bytes": 1503,
+   "sha256": "e7ce5479bad926a13890de8cd03deff7fc41a1f21ed16503d441b5a24a4c7db7"
+  },
+  {
+   "path": "Previews/stairs-wide-stone-handrail.png",
+   "bytes": 1571,
+   "sha256": "42b87ab34614cda6f4a65ddc3b9787738bf5cb1ea194c2b140041dd3016990c0"
+  },
+  {
+   "path": "Previews/stairs-wide-stone.png",
+   "bytes": 1683,
+   "sha256": "41dd080e1a5c2d47d4cb904d7f6de3813d80a1a8d2af6dc58eb0cd41450e148a"
+  },
+  {
+   "path": "Previews/stairs-wide-wood-handrail.png",
+   "bytes": 1764,
+   "sha256": "d5e0772cce23ec8733c19d2e0f24bb5920b1271aedb046cdb6a7cc63f6fa487c"
+  },
+  {
+   "path": "Previews/stairs-wide-wood.png",
+   "bytes": 1891,
+   "sha256": "b980d797ffde91c9fadf714025af3c2dd4bc7c67f084d2bc1e8640304f3dcf6f"
+  },
+  {
+   "path": "Previews/stairs-wood-handrail.png",
+   "bytes": 1554,
+   "sha256": "322c4e6bb469ee7309da953729ef924c329908765294d739b90f0ee285eb0664"
+  },
+  {
+   "path": "Previews/stairs-wood.png",
+   "bytes": 1606,
+   "sha256": "c50c4a9566597edd16dc4733abfa7da18a7454cd44bfc3b706f36f491bb600ef"
+  },
+  {
+   "path": "Previews/stall-bench.png",
+   "bytes": 1438,
+   "sha256": "e283a11b74516a80cd259742ae390caa921148657c3ebba7206b829853fca315"
+  },
+  {
+   "path": "Previews/stall-green.png",
+   "bytes": 1675,
+   "sha256": "49025cb0115033b7fc41d58336b3eda452d0c37c8c13f324027d685ce50c16e7"
+  },
+  {
+   "path": "Previews/stall-red.png",
+   "bytes": 1664,
+   "sha256": "127e8d452c476c5dc6390020b9e0ebbf1d26180200cc1df2c587bdb54c5f9cb6"
+  },
+  {
+   "path": "Previews/stall-stool.png",
+   "bytes": 1654,
+   "sha256": "61383f47abb61f30ab4c9ef00a21c28eb341de5e0620c36565a0c3a2424eb3a4"
+  },
+  {
+   "path": "Previews/stall.png",
+   "bytes": 1397,
+   "sha256": "60d208a6c353bb221a9634d4c69f08f4291b24bc2a6c647aa72d8b7747ca4e9b"
+  },
+  {
+   "path": "Previews/tree-crooked.png",
+   "bytes": 1365,
+   "sha256": "a5a9f15954c74e57a61e2f219febf0d0d04b5a352efbfbd20906febfc4228e60"
+  },
+  {
+   "path": "Previews/tree-high-crooked.png",
+   "bytes": 1333,
+   "sha256": "96f9253f048e07325a70a3b86456d97790701b2ddd6d7ab04635332ae02b7bfd"
+  },
+  {
+   "path": "Previews/tree-high-round.png",
+   "bytes": 1432,
+   "sha256": "86ef018eb1bff6a40472327f20a24d52bee58b54de12639d17729bfecd090ad2"
+  },
+  {
+   "path": "Previews/tree-high.png",
+   "bytes": 1333,
+   "sha256": "c4fbd3fe8583f1f609176ff4d58bacb6099ac6829e89ac15ec99d991128b9b22"
+  },
+  {
+   "path": "Previews/tree.png",
+   "bytes": 1361,
+   "sha256": "dc94ea1286c1da70bd69b87cca5245a33e8d5196e4fdaa5b988e8fdd3013d71a"
+  },
+  {
+   "path": "Previews/wall-arch-top-detail.png",
+   "bytes": 1665,
+   "sha256": "96a684989899aca020cd5d6117a76f90b08529b3ffa5a9ddd1bce5af08c2c140"
+  },
+  {
+   "path": "Previews/wall-arch-top.png",
+   "bytes": 1644,
+   "sha256": "47e15e168decc756f3f0bdb8ed345bcb819e7dfcca460b35aa206cd9051e097b"
+  },
+  {
+   "path": "Previews/wall-arch.png",
+   "bytes": 1478,
+   "sha256": "06dd1285f14d1b3a6d1a8e824b0617f41bba05bb94df8c82c738b7202347e305"
+  },
+  {
+   "path": "Previews/wall-block-half.png",
+   "bytes": 1679,
+   "sha256": "b23478f714d68b9dde37dd4a0bbf53d4ba1662e9477caefe0d97058314a2b10f"
+  },
+  {
+   "path": "Previews/wall-block.png",
+   "bytes": 1644,
+   "sha256": "58d19b3135ddf832689cf6764e54fdf9319bc7c1cedcf5a5e27ed17c1675aee4"
+  },
+  {
+   "path": "Previews/wall-broken.png",
+   "bytes": 1573,
+   "sha256": "93584d351c1e20916482511708c2788bd0eb0df5647dfcf041c01c0e1f107d03"
+  },
+  {
+   "path": "Previews/wall-corner-detail.png",
+   "bytes": 1244,
+   "sha256": "4a26f4e3e97406d10df00f14463640c976e6f92145374f32c4a342aa5d19c7dd"
+  },
+  {
+   "path": "Previews/wall-corner-diagonal-half.png",
+   "bytes": 1559,
+   "sha256": "fd7c21bbc0d385a93ad42f4768460c63686466151af0da64204c7c71cd8207b3"
+  },
+  {
+   "path": "Previews/wall-corner-diagonal.png",
+   "bytes": 1482,
+   "sha256": "232bbb5378d3a2e17ff086141d5ceed8ec03199ad27989bf7cb3785cbea57e81"
+  },
+  {
+   "path": "Previews/wall-corner-edge.png",
+   "bytes": 1256,
+   "sha256": "c41f6b448da1f87819016b9f6ee6235a74a2eb52f15c1d135825cc16cb041f65"
+  },
+  {
+   "path": "Previews/wall-corner.png",
+   "bytes": 1567,
+   "sha256": "2a4ca7c2feb38fa20c913a44bcc68bafb3cc5568580886f7ae318f79691b8649"
+  },
+  {
+   "path": "Previews/wall-curved.png",
+   "bytes": 1418,
+   "sha256": "0b2585397f9014dfacd3ffb2ed6f887eab13a82aa7198ebf21876a63d3759b41"
+  },
+  {
+   "path": "Previews/wall-detail-cross.png",
+   "bytes": 1863,
+   "sha256": "8508a526fc28c3c8537f975597f1f0edea25c920606a91212fe0244257934544"
+  },
+  {
+   "path": "Previews/wall-detail-diagonal.png",
+   "bytes": 1794,
+   "sha256": "af110cefb0bfb5846e601b15605c1846c61d30a71aec45c4b17dfd7a08ed7610"
+  },
+  {
+   "path": "Previews/wall-detail-horizontal.png",
+   "bytes": 1771,
+   "sha256": "3903fa101d3611bf5af03c9ea170e284cb5b5d041e1f4cd93d190b15ca59f034"
+  },
+  {
+   "path": "Previews/wall-diagonal.png",
+   "bytes": 1275,
+   "sha256": "569b2893d24818988966be1393f0852b79ee70cc8f710be35bdfbf72953b2f6f"
+  },
+  {
+   "path": "Previews/wall-door.png",
+   "bytes": 1942,
+   "sha256": "9206cfb42df367c5ab368e12860912ffb7d4de22b2d81dd8cdba2ffb43b7571d"
+  },
+  {
+   "path": "Previews/wall-doorway-base.png",
+   "bytes": 1733,
+   "sha256": "84f202d74b711f1eab9f2f3f2df63c8de09ebea7822a8a44a273b07451acd1fb"
+  },
+  {
+   "path": "Previews/wall-doorway-round.png",
+   "bytes": 1796,
+   "sha256": "bbf1f05be3baa421fa42871a50cf5450bfa4d66aaf0699f9f7bfbd2115761101"
+  },
+  {
+   "path": "Previews/wall-doorway-square-wide-curved.png",
+   "bytes": 1727,
+   "sha256": "bdf18f27efc4dc5e59a2e6ec1611dcf1b012393652394a6327d8523df5de2482"
+  },
+  {
+   "path": "Previews/wall-doorway-square-wide.png",
+   "bytes": 1737,
+   "sha256": "932ea889e24f2cd96a0592f97a91dc32485869b25cee288fedfc242a42ba89c5"
+  },
+  {
+   "path": "Previews/wall-doorway-square.png",
+   "bytes": 1786,
+   "sha256": "b932c2b34a40d48446ce29adeb614d0f2c59084291111f45f7186852afb6b4ae"
+  },
+  {
+   "path": "Previews/wall-half.png",
+   "bytes": 1767,
+   "sha256": "9c373f688529bbc531e806758eb4e298160abc983553e2652caa9c77b86c51aa"
+  },
+  {
+   "path": "Previews/wall-rounded.png",
+   "bytes": 1523,
+   "sha256": "dcb04a808df0dc8a6bf9378cc210682d251917f848f87b9c3d89a552243b62b6"
+  },
+  {
+   "path": "Previews/wall-side.png",
+   "bytes": 1235,
+   "sha256": "d567495ff5fa506163d4f16b2d5e077b01ada0daf5cd9c272b489be22e220dc4"
+  },
+  {
+   "path": "Previews/wall-slope.png",
+   "bytes": 1554,
+   "sha256": "bce1ad8f9a27df11fa00a68d285fe6dabb9b1bf701eea9ef69b9c1a71a242b6e"
+  },
+  {
+   "path": "Previews/wall-window-glass.png",
+   "bytes": 1902,
+   "sha256": "83a0b98b67042f8bc822dc59b696c6cb14c1d6bbe681cbed2b2f0ecb7dc9ad12"
+  },
+  {
+   "path": "Previews/wall-window-round.png",
+   "bytes": 1798,
+   "sha256": "8b980841e825e953b553d713f8a1c53d46fdc3aa0e0e11edc50ace736389bff2"
+  },
+  {
+   "path": "Previews/wall-window-shutters.png",
+   "bytes": 1911,
+   "sha256": "48a46ce1dce892a908dae613eeed2c4d22c6f90918320d8c9da5937048c3510e"
+  },
+  {
+   "path": "Previews/wall-window-small.png",
+   "bytes": 1782,
+   "sha256": "f76e1957fa881168bb08d9858ac742dc19c353c33f867fa689d2090fd9a10966"
+  },
+  {
+   "path": "Previews/wall-window-stone.png",
+   "bytes": 1790,
+   "sha256": "48be4254344adb663646d3069be85696e3013f4b3864a3ed4b33cf57b23f6e54"
+  },
+  {
+   "path": "Previews/wall-wood-arch-top-detail.png",
+   "bytes": 1638,
+   "sha256": "c67ce164ee2cbfda8e7c095a454ea22f93d05da0fd7428149e364fddc14567a8"
+  },
+  {
+   "path": "Previews/wall-wood-arch-top.png",
+   "bytes": 1568,
+   "sha256": "33201d9f7831cdbc6712202373d8e6b02f9dbc2fa72a37346f4b9c59d5d1acc4"
+  },
+  {
+   "path": "Previews/wall-wood-arch.png",
+   "bytes": 1309,
+   "sha256": "15209728932bc5beaf71f70e35a4b0c3290fc7d83ab83d2fd140a2c91ecaa535"
+  },
+  {
+   "path": "Previews/wall-wood-block-half.png",
+   "bytes": 1676,
+   "sha256": "4808d5e2b1e91049108492ef2b07aae7f2253879499ee24bd7edbacc1df331e5"
+  },
+  {
+   "path": "Previews/wall-wood-block.png",
+   "bytes": 1521,
+   "sha256": "213540049146a2b959060be62e2ec83a91539cf54f2882534f7520757eaa106f"
+  },
+  {
+   "path": "Previews/wall-wood-broken.png",
+   "bytes": 1367,
+   "sha256": "29f826e533eb9459ae6e18169b671314f553f73527a11844cf8ca86ad588c9e4"
+  },
+  {
+   "path": "Previews/wall-wood-corner-diagonal-half.png",
+   "bytes": 1514,
+   "sha256": "446dc7eb4f9356212074b6b53142d86852132a5ba22f9d6a5574f5a9cce4c64b"
+  },
+  {
+   "path": "Previews/wall-wood-corner-diagonal.png",
+   "bytes": 1444,
+   "sha256": "70d913c037d27e831cc67de472a3ddee8e64f54213789dc64806a4a449b329aa"
+  },
+  {
+   "path": "Previews/wall-wood-corner-edge.png",
+   "bytes": 1360,
+   "sha256": "b277ffb23b7999af68cd86c959dfe6d5a6a147832056e0b4730d65d3255a30b9"
+  },
+  {
+   "path": "Previews/wall-wood-corner.png",
+   "bytes": 1576,
+   "sha256": "0645f222109bdba79a9e7a5d91de91089ee8902462961fcb6cfcc091a9aa7778"
+  },
+  {
+   "path": "Previews/wall-wood-curved.png",
+   "bytes": 1378,
+   "sha256": "ed10cf8573129bc89abc2101c44c13581744da54b6a0e953cbf849bf2cde271c"
+  },
+  {
+   "path": "Previews/wall-wood-detail-cross.png",
+   "bytes": 1892,
+   "sha256": "a7d69f4ff98207de9c3abca61001c4781404517ea7d81b64e5e93c99dfd02ef9"
+  },
+  {
+   "path": "Previews/wall-wood-detail-diagonal.png",
+   "bytes": 1643,
+   "sha256": "c97e3e238803b88a842062f448e7c9cee7cb7e3518f35d956e6a79d99d2872bd"
+  },
+  {
+   "path": "Previews/wall-wood-detail-horizontal.png",
+   "bytes": 1555,
+   "sha256": "90d0a479c12452d6ea24114dc34ff183703708c07b80ee8c3972eeabd06d7584"
+  },
+  {
+   "path": "Previews/wall-wood-diagonal.png",
+   "bytes": 1248,
+   "sha256": "12f1d7b20861d3ad52ef62f7433ad1ec4f09e8866bd064886678ac4c6c79e948"
+  },
+  {
+   "path": "Previews/wall-wood-door.png",
+   "bytes": 1984,
+   "sha256": "e69f4cded3bd6ba72e8afc80516fbb85667eb3bb30a6f30e5e685778174c856a"
+  },
+  {
+   "path": "Previews/wall-wood-doorway-base.png",
+   "bytes": 1648,
+   "sha256": "d3883ee1811be00c6eb2344661bd0a37007374f29ede472254673893a7cfce92"
+  },
+  {
+   "path": "Previews/wall-wood-doorway-round.png",
+   "bytes": 1785,
+   "sha256": "0b650f093de460ab2c7e50a3467b02c4a90be4c3edf34b1a1677967ac5d5b120"
+  },
+  {
+   "path": "Previews/wall-wood-doorway-square-wide-curved.png",
+   "bytes": 1715,
+   "sha256": "99b1264b14c420733e47cb0009cca32a1cbc553b78958fb6dd0661ce73f75fea"
+  },
+  {
+   "path": "Previews/wall-wood-doorway-square-wide.png",
+   "bytes": 1729,
+   "sha256": "ce2223a86947c6a8c2435f00c41eb2651b8a19bc329940a66468cfcb15a2a5a6"
+  },
+  {
+   "path": "Previews/wall-wood-doorway-square.png",
+   "bytes": 1788,
+   "sha256": "05d55863e99a921f075683bc39bd05f077ef91be86f06a2cc7b28878651bdea5"
+  },
+  {
+   "path": "Previews/wall-wood-half.png",
+   "bytes": 1453,
+   "sha256": "2cbf2118ac8ac2ebb911cb7851734f0339a5dfef90ea2e754748f98a2b8ccc5f"
+  },
+  {
+   "path": "Previews/wall-wood-rounded.png",
+   "bytes": 1503,
+   "sha256": "17935fc75bd9708ab2b6a7a5f14a84c4c828075c1feebd100bdbb13902fd3ad7"
+  },
+  {
+   "path": "Previews/wall-wood-side.png",
+   "bytes": 1230,
+   "sha256": "351d0254b5bc61bc8bfa93e07fbc4ab0583aef1bcf1294fa8954a3f5d9d18f01"
+  },
+  {
+   "path": "Previews/wall-wood-slope.png",
+   "bytes": 1265,
+   "sha256": "10753dcd749735db30ee4543b9c1dfb25ba32b4e205dddafba74bf3e703fc91a"
+  },
+  {
+   "path": "Previews/wall-wood-window-glass.png",
+   "bytes": 1880,
+   "sha256": "212089dd5e554a1466bb069bf03cdcacb035750dbb0cad4e4429523ed86f9523"
+  },
+  {
+   "path": "Previews/wall-wood-window-round.png",
+   "bytes": 1803,
+   "sha256": "68e829c8c32300afda23484db87a6a1c927de07e2522c44bcf8fe2aec7644b1b"
+  },
+  {
+   "path": "Previews/wall-wood-window-shutters.png",
+   "bytes": 1781,
+   "sha256": "a44e9889fb8d2c879d24e0b73f5efd5c57ad61822764ca466611f1f9ccab2643"
+  },
+  {
+   "path": "Previews/wall-wood-window-small.png",
+   "bytes": 1830,
+   "sha256": "dd02571b0b61761fdf998d43027de8954fa03315648ea972313180b0231883f5"
+  },
+  {
+   "path": "Previews/wall-wood-window-stone.png",
+   "bytes": 1778,
+   "sha256": "b330bc84bb0e8cf9039023fa45a754d9729e97589ca45c90236faeda00bc19ed"
+  },
+  {
+   "path": "Previews/wall-wood.png",
+   "bytes": 1353,
+   "sha256": "624ee821eb33b3aa527092dd73bec57fe11950420a366bc4dff618805ad3e974"
+  },
+  {
+   "path": "Previews/wall.png",
+   "bytes": 1678,
+   "sha256": "42ab3e806458522fdb4046392c0067564d565df3f0ff065e31950c4893cc1754"
+  },
+  {
+   "path": "Previews/watermill-wide.png",
+   "bytes": 2268,
+   "sha256": "3af1503d87b5d0c264f4d240531d05bd13f1e4bf4409da32439d086bccb3a661"
+  },
+  {
+   "path": "Previews/watermill.png",
+   "bytes": 2196,
+   "sha256": "27c0c21d5696db84c49892273756adc32e254f4afeec757fd465f3da4ca695ca"
+  },
+  {
+   "path": "Previews/wheel.png",
+   "bytes": 2065,
+   "sha256": "5e68ba5d5855a08a598aacc481bae95d2bc650d6e62cb89af31eb9df2f7ce9f0"
+  },
+  {
+   "path": "Previews/windmill.png",
+   "bytes": 1606,
+   "sha256": "2581618da0f3942213966131122d5646803b45fee3de885b44b7f2d4281794af"
+  }
+ ]
+}
