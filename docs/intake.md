@@ -73,17 +73,31 @@ absence of a grant, whatever the download page implied.
 - If you cannot establish a licence, do not add the kit. Write it down in
   [exclusions.md](exclusions.md) instead, with the reason.
 
-## Sizes and Git LFS
+## Storage
 
-Heavy formats are tracked by Git LFS — see `.gitattributes`. That covers `.psd`,
-`.blend`, `.fbx`, `.wav`, `.glb`, `.exr` and similar source formats. Small web and
-raster files (`.png`, `.webp`, `.svg`) go into Git directly, because LFS quotas
-are per-gigabyte and a thousand 4 KB sprites do not need it.
+Binaries are committed **directly**, not through Git LFS. Two reasons: anyone
+browsing this library should not have to install git-lfs first, and the payload
+is kept inside the repository's size budget by choosing which kits go in rather
+than by pushing the bytes elsewhere.
 
-If a kit pushes the repository past roughly 1 GB, split it: keep the licence, the
-documentation and a manifest here, and host the payload as a release asset. The
-manifest is what makes that work — a reader can still see exactly what the kit
-contained.
+The budget is **about 800 MB** for the whole repository. GitHub starts warning at
+1 GB and the clone cost is paid by every visitor, so a kit only goes in if it
+earns its space:
+
+| Rule | Why |
+|---|---|
+| A kit under ~100 MB | fits comfortably; commit it whole |
+| A kit over ~200 MB | host the archive as a release asset, keep the documentation and manifest here |
+| A kit that ships the same models in FBX, OBJ and glTF | that is normal for these packs — keep all three, it is how the author shipped them |
+
+If a heavy kit is genuinely needed in the repository, compress the textures
+first (2K PNG to WebP typically cuts 60–70%) and record in `ASSET.md` that the
+files were converted, because a modified kit is no longer byte-identical to the
+original.
+
+When a kit's payload is hosted elsewhere, its `ASSET.md` says so under
+**Contents**, and the folder still holds `LICENSE` and `manifest.json` — so the
+licence and the file list survive even when the bytes do not.
 
 ## Multiple parts of one kit arriving separately
 
