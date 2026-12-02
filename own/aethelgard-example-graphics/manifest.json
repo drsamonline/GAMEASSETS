@@ -1,0 +1,362 @@
+{
+ "slug": "aethelgard-example-graphics",
+ "source_repo": "https://github.com/drsamonline/aethelgard-games",
+ "file_count": 59,
+ "total_bytes": 30585,
+ "files": [
+  {
+   "path": "sprites/class_archer.png",
+   "bytes": 554,
+   "sha256": "42dfa5175c7bbee8c487c3fa42f0b9b0e28c9fc1354af3578c18b505c8e72d07",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/class_archer.png"
+  },
+  {
+   "path": "sprites/class_berserker.png",
+   "bytes": 454,
+   "sha256": "b664d10b5bb3b5813e6d4636bbb6efc0294b7192552ac2673747ffb2ce2e97fa",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/class_berserker.png"
+  },
+  {
+   "path": "sprites/class_defender.png",
+   "bytes": 521,
+   "sha256": "3acc58c43dcb5760b39b87c7f1ea1479258453ee58c0e8c26fb4832f707d6fe3",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/class_defender.png"
+  },
+  {
+   "path": "sprites/class_duelist.png",
+   "bytes": 465,
+   "sha256": "547061dcaed04c850f2128fe8dd0cbe0efdfd63ada9717a5786ba75379aec84b",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/class_duelist.png"
+  },
+  {
+   "path": "sprites/class_mage.png",
+   "bytes": 505,
+   "sha256": "7e567f323559f211db2901fc8ada812a2288e303a59ce385122c178797113e9f",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/class_mage.png"
+  },
+  {
+   "path": "sprites/class_swordmaster.png",
+   "bytes": 471,
+   "sha256": "098b6de65130376f078f4a7162f60bc9eb2ee85e482d4feb39ee183d390a3287",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/class_swordmaster.png"
+  },
+  {
+   "path": "sprites/class_thief.png",
+   "bytes": 498,
+   "sha256": "86391ad075e39abc396d31b4b2d11ad1954b8ab531696dfb6513e8209cc8f247",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/class_thief.png"
+  },
+  {
+   "path": "sprites/class_warrior.png",
+   "bytes": 459,
+   "sha256": "0fe41f8cc17c39d559a1f4172dc5f64f1563b8536850c87d1841ebd194311736",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/class_warrior.png"
+  },
+  {
+   "path": "sprites/companion_bryn.png",
+   "bytes": 521,
+   "sha256": "3acc58c43dcb5760b39b87c7f1ea1479258453ee58c0e8c26fb4832f707d6fe3",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/companion_bryn.png"
+  },
+  {
+   "path": "sprites/companion_mordecai.png",
+   "bytes": 505,
+   "sha256": "7e567f323559f211db2901fc8ada812a2288e303a59ce385122c178797113e9f",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/companion_mordecai.png"
+  },
+  {
+   "path": "sprites/companion_pip.png",
+   "bytes": 504,
+   "sha256": "439796d0450872b81cf58218404e4e68a6ba4e0eb793f30b79e9cfd26363f2bc",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/companion_pip.png"
+  },
+  {
+   "path": "sprites/companion_sister_maeve.png",
+   "bytes": 507,
+   "sha256": "320e9f3a23e1612e326d11904d6c0cb7d27e37cd64dbc4e2d0a0fb3a04167f61",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/companion_sister_maeve.png"
+  },
+  {
+   "path": "sprites/companion_sylva.png",
+   "bytes": 554,
+   "sha256": "42dfa5175c7bbee8c487c3fa42f0b9b0e28c9fc1354af3578c18b505c8e72d07",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/companion_sylva.png"
+  },
+  {
+   "path": "sprites/enemy_assassin.png",
+   "bytes": 497,
+   "sha256": "88415d710308a58c177ed39ef59725f5a189c4384dda022408700505d488c67c",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_assassin.png"
+  },
+  {
+   "path": "sprites/enemy_bandit.png",
+   "bytes": 504,
+   "sha256": "bfefb1cfa56b53469225869fcd1c31202c4e45792a4e1908437a8a9498baefd0",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_bandit.png"
+  },
+  {
+   "path": "sprites/enemy_bat.png",
+   "bytes": 544,
+   "sha256": "8906bffde283e790b91d937a8379c598e0556f09b6970fc116f06536356878a3",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_bat.png"
+  },
+  {
+   "path": "sprites/enemy_boar.png",
+   "bytes": 543,
+   "sha256": "006b7741625e2c33211d9019d79aa29e4ad5d66efb1c8f2baf14cd073ff2b985",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_boar.png"
+  },
+  {
+   "path": "sprites/enemy_bog_horror.png",
+   "bytes": 546,
+   "sha256": "e56ef13f09033b56d77a3c8ead3d69c9fcd776db3f05cce32001fae5177f12ff",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_bog_horror.png"
+  },
+  {
+   "path": "sprites/enemy_coven.png",
+   "bytes": 549,
+   "sha256": "722b65773ef2f56713f089a3db13392061cd5402910fef6c27b5a28c0562fd1b",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_coven.png"
+  },
+  {
+   "path": "sprites/enemy_goblin.png",
+   "bytes": 539,
+   "sha256": "356c7b82cb8b5fedec9849b5a2a565089e94b36e45614c29007c7dc00fb45273",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_goblin.png"
+  },
+  {
+   "path": "sprites/enemy_golem.png",
+   "bytes": 533,
+   "sha256": "0533e9a1e1bd04561860dbc3032cdb24373b32d2769ed8c7c4dad8f1c9ef840b",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_golem.png"
+  },
+  {
+   "path": "sprites/enemy_harpy.png",
+   "bytes": 546,
+   "sha256": "8bef99198ccd4aa8e32681ddd337e39fca51e6fde8ffbf669b3b4e01e35f278c",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_harpy.png"
+  },
+  {
+   "path": "sprites/enemy_ogre.png",
+   "bytes": 542,
+   "sha256": "87d78f16603f3047c8069c8e65611c325a58b4433845e31b9bd5d2a5ff67cd95",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_ogre.png"
+  },
+  {
+   "path": "sprites/enemy_rat.png",
+   "bytes": 543,
+   "sha256": "8126588ef39d75888e18183d4be2cd231a5054e1cdf77680bdf4d6215d6438db",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_rat.png"
+  },
+  {
+   "path": "sprites/enemy_rogue_mage.png",
+   "bytes": 505,
+   "sha256": "7e567f323559f211db2901fc8ada812a2288e303a59ce385122c178797113e9f",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_rogue_mage.png"
+  },
+  {
+   "path": "sprites/enemy_spider.png",
+   "bytes": 542,
+   "sha256": "53f6b517483b434df058ada8876a7e3d1ff7bc79654bed56de61bb8e72d5362c",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_spider.png"
+  },
+  {
+   "path": "sprites/enemy_spider_queen.png",
+   "bytes": 546,
+   "sha256": "027472150c2ab457482995b5d47c343079a97a601f1ef30eb1dbadc80176a325",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_spider_queen.png"
+  },
+  {
+   "path": "sprites/enemy_warden.png",
+   "bytes": 550,
+   "sha256": "b2c1eb251279e584717580947f4440504fe7036682634eb7a523d6fe2dd62dcd",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_warden.png"
+  },
+  {
+   "path": "sprites/enemy_warlord.png",
+   "bytes": 548,
+   "sha256": "d4d81ce4c219672e9abb803f17c1abecc8cf45838db13e529b9423395bf9e9bd",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_warlord.png"
+  },
+  {
+   "path": "sprites/enemy_wolf.png",
+   "bytes": 544,
+   "sha256": "c1e72356112062532933b63146ca73e2e46a52fa58f4fda81df2263073e3a994",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_wolf.png"
+  },
+  {
+   "path": "sprites/enemy_wraith.png",
+   "bytes": 524,
+   "sha256": "f540bbcb85b403c360a06fc909b1d91b054d25a7b4104418fb16fa3d6f549821",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_wraith.png"
+  },
+  {
+   "path": "sprites/enemy_wyvern.png",
+   "bytes": 542,
+   "sha256": "bb8de4653df7bbb1e2c8df305239a77bcfd857eaf76a5d7829bfd72254589a35",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/enemy_wyvern.png"
+  },
+  {
+   "path": "sprites/item_antidote.png",
+   "bytes": 463,
+   "sha256": "caab73b26c311e4049769c051a9163d2a09db1a0aff309d76b48169b23674d01",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_antidote.png"
+  },
+  {
+   "path": "sprites/item_ether.png",
+   "bytes": 466,
+   "sha256": "c24153f396587cf8cbf11351a70856d5728e7f6942a032600d8a7bd43989bb4d",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_ether.png"
+  },
+  {
+   "path": "sprites/item_fish.png",
+   "bytes": 545,
+   "sha256": "ec8597956334e840f72e10b19e8b58c1f456ad1c27c807ca1e206d5e5300082c",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_fish.png"
+  },
+  {
+   "path": "sprites/item_food.png",
+   "bytes": 518,
+   "sha256": "609974006df1a5cfc0d038493400c5f61a8a49473ccdedfcff27137911ea0626",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_food.png"
+  },
+  {
+   "path": "sprites/item_herb.png",
+   "bytes": 505,
+   "sha256": "0f090fd1c16f06b74ecc958b1fa2abb7b8f157278a0832cce8de13be1c506b2a",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_herb.png"
+  },
+  {
+   "path": "sprites/item_iron.png",
+   "bytes": 545,
+   "sha256": "06990cb0ec8b7e4b24316c3b1278796eda590e5c0f6f2841f113df33b6afbc7c",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_iron.png"
+  },
+  {
+   "path": "sprites/item_leather.png",
+   "bytes": 526,
+   "sha256": "a549bceb9cb264264924cbbc2cc8673635b6e3a52923f31571872d40fefea0af",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_leather.png"
+  },
+  {
+   "path": "sprites/item_ore.png",
+   "bytes": 549,
+   "sha256": "52d093e02a60dcb48f9063b9c7b9bf47aa9c7383f9ca55a73889660f68110e85",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_ore.png"
+  },
+  {
+   "path": "sprites/item_potion.png",
+   "bytes": 469,
+   "sha256": "a0bc7532a617dc2ddd90af796b1ee627495ab66d0c374de9727609dde8348377",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_potion.png"
+  },
+  {
+   "path": "sprites/item_ruby.png",
+   "bytes": 538,
+   "sha256": "3788e2fd89cd9f36020c82c7f68e80f8cf78d0dbc3f0c0630bb80d8d7cb8224e",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_ruby.png"
+  },
+  {
+   "path": "sprites/item_wood.png",
+   "bytes": 521,
+   "sha256": "6405230de78757bad64fce2e855593b280f9990d23259b839257a03b95bc94af",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/item_wood.png"
+  },
+  {
+   "path": "sprites/loc_banditcamp.png",
+   "bytes": 423,
+   "sha256": "2665cd0fcb94ff3e4d4bc5f2d7e690e7bb2a3ec045a742c70feb9a350ca895b7",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/loc_banditcamp.png"
+  },
+  {
+   "path": "sprites/loc_cave.png",
+   "bytes": 516,
+   "sha256": "b6fcb66370bb75e1060521a6841aa2a367909c2164ab6675ad7592c61d3f1c83",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/loc_cave.png"
+  },
+  {
+   "path": "sprites/loc_depths.png",
+   "bytes": 520,
+   "sha256": "dc1dba9affa065b5c340816ada097da197049a2f60731820a82930321f4e3559",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/loc_depths.png"
+  },
+  {
+   "path": "sprites/loc_mire.png",
+   "bytes": 502,
+   "sha256": "b52cdfd76d7610bb5fe8b10ffc4a3a93abd698f8ec350d4d13a650768544c290",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/loc_mire.png"
+  },
+  {
+   "path": "sprites/loc_mountains.png",
+   "bytes": 541,
+   "sha256": "9056dc5a90ebfc0d3f4d27be0fdc77dadbd8797048d2b827b6bac84218e523eb",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/loc_mountains.png"
+  },
+  {
+   "path": "sprites/loc_oakhaven.png",
+   "bytes": 532,
+   "sha256": "6913b68d3f2fcf6a99ef856df8ed2745b8788a804d47b04678d5218f1865fd2b",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/loc_oakhaven.png"
+  },
+  {
+   "path": "sprites/loc_ruins.png",
+   "bytes": 422,
+   "sha256": "4b77181128a6c1c8d7b5ce153e7e9ccbaa72f9c91ac4904898768a9f44893362",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/loc_ruins.png"
+  },
+  {
+   "path": "sprites/loc_temple.png",
+   "bytes": 507,
+   "sha256": "5d280e48c9c9072379d8cdd5751fe27a7b6bf68a2eae4322f678fd6661666574",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/loc_temple.png"
+  },
+  {
+   "path": "sprites/race_beastkin.png",
+   "bytes": 546,
+   "sha256": "8bef99198ccd4aa8e32681ddd337e39fca51e6fde8ffbf669b3b4e01e35f278c",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/race_beastkin.png"
+  },
+  {
+   "path": "sprites/race_dwarf.png",
+   "bytes": 556,
+   "sha256": "f5d61f006fe1f034b1bd8096c46f8a118f2f19da8c331f4f591c9583081aad9d",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/race_dwarf.png"
+  },
+  {
+   "path": "sprites/race_elf.png",
+   "bytes": 554,
+   "sha256": "e10c4e28cb4714ae43dca1882fdc7c98850a96d9e8ddbd056f2ef50b45baba46",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/race_elf.png"
+  },
+  {
+   "path": "sprites/race_halfling.png",
+   "bytes": 505,
+   "sha256": "71b3eae5f7aeefe5ef45afcde668385548225982e81cbb082050be6ba080dd54",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/race_halfling.png"
+  },
+  {
+   "path": "sprites/race_human.png",
+   "bytes": 505,
+   "sha256": "966c9d1ca6471d4b2bcc639625e1faad201d8f3cc3b648222fd95dac608e1d21",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/race_human.png"
+  },
+  {
+   "path": "sprites/race_orc.png",
+   "bytes": 540,
+   "sha256": "c175920cc9fa0ce65938e6caa57c9fbcfc1437b52ccd2e59756fb6a4a3c81f63",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/race_orc.png"
+  },
+  {
+   "path": "sprites/race_revenant.png",
+   "bytes": 524,
+   "sha256": "f540bbcb85b403c360a06fc909b1d91b054d25a7b4104418fb16fa3d6f549821",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/race_revenant.png"
+  },
+  {
+   "path": "sprites/race_tiefling.png",
+   "bytes": 542,
+   "sha256": "2d527ca051d48077824512a6f0d3c850ee646567246e2ceacfed4466a35037cf",
+   "origin": "aethelgard-games/chronicles/mods/example-graphics/sprites/race_tiefling.png"
+  }
+ ]
+}
