@@ -1,0 +1,5007 @@
+{
+ "generated_by": "tools/build_catalog.py",
+ "collections": {
+  "kits": "Third-party asset kits, original licences kept verbatim.",
+  "own": "Original art by Dr Sohil Momin, PolyForm Noncommercial 1.0.0."
+ },
+ "totals": {
+  "entries": 8,
+  "files": 951,
+  "bytes": 17909272
+ },
+ "entries": [
+  {
+   "slug": "aethelgard-sprites",
+   "name": "Aethelgard \u2014 core sprite set",
+   "collection": "own",
+   "path": "own/aethelgard-sprites",
+   "licence": "PolyForm-Noncommercial-1.0.0",
+   "licence_url": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "licence_file": "../../LICENSE-PolyForm-Noncommercial-1.0.0.md",
+   "source": "https://github.com/drsamonline/aethelgard-games",
+   "author": "Dr Sohil Momin",
+   "version": "",
+   "added": "2026-12-02",
+   "tags": [
+    "2d",
+    "sprites",
+    "fantasy",
+    "rpg",
+    "webp",
+    "ui"
+   ],
+   "notes": "",
+   "description": "# Aethelgard \u2014 core sprite set\n\nThe base art for *Aethelgard: Chronicles of Fate* \u2014 a browser RPG. Achievement\nbadges, points-of-interest markers, skill icons, battle backgrounds, status-effect\nicons, character and enemy sprites, item icons and texture atlases.\n\nEverything is WebP with transparency where it matters. Sprites are drawn at a\nsmall base size and scaled by the engine, so they hold up at 2\u00d7 in a modern\nbrowser and still read at 32 px.\n\nFolder layout follows the filename prefix used in the original project, so a\nfile named `skill_whirlwind.webp` sits in `skills/` and still keeps its original\nname \u2014 search by name and you will find the same file the game references.\n\n## Licence\n\n**PolyForm Noncommercial 1.0.0** \u2014 free for personal, educational and other noncommercial use. Commercial use needs a separate licence from the author. Full text: [LICENSE-PolyForm-Noncommercial-1.0.0.md](../../LICENSE-PolyForm-Noncommercial-1.0.0.md).\n\n**Provenance.** This art was made by the repository owner and previously lived in the source repository above, where it carried an *all-rights-reserved* notice. It is relicensed here, by the author, under PolyForm Noncommercial 1.0.0 \u2014 that grant applies to this folder only.\n\n## Contents\n\n286 files \u00b7 9.2 MB",
+   "file_count": 286,
+   "total_bytes": 9196734,
+   "types": {
+    "image": 286
+   },
+   "files": [
+    {
+     "path": "files/achievements/ach_abyss.webp",
+     "bytes": 23556,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_allpaths.webp",
+     "bytes": 17354,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_angler.webp",
+     "bytes": 28682,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_architect.webp",
+     "bytes": 24336,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_ascend.webp",
+     "bytes": 15136,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_ascend3.webp",
+     "bytes": 19518,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_bestiary.webp",
+     "bytes": 22728,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_boss_slayer.webp",
+     "bytes": 27838,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_bounty.webp",
+     "bytes": 17270,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_builder.webp",
+     "bytes": 22204,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_champion.webp",
+     "bytes": 26494,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_chef.webp",
+     "bytes": 19364,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_choice.webp",
+     "bytes": 21936,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_classdone.webp",
+     "bytes": 25044,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_coven_bane.webp",
+     "bytes": 16854,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_criminal.webp",
+     "bytes": 24768,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_deep_diver.webp",
+     "bytes": 25380,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_explorer.webp",
+     "bytes": 22306,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_farmer.webp",
+     "bytes": 24362,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_first_blood.webp",
+     "bytes": 15176,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_gambler.webp",
+     "bytes": 19394,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_ghost.webp",
+     "bytes": 28992,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_gladiator.webp",
+     "bytes": 26774,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_goblin_bane.webp",
+     "bytes": 24130,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_heister.webp",
+     "bytes": 28222,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_legendary.webp",
+     "bytes": 23448,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_maxskill.webp",
+     "bytes": 25246,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_metropolis.webp",
+     "bytes": 19468,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_mythic.webp",
+     "bytes": 27928,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_pacifist.webp",
+     "bytes": 17636,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_paragon.webp",
+     "bytes": 18778,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_quests.webp",
+     "bytes": 22080,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_rep.webp",
+     "bytes": 14146,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_rich.webp",
+     "bytes": 20554,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_scholar.webp",
+     "bytes": 22250,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_smith.webp",
+     "bytes": 23308,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_tycoon.webp",
+     "bytes": 27986,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_warden.webp",
+     "bytes": 23718,
+     "type": "image"
+    },
+    {
+     "path": "files/achievements/ach_wolf_slayer.webp",
+     "bytes": 25554,
+     "type": "image"
+    },
+    {
+     "path": "files/atlases/atlas-characters.webp",
+     "bytes": 686276,
+     "type": "image"
+    },
+    {
+     "path": "files/atlases/atlas-items.webp",
+     "bytes": 772686,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_ashford.webp",
+     "bytes": 126294,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_banditcamp.webp",
+     "bytes": 105188,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_blackhouse.webp",
+     "bytes": 99236,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_cave.webp",
+     "bytes": 77662,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_combat.webp",
+     "bytes": 73036,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_cottage.webp",
+     "bytes": 96800,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_crossing.webp",
+     "bytes": 93598,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_deep.webp",
+     "bytes": 139452,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_depths.webp",
+     "bytes": 62392,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_eastline.webp",
+     "bytes": 91080,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_field.webp",
+     "bytes": 95186,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_hollow.webp",
+     "bytes": 86086,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_kestrel.webp",
+     "bytes": 114276,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_mire.webp",
+     "bytes": 61472,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_mountains.webp",
+     "bytes": 85230,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_oakhaven.webp",
+     "bytes": 112902,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_ruins.webp",
+     "bytes": 71524,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_shrine.webp",
+     "bytes": 119466,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_temple.webp",
+     "bytes": 110738,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_title.webp",
+     "bytes": 172242,
+     "type": "image"
+    },
+    {
+     "path": "files/backgrounds/bg_world.webp",
+     "bytes": 316358,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_banditcamp_bandits.webp",
+     "bytes": 19970,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_banditcamp_mage.webp",
+     "bytes": 33310,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_banditcamp_warlord.webp",
+     "bytes": 28072,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_cave_descend.webp",
+     "bytes": 27366,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_cave_leave.webp",
+     "bytes": 14226,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_depths_descend.webp",
+     "bytes": 24838,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_depths_leave.webp",
+     "bytes": 23814,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_depths_retreat.webp",
+     "bytes": 21294,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mire_bog.webp",
+     "bytes": 14022,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mire_fish.webp",
+     "bytes": 31580,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mire_forage.webp",
+     "bytes": 23030,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mire_goblin.webp",
+     "bytes": 13934,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mire_wolf.webp",
+     "bytes": 16748,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mire_wood.webp",
+     "bytes": 22646,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mountains_bandits.webp",
+     "bytes": 22622,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mountains_harpy.webp",
+     "bytes": 28460,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mountains_mine.webp",
+     "bytes": 29566,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mountains_ogres.webp",
+     "bytes": 26112,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_mountains_prospect.webp",
+     "bytes": 25540,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_arena.webp",
+     "bytes": 21976,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_board.webp",
+     "bytes": 9646,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_dice.webp",
+     "bytes": 16504,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_farm.webp",
+     "bytes": 9688,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_forge.webp",
+     "bytes": 23354,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_gate.webp",
+     "bytes": 24350,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_inn.webp",
+     "bytes": 20882,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_kitchen.webp",
+     "bytes": 11286,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_market.webp",
+     "bytes": 24612,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_oakhaven_tavern.webp",
+     "bytes": 19132,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_ruins_golem.webp",
+     "bytes": 28206,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_ruins_spiders.webp",
+     "bytes": 21000,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_ruins_warden.webp",
+     "bytes": 23976,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_ruins_wraith.webp",
+     "bytes": 33884,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_temple_leave.webp",
+     "bytes": 24882,
+     "type": "image"
+    },
+    {
+     "path": "files/points-of-interest/poi_temple_pray.webp",
+     "bytes": 20842,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_aimed_shot.webp",
+     "bytes": 22118,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_arcane_ward.webp",
+     "bytes": 25094,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_backstab.webp",
+     "bytes": 24382,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_blade_dance.webp",
+     "bytes": 37538,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_bloodlust.webp",
+     "bytes": 28936,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_bulwark.webp",
+     "bytes": 28882,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_fireball.webp",
+     "bytes": 27998,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_focus_stance.webp",
+     "bytes": 27752,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_frenzy.webp",
+     "bytes": 32884,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_frost_nova.webp",
+     "bytes": 39234,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_mend.webp",
+     "bytes": 33760,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_multishot.webp",
+     "bytes": 26094,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_parry.webp",
+     "bytes": 31430,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_pinning_shot.webp",
+     "bytes": 25760,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_poison_blade.webp",
+     "bytes": 23278,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_power_strike.webp",
+     "bytes": 29470,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_reckless_swing.webp",
+     "bytes": 32142,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_rend.webp",
+     "bytes": 26594,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_riposte.webp",
+     "bytes": 27040,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_shield_bash.webp",
+     "bytes": 33022,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_shield_wall.webp",
+     "bytes": 21582,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_smoke_bomb.webp",
+     "bytes": 19802,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_taunt.webp",
+     "bytes": 26228,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_twin_strike.webp",
+     "bytes": 37264,
+     "type": "image"
+    },
+    {
+     "path": "files/skills/skill_whirlwind.webp",
+     "bytes": 39702,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/amethyst.webp",
+     "bytes": 17598,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/antidote.webp",
+     "bytes": 12272,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/apprentice_staff.webp",
+     "bytes": 8092,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/arcane_amulet.webp",
+     "bytes": 13132,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/arcane_staff.webp",
+     "bytes": 9620,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/archer.webp",
+     "bytes": 14794,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/artifact.webp",
+     "bytes": 32674,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/assassin.webp",
+     "bytes": 9334,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bandit.webp",
+     "bytes": 13240,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bat.webp",
+     "bytes": 12208,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/beastkin.webp",
+     "bytes": 16022,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/berserker.webp",
+     "bytes": 24456,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bld_barracks.webp",
+     "bytes": 27554,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bld_farm.webp",
+     "bytes": 34848,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bld_market.webp",
+     "bytes": 29566,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bld_mine.webp",
+     "bytes": 28494,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bld_tavern.webp",
+     "bytes": 25966,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bld_temple.webp",
+     "bytes": 23210,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bld_workshop.webp",
+     "bytes": 25772,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/boar.webp",
+     "bytes": 18186,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bog_horror.webp",
+     "bytes": 30654,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn.webp",
+     "bytes": 13534,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn_afraid.webp",
+     "bytes": 17518,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn_angry.webp",
+     "bytes": 18032,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn_grieving.webp",
+     "bytes": 18628,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn_neutral.webp",
+     "bytes": 16588,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn_resolute.webp",
+     "bytes": 16846,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn_startled.webp",
+     "bytes": 16298,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn_warm.webp",
+     "bytes": 16956,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/bryn_wounded.webp",
+     "bytes": 18724,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/buckler.webp",
+     "bytes": 22648,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/cael_afraid.webp",
+     "bytes": 16650,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/cael_angry.webp",
+     "bytes": 15862,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/cael_grieving.webp",
+     "bytes": 16132,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/cael_neutral.webp",
+     "bytes": 14588,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/cael_resolute.webp",
+     "bytes": 16600,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/cael_startled.webp",
+     "bytes": 15282,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/cael_warm.webp",
+     "bytes": 14732,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/cael_wounded.webp",
+     "bytes": 15774,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/circlet.webp",
+     "bytes": 16858,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/clothes.webp",
+     "bytes": 20926,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/corin_afraid.webp",
+     "bytes": 18706,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/corin_angry.webp",
+     "bytes": 19388,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/corin_grieving.webp",
+     "bytes": 19994,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/corin_neutral.webp",
+     "bytes": 17820,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/corin_resolute.webp",
+     "bytes": 18666,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/corin_startled.webp",
+     "bytes": 18210,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/corin_warm.webp",
+     "bytes": 17612,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/corin_wounded.webp",
+     "bytes": 19764,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/coven.webp",
+     "bytes": 19878,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/dagger.webp",
+     "bytes": 11212,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/dagger2.webp",
+     "bytes": 9142,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/dane.webp",
+     "bytes": 25160,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/defender.webp",
+     "bytes": 23484,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/diamond.webp",
+     "bytes": 18424,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/dragonfang.webp",
+     "bytes": 10776,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/dragonscale.webp",
+     "bytes": 18136,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/duelist.webp",
+     "bytes": 16656,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/dwarf.webp",
+     "bytes": 23870,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/elf.webp",
+     "bytes": 15432,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/elixir.webp",
+     "bytes": 14870,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/emerald.webp",
+     "bytes": 16206,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/ether.webp",
+     "bytes": 16592,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/fish.webp",
+     "bytes": 13802,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/food.webp",
+     "bytes": 19804,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/ghoul.webp",
+     "bytes": 16322,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/goblin.webp",
+     "bytes": 18312,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/golem.webp",
+     "bytes": 28302,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/guardian_amulet.webp",
+     "bytes": 15606,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/halfling.webp",
+     "bytes": 16186,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/hand_axe.webp",
+     "bytes": 12076,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/harpy.webp",
+     "bytes": 12028,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/herb.webp",
+     "bytes": 22406,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/hood.webp",
+     "bytes": 10088,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/human.webp",
+     "bytes": 11590,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/hunting_bow.webp",
+     "bytes": 9888,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/ilsa.webp",
+     "bytes": 20828,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/iron.webp",
+     "bytes": 21604,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/iron_helm.webp",
+     "bytes": 13760,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/iron_plate.webp",
+     "bytes": 33320,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/iven.webp",
+     "bytes": 19874,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/katana.webp",
+     "bytes": 13542,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/leather.webp",
+     "bytes": 15374,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/leather_armor.webp",
+     "bytes": 17092,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_banditcamp.webp",
+     "bytes": 5652,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_cave.webp",
+     "bytes": 4920,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_depths.webp",
+     "bytes": 3708,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_mire.webp",
+     "bytes": 3456,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_mountains.webp",
+     "bytes": 4524,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_oakhaven.webp",
+     "bytes": 5804,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_ruins.webp",
+     "bytes": 4464,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_temple.webp",
+     "bytes": 5726,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/lockpick.webp",
+     "bytes": 16650,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/mace.webp",
+     "bytes": 10520,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/maeve_afraid.webp",
+     "bytes": 23988,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/maeve_angry.webp",
+     "bytes": 26764,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/maeve_grieving.webp",
+     "bytes": 25734,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/maeve_neutral.webp",
+     "bytes": 24346,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/maeve_resolute.webp",
+     "bytes": 25354,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/maeve_startled.webp",
+     "bytes": 23784,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/maeve_warm.webp",
+     "bytes": 25546,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/maeve_wounded.webp",
+     "bytes": 32244,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/mage.webp",
+     "bytes": 17958,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/marek.webp",
+     "bytes": 23430,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/marta.webp",
+     "bytes": 19020,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/meal.webp",
+     "bytes": 17398,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/mordecai.webp",
+     "bytes": 19152,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/nessa.webp",
+     "bytes": 19298,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/ogre.webp",
+     "bytes": 23488,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/onyx.webp",
+     "bytes": 8746,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/orc.webp",
+     "bytes": 23388,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/ore.webp",
+     "bytes": 23978,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/osric.webp",
+     "bytes": 22532,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/petra.webp",
+     "bytes": 17040,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/pip.webp",
+     "bytes": 21278,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/plated_boots.webp",
+     "bytes": 11014,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/potion.webp",
+     "bytes": 14476,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/rat.webp",
+     "bytes": 18270,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/relic.webp",
+     "bytes": 24520,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/revenant.webp",
+     "bytes": 18954,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/robe.webp",
+     "bytes": 14442,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/rogue_mage.webp",
+     "bytes": 26804,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/ruby.webp",
+     "bytes": 14776,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/ruby_ring.webp",
+     "bytes": 24748,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/runic_blade.webp",
+     "bytes": 13392,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/sapphire.webp",
+     "bytes": 14578,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/sera.webp",
+     "bytes": 22366,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/set_arcane.webp",
+     "bytes": 31090,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/set_dragon.webp",
+     "bytes": 30602,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/set_duelist.webp",
+     "bytes": 26572,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/set_ironclad.webp",
+     "bytes": 27424,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/set_shadow.webp",
+     "bytes": 24774,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/signet.webp",
+     "bytes": 23298,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/sister_maeve.webp",
+     "bytes": 19780,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/spell_tome.webp",
+     "bytes": 21482,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/spider.webp",
+     "bytes": 18258,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/spider_queen.webp",
+     "bytes": 24292,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/steel_sword.webp",
+     "bytes": 8496,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/swift_boots.webp",
+     "bytes": 22838,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/swordmaster.webp",
+     "bytes": 18986,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/sylva.webp",
+     "bytes": 11906,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/tam.webp",
+     "bytes": 17270,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/thief.webp",
+     "bytes": 16448,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/tiefling.webp",
+     "bytes": 15790,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/topaz.webp",
+     "bytes": 15576,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/tower_shield.webp",
+     "bytes": 15770,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/twin_dagger.webp",
+     "bytes": 15744,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/warden.webp",
+     "bytes": 20018,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/warlord.webp",
+     "bytes": 26082,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/warrior.webp",
+     "bytes": 15818,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/wolf.webp",
+     "bytes": 19258,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/wood.webp",
+     "bytes": 19916,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/wraith.webp",
+     "bytes": 11090,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/wyvern.webp",
+     "bytes": 12304,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_bleed.webp",
+     "bytes": 12568,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_burn.webp",
+     "bytes": 21884,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_focus.webp",
+     "bytes": 21448,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_mark.webp",
+     "bytes": 26268,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_poison.webp",
+     "bytes": 26052,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_rage.webp",
+     "bytes": 25196,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_regen.webp",
+     "bytes": 30660,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_shield.webp",
+     "bytes": 25814,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_stun.webp",
+     "bytes": 28694,
+     "type": "image"
+    },
+    {
+     "path": "files/status-effects/status_weaken.webp",
+     "bytes": 21914,
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "slug": "aethelgard-example-graphics",
+   "name": "Aethelgard \u2014 example graphics pack",
+   "collection": "own",
+   "path": "own/aethelgard-example-graphics",
+   "licence": "PolyForm-Noncommercial-1.0.0",
+   "licence_url": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "licence_file": "../../LICENSE-PolyForm-Noncommercial-1.0.0.md",
+   "source": "https://github.com/drsamonline/aethelgard-games",
+   "author": "Dr Sohil Momin",
+   "version": "",
+   "added": "2026-12-02",
+   "tags": [
+    "2d",
+    "png",
+    "example",
+    "template",
+    "fantasy"
+   ],
+   "notes": "",
+   "description": "# Aethelgard \u2014 example graphics pack\n\nA deliberately plain reference pack: class art, placeholder enemies and\nbackgrounds drawn in flat geometry. Its job is to show the exact file names,\ncanvas sizes and naming convention a mod's art pack must use.\n\nUse it as a template when you build your own pack \u2014 copy the folder, keep the\nnames, replace the pixels \u2014 rather than as finished art for a game.\n\n## Licence\n\n**PolyForm Noncommercial 1.0.0** \u2014 free for personal, educational and other noncommercial use. Commercial use needs a separate licence from the author. Full text: [LICENSE-PolyForm-Noncommercial-1.0.0.md](../../LICENSE-PolyForm-Noncommercial-1.0.0.md).\n\n**Provenance.** This art was made by the repository owner and previously lived in the source repository above, where it carried an *all-rights-reserved* notice. It is relicensed here, by the author, under PolyForm Noncommercial 1.0.0 \u2014 that grant applies to this folder only.\n\nGenerated by the scripts in the source repository's `tools/` directory; the\nscripts are MIT, the images are covered by the licence below.\n\n## Contents\n\n59 files \u00b7 0.0 MB",
+   "file_count": 59,
+   "total_bytes": 30585,
+   "types": {
+    "image": 59
+   },
+   "files": [
+    {
+     "path": "files/sprites/class_archer.png",
+     "bytes": 554,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/class_berserker.png",
+     "bytes": 454,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/class_defender.png",
+     "bytes": 521,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/class_duelist.png",
+     "bytes": 465,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/class_mage.png",
+     "bytes": 505,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/class_swordmaster.png",
+     "bytes": 471,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/class_thief.png",
+     "bytes": 498,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/class_warrior.png",
+     "bytes": 459,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/companion_bryn.png",
+     "bytes": 521,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/companion_mordecai.png",
+     "bytes": 505,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/companion_pip.png",
+     "bytes": 504,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/companion_sister_maeve.png",
+     "bytes": 507,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/companion_sylva.png",
+     "bytes": 554,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_assassin.png",
+     "bytes": 497,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_bandit.png",
+     "bytes": 504,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_bat.png",
+     "bytes": 544,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_boar.png",
+     "bytes": 543,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_bog_horror.png",
+     "bytes": 546,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_coven.png",
+     "bytes": 549,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_goblin.png",
+     "bytes": 539,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_golem.png",
+     "bytes": 533,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_harpy.png",
+     "bytes": 546,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_ogre.png",
+     "bytes": 542,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_rat.png",
+     "bytes": 543,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_rogue_mage.png",
+     "bytes": 505,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_spider.png",
+     "bytes": 542,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_spider_queen.png",
+     "bytes": 546,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_warden.png",
+     "bytes": 550,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_warlord.png",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_wolf.png",
+     "bytes": 544,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_wraith.png",
+     "bytes": 524,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/enemy_wyvern.png",
+     "bytes": 542,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_antidote.png",
+     "bytes": 463,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_ether.png",
+     "bytes": 466,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_fish.png",
+     "bytes": 545,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_food.png",
+     "bytes": 518,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_herb.png",
+     "bytes": 505,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_iron.png",
+     "bytes": 545,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_leather.png",
+     "bytes": 526,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_ore.png",
+     "bytes": 549,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_potion.png",
+     "bytes": 469,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_ruby.png",
+     "bytes": 538,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/item_wood.png",
+     "bytes": 521,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_banditcamp.png",
+     "bytes": 423,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_cave.png",
+     "bytes": 516,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_depths.png",
+     "bytes": 520,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_mire.png",
+     "bytes": 502,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_mountains.png",
+     "bytes": 541,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_oakhaven.png",
+     "bytes": 532,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_ruins.png",
+     "bytes": 422,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/loc_temple.png",
+     "bytes": 507,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/race_beastkin.png",
+     "bytes": 546,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/race_dwarf.png",
+     "bytes": 556,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/race_elf.png",
+     "bytes": 554,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/race_halfling.png",
+     "bytes": 505,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/race_human.png",
+     "bytes": 505,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/race_orc.png",
+     "bytes": 540,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/race_revenant.png",
+     "bytes": 524,
+     "type": "image"
+    },
+    {
+     "path": "files/sprites/race_tiefling.png",
+     "bytes": 542,
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "slug": "aethelgard-mod-art",
+   "name": "Aethelgard \u2014 mod art packs",
+   "collection": "own",
+   "path": "own/aethelgard-mod-art",
+   "licence": "PolyForm-Noncommercial-1.0.0",
+   "licence_url": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "licence_file": "../../LICENSE-PolyForm-Noncommercial-1.0.0.md",
+   "source": "https://github.com/drsamonline/aethelgard-games",
+   "author": "Dr Sohil Momin",
+   "version": "",
+   "added": "2026-12-02",
+   "tags": [
+    "2d",
+    "sprites",
+    "fantasy",
+    "rpg",
+    "webp",
+    "ai-generated"
+   ],
+   "notes": "",
+   "description": "# Aethelgard \u2014 mod art packs\n\nThree art packs written for the *Chronicles of Fate* mod system, each in its\nown folder:\n\n- `ai-art/` \u2014 the large pack: creature, class, race, item, gear and gem art.\n  These were produced with a generative image model and then cleaned up, so treat\n  their copyright status as unsettled in your own jurisdiction before you build a\n  commercial product on them. For personal and noncommercial work they are yours\n  to use under the licence below.\n- `story-expansion/` \u2014 backgrounds and enemies for the story-expansion mod.\n- `villain-arc/` \u2014 backgrounds and class art for the villain-arc mod.\n\nThe mod system loads a pack by folder, so these also work as worked examples of\nwhat a drop-in art pack looks like.\n\n## Licence\n\n**PolyForm Noncommercial 1.0.0** \u2014 free for personal, educational and other noncommercial use. Commercial use needs a separate licence from the author. Full text: [LICENSE-PolyForm-Noncommercial-1.0.0.md](../../LICENSE-PolyForm-Noncommercial-1.0.0.md).\n\n**Provenance.** This art was made by the repository owner and previously lived in the source repository above, where it carried an *all-rights-reserved* notice. It is relicensed here, by the author, under PolyForm Noncommercial 1.0.0 \u2014 that grant applies to this folder only.\n\n**Note on the `ai-art/` pack.** Generative output has uncertain copyright\nstanding in several jurisdictions. The author's grant below is given in good\nfaith; it cannot grant more than the author holds.\n\n## Contents\n\n172 files \u00b7 6.6 MB",
+   "file_count": 172,
+   "total_bytes": 6607790,
+   "types": {
+    "image": 172
+   },
+   "files": [
+    {
+     "path": "files/ai-art/ach_abyss.webp",
+     "bytes": 23556,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_allpaths.webp",
+     "bytes": 17354,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_angler.webp",
+     "bytes": 28682,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_architect.webp",
+     "bytes": 24336,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_ascend.webp",
+     "bytes": 15136,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_ascend3.webp",
+     "bytes": 19518,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_bestiary.webp",
+     "bytes": 22728,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_boss_slayer.webp",
+     "bytes": 27838,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_bounty.webp",
+     "bytes": 17270,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_builder.webp",
+     "bytes": 22204,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_champion.webp",
+     "bytes": 26494,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_chef.webp",
+     "bytes": 19364,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_choice.webp",
+     "bytes": 21936,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_classdone.webp",
+     "bytes": 25044,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_coven_bane.webp",
+     "bytes": 16854,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_criminal.webp",
+     "bytes": 24768,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_deep_diver.webp",
+     "bytes": 25380,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_explorer.webp",
+     "bytes": 22306,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_farmer.webp",
+     "bytes": 24362,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_first_blood.webp",
+     "bytes": 15176,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_gambler.webp",
+     "bytes": 19394,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_ghost.webp",
+     "bytes": 28992,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_gladiator.webp",
+     "bytes": 26774,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_goblin_bane.webp",
+     "bytes": 24130,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_heister.webp",
+     "bytes": 28222,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_legendary.webp",
+     "bytes": 23448,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_maxskill.webp",
+     "bytes": 25246,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_metropolis.webp",
+     "bytes": 19468,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_mythic.webp",
+     "bytes": 27928,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_pacifist.webp",
+     "bytes": 17636,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_paragon.webp",
+     "bytes": 18778,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_quests.webp",
+     "bytes": 22080,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_rep.webp",
+     "bytes": 14146,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_rich.webp",
+     "bytes": 20554,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_scholar.webp",
+     "bytes": 22250,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_smith.webp",
+     "bytes": 23308,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_tycoon.webp",
+     "bytes": 27986,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_warden.webp",
+     "bytes": 23718,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/ach_wolf_slayer.webp",
+     "bytes": 25554,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/atlas-characters.webp",
+     "bytes": 686276,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/atlas-items.webp",
+     "bytes": 772686,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_banditcamp.webp",
+     "bytes": 105188,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_cave.webp",
+     "bytes": 77662,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_combat.webp",
+     "bytes": 73036,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_depths.webp",
+     "bytes": 62392,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_mire.webp",
+     "bytes": 61472,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_mountains.webp",
+     "bytes": 85230,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_oakhaven.webp",
+     "bytes": 112902,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_ruins.webp",
+     "bytes": 71524,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_temple.webp",
+     "bytes": 110738,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_title.webp",
+     "bytes": 88646,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bg_world.webp",
+     "bytes": 316358,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bld_barracks.webp",
+     "bytes": 27554,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bld_farm.webp",
+     "bytes": 34848,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bld_market.webp",
+     "bytes": 29566,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bld_mine.webp",
+     "bytes": 28494,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bld_tavern.webp",
+     "bytes": 25966,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bld_temple.webp",
+     "bytes": 23210,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/bld_workshop.webp",
+     "bytes": 25772,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/loc_banditcamp.webp",
+     "bytes": 5652,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/loc_cave.webp",
+     "bytes": 4920,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/loc_depths.webp",
+     "bytes": 3708,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/loc_mire.webp",
+     "bytes": 3456,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/loc_mountains.webp",
+     "bytes": 4524,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/loc_oakhaven.webp",
+     "bytes": 5804,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/loc_ruins.webp",
+     "bytes": 4464,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/loc_temple.webp",
+     "bytes": 5726,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_banditcamp_bandits.webp",
+     "bytes": 19970,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_banditcamp_mage.webp",
+     "bytes": 33310,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_banditcamp_warlord.webp",
+     "bytes": 28072,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_cave_descend.webp",
+     "bytes": 27366,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_cave_leave.webp",
+     "bytes": 14226,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_depths_descend.webp",
+     "bytes": 24838,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_depths_leave.webp",
+     "bytes": 23814,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_depths_retreat.webp",
+     "bytes": 21294,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mire_bog.webp",
+     "bytes": 14022,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mire_fish.webp",
+     "bytes": 31580,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mire_forage.webp",
+     "bytes": 23030,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mire_goblin.webp",
+     "bytes": 13934,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mire_wolf.webp",
+     "bytes": 16748,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mire_wood.webp",
+     "bytes": 22646,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mountains_bandits.webp",
+     "bytes": 22622,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mountains_harpy.webp",
+     "bytes": 28460,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mountains_mine.webp",
+     "bytes": 29566,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mountains_ogres.webp",
+     "bytes": 26112,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_mountains_prospect.webp",
+     "bytes": 25540,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_arena.webp",
+     "bytes": 21976,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_board.webp",
+     "bytes": 9646,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_dice.webp",
+     "bytes": 16504,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_farm.webp",
+     "bytes": 9688,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_forge.webp",
+     "bytes": 23354,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_gate.webp",
+     "bytes": 24350,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_inn.webp",
+     "bytes": 20882,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_kitchen.webp",
+     "bytes": 11286,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_market.webp",
+     "bytes": 24612,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_oakhaven_tavern.webp",
+     "bytes": 19132,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_ruins_golem.webp",
+     "bytes": 28206,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_ruins_spiders.webp",
+     "bytes": 21000,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_ruins_warden.webp",
+     "bytes": 23976,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_ruins_wraith.webp",
+     "bytes": 33884,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_temple_leave.webp",
+     "bytes": 24882,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/poi_temple_pray.webp",
+     "bytes": 20842,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/set_arcane.webp",
+     "bytes": 31090,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/set_dragon.webp",
+     "bytes": 30602,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/set_duelist.webp",
+     "bytes": 26572,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/set_ironclad.webp",
+     "bytes": 27424,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/set_shadow.webp",
+     "bytes": 24774,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_aimed_shot.webp",
+     "bytes": 22118,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_arcane_ward.webp",
+     "bytes": 25094,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_backstab.webp",
+     "bytes": 24382,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_blade_dance.webp",
+     "bytes": 37538,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_bloodlust.webp",
+     "bytes": 28936,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_bulwark.webp",
+     "bytes": 28882,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_fireball.webp",
+     "bytes": 27998,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_focus_stance.webp",
+     "bytes": 27752,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_frenzy.webp",
+     "bytes": 32884,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_frost_nova.webp",
+     "bytes": 39234,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_mend.webp",
+     "bytes": 33760,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_multishot.webp",
+     "bytes": 26094,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_parry.webp",
+     "bytes": 31430,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_pinning_shot.webp",
+     "bytes": 25760,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_poison_blade.webp",
+     "bytes": 23278,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_power_strike.webp",
+     "bytes": 29470,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_reckless_swing.webp",
+     "bytes": 32142,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_rend.webp",
+     "bytes": 26594,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_riposte.webp",
+     "bytes": 27040,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_shield_bash.webp",
+     "bytes": 33022,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_shield_wall.webp",
+     "bytes": 21582,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_smoke_bomb.webp",
+     "bytes": 19802,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_taunt.webp",
+     "bytes": 26228,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_twin_strike.webp",
+     "bytes": 37264,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/skill_whirlwind.webp",
+     "bytes": 39702,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_bleed.webp",
+     "bytes": 12568,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_burn.webp",
+     "bytes": 21884,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_focus.webp",
+     "bytes": 21448,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_mark.webp",
+     "bytes": 26268,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_poison.webp",
+     "bytes": 26052,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_rage.webp",
+     "bytes": 25196,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_regen.webp",
+     "bytes": 30660,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_shield.webp",
+     "bytes": 25814,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_stun.webp",
+     "bytes": 28694,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-art/status_weaken.webp",
+     "bytes": 21914,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/bg_drownedchoir.webp",
+     "bytes": 148676,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/bg_hollowmere.webp",
+     "bytes": 153940,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/enemy_choir_wretch.webp",
+     "bytes": 33896,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/enemy_frost_revenant.webp",
+     "bytes": 28066,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/enemy_hollow_knight.webp",
+     "bytes": 24376,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/loc_drownedchoir.webp",
+     "bytes": 20088,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/loc_hollowmere.webp",
+     "bytes": 22320,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_drownedchoir_dc_altar.webp",
+     "bytes": 20856,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_drownedchoir_dc_choir.webp",
+     "bytes": 16360,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_drownedchoir_dc_nest.webp",
+     "bytes": 18072,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_drownedchoir_dc_stairs.webp",
+     "bytes": 15958,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_drownedchoir_dc_statue.webp",
+     "bytes": 18040,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_hollowmere_hm_camp.webp",
+     "bytes": 20854,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_hollowmere_hm_crown.webp",
+     "bytes": 19030,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_hollowmere_hm_fish.webp",
+     "bytes": 21290,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_hollowmere_hm_herbs.webp",
+     "bytes": 24554,
+     "type": "image"
+    },
+    {
+     "path": "files/story-expansion/poi_hollowmere_hm_ice.webp",
+     "bytes": 19018,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/bg_villain.webp",
+     "bytes": 75370,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/class_bandit_warlord.webp",
+     "bytes": 25748,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/class_bog_horror.webp",
+     "bytes": 26398,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/class_coven_leader.webp",
+     "bytes": 25408,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/class_iron_warden.webp",
+     "bytes": 23410,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/class_spider_queen.webp",
+     "bytes": 25942,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/enemy_champion.webp",
+     "bytes": 21190,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/enemy_hero_archer.webp",
+     "bytes": 19380,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/enemy_hero_guard.webp",
+     "bytes": 20764,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/enemy_hero_hunter.webp",
+     "bytes": 23452,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/enemy_hero_knight.webp",
+     "bytes": 23002,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/enemy_hero_mage.webp",
+     "bytes": 21652,
+     "type": "image"
+    },
+    {
+     "path": "files/villain-arc/enemy_hero_swordmaster.webp",
+     "bytes": 22672,
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "slug": "aethelgard-vector-overhaul",
+   "name": "Aethelgard \u2014 vector overhaul (SVG + PNG)",
+   "collection": "own",
+   "path": "own/aethelgard-vector-overhaul",
+   "licence": "PolyForm-Noncommercial-1.0.0",
+   "licence_url": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "licence_file": "../../LICENSE-PolyForm-Noncommercial-1.0.0.md",
+   "source": "https://github.com/drsamonline/aethelgard-games",
+   "author": "Dr Sohil Momin",
+   "version": "",
+   "added": "2026-12-02",
+   "tags": [
+    "2d",
+    "svg",
+    "vector",
+    "fantasy",
+    "rpg",
+    "icons",
+    "class-art"
+   ],
+   "notes": "",
+   "description": "# Aethelgard \u2014 vector overhaul (SVG + PNG)\n\nA resolution-independent replacement for the core class and item art: the\nsame subjects as the base sprite set, redrawn as SVG, with a 2\u00d7 PNG render of\neach file alongside.\n\n`svg/` is the editable original \u2014 open it in Inkscape, Illustrator or Figma and\nrecolour it for your own palette. `png-2x/` is the pre-rendered version for\nengines that cannot take SVG. Because these are vector, they scale to any screen\nwithout the softness you get from upscaling a raster sprite.\n\n## Licence\n\n**PolyForm Noncommercial 1.0.0** \u2014 free for personal, educational and other noncommercial use. Commercial use needs a separate licence from the author. Full text: [LICENSE-PolyForm-Noncommercial-1.0.0.md](../../LICENSE-PolyForm-Noncommercial-1.0.0.md).\n\n**Provenance.** This art was made by the repository owner and previously lived in the source repository above, where it carried an *all-rights-reserved* notice. It is relicensed here, by the author, under PolyForm Noncommercial 1.0.0 \u2014 that grant applies to this folder only.\n\nThe images were produced by the scripts in the source repository's `tools/`\ndirectory from simple geometric shapes; the scripts are MIT, the images are\ncovered by the licence below.\n\n## Contents\n\n204 files \u00b7 1.4 MB",
+   "file_count": 204,
+   "total_bytes": 1353617,
+   "types": {
+    "image": 204
+   },
+   "files": [
+    {
+     "path": "files/png-2x/class_archer.png",
+     "bytes": 16081,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/class_berserker.png",
+     "bytes": 17203,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/class_defender.png",
+     "bytes": 17546,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/class_duelist.png",
+     "bytes": 17222,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/class_mage.png",
+     "bytes": 15830,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/class_swordmaster.png",
+     "bytes": 18327,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/class_thief.png",
+     "bytes": 16364,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/class_warrior.png",
+     "bytes": 18297,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/companion_bryn.png",
+     "bytes": 17445,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/companion_mordecai.png",
+     "bytes": 15826,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/companion_pip.png",
+     "bytes": 16084,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/companion_sister_maeve.png",
+     "bytes": 16491,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/companion_sylva.png",
+     "bytes": 16650,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_assassin.png",
+     "bytes": 16282,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_bandit.png",
+     "bytes": 15515,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_bat.png",
+     "bytes": 9386,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_boar.png",
+     "bytes": 14254,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_bog_horror.png",
+     "bytes": 18864,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_coven.png",
+     "bytes": 19071,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_goblin.png",
+     "bytes": 12365,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_golem.png",
+     "bytes": 11200,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_harpy.png",
+     "bytes": 11886,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_ogre.png",
+     "bytes": 15806,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_rat.png",
+     "bytes": 12131,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_rogue_mage.png",
+     "bytes": 15884,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_spider.png",
+     "bytes": 13681,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_spider_queen.png",
+     "bytes": 23853,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_warden.png",
+     "bytes": 18421,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_warlord.png",
+     "bytes": 22036,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_wolf.png",
+     "bytes": 14366,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_wraith.png",
+     "bytes": 18133,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/enemy_wyvern.png",
+     "bytes": 12880,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_arcane_staff.png",
+     "bytes": 4264,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_dagger.png",
+     "bytes": 5446,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_dragonfang.png",
+     "bytes": 9020,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_dragonscale.png",
+     "bytes": 5491,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_guardian_amulet.png",
+     "bytes": 3665,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_hand_axe.png",
+     "bytes": 7452,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_hunting_bow.png",
+     "bytes": 6403,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_iron_helm.png",
+     "bytes": 4984,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_iron_plate.png",
+     "bytes": 5601,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_katana.png",
+     "bytes": 8461,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_leather_armor.png",
+     "bytes": 5522,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_ruby_ring.png",
+     "bytes": 9356,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_runic_blade.png",
+     "bytes": 8910,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_steel_sword.png",
+     "bytes": 9085,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_swift_boots.png",
+     "bytes": 2924,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gear_twin_dagger.png",
+     "bytes": 5446,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gem_amethyst.png",
+     "bytes": 9467,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gem_diamond.png",
+     "bytes": 9978,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gem_emerald.png",
+     "bytes": 9452,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gem_onyx.png",
+     "bytes": 8890,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gem_ruby.png",
+     "bytes": 9458,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gem_sapphire.png",
+     "bytes": 9600,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/gem_topaz.png",
+     "bytes": 9510,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_antidote.png",
+     "bytes": 8052,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_ether.png",
+     "bytes": 8085,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_fish.png",
+     "bytes": 8931,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_food.png",
+     "bytes": 7611,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_herb.png",
+     "bytes": 8280,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_iron.png",
+     "bytes": 8796,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_leather.png",
+     "bytes": 6415,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_lockpick.png",
+     "bytes": 5333,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_ore.png",
+     "bytes": 8796,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_potion.png",
+     "bytes": 8083,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_relic.png",
+     "bytes": 5783,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_ruby.png",
+     "bytes": 9458,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/item_wood.png",
+     "bytes": 5330,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/loc_banditcamp.png",
+     "bytes": 5637,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/loc_cave.png",
+     "bytes": 7965,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/loc_depths.png",
+     "bytes": 12120,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/loc_mire.png",
+     "bytes": 9833,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/loc_mountains.png",
+     "bytes": 7359,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/loc_oakhaven.png",
+     "bytes": 5657,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/loc_ruins.png",
+     "bytes": 4472,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/loc_temple.png",
+     "bytes": 3823,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/player_archer.png",
+     "bytes": 16081,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/player_berserker.png",
+     "bytes": 17203,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/player_defender.png",
+     "bytes": 17546,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/player_duelist.png",
+     "bytes": 17222,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/player_mage.png",
+     "bytes": 15830,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/player_swordmaster.png",
+     "bytes": 18327,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/player_thief.png",
+     "bytes": 16364,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/player_warrior.png",
+     "bytes": 18297,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/race_beastkin.png",
+     "bytes": 16524,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/race_dwarf.png",
+     "bytes": 17499,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/race_elf.png",
+     "bytes": 16650,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/race_halfling.png",
+     "bytes": 16084,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/race_human.png",
+     "bytes": 18301,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/race_orc.png",
+     "bytes": 14884,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/race_revenant.png",
+     "bytes": 10004,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/race_tiefling.png",
+     "bytes": 15805,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_bleed.png",
+     "bytes": 9136,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_burn.png",
+     "bytes": 8965,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_focus.png",
+     "bytes": 9217,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_mark.png",
+     "bytes": 8758,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_poison.png",
+     "bytes": 9727,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_rage.png",
+     "bytes": 9560,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_regen.png",
+     "bytes": 10346,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_shield.png",
+     "bytes": 9406,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_stun.png",
+     "bytes": 7147,
+     "type": "image"
+    },
+    {
+     "path": "files/png-2x/status_weaken.png",
+     "bytes": 7400,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/class_archer.svg",
+     "bytes": 3240,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/class_berserker.svg",
+     "bytes": 3559,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/class_defender.svg",
+     "bytes": 3385,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/class_duelist.svg",
+     "bytes": 3918,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/class_mage.svg",
+     "bytes": 3243,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/class_swordmaster.svg",
+     "bytes": 3623,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/class_thief.svg",
+     "bytes": 3842,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/class_warrior.svg",
+     "bytes": 3623,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/companion_bryn.svg",
+     "bytes": 3385,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/companion_mordecai.svg",
+     "bytes": 3243,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/companion_pip.svg",
+     "bytes": 3420,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/companion_sister_maeve.svg",
+     "bytes": 3243,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/companion_sylva.svg",
+     "bytes": 3240,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_assassin.svg",
+     "bytes": 3842,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_bandit.svg",
+     "bytes": 3344,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_bat.svg",
+     "bytes": 1024,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_boar.svg",
+     "bytes": 2016,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_bog_horror.svg",
+     "bytes": 1114,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_coven.svg",
+     "bytes": 1221,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_goblin.svg",
+     "bytes": 2004,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_golem.svg",
+     "bytes": 1348,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_harpy.svg",
+     "bytes": 1103,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_ogre.svg",
+     "bytes": 2434,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_rat.svg",
+     "bytes": 1634,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_rogue_mage.svg",
+     "bytes": 3243,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_spider.svg",
+     "bytes": 1188,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_spider_queen.svg",
+     "bytes": 1390,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_warden.svg",
+     "bytes": 1470,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_warlord.svg",
+     "bytes": 1975,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_wolf.svg",
+     "bytes": 1884,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_wraith.svg",
+     "bytes": 819,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/enemy_wyvern.svg",
+     "bytes": 1184,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_arcane_staff.svg",
+     "bytes": 506,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_dagger.svg",
+     "bytes": 607,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_dragonfang.svg",
+     "bytes": 810,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_dragonscale.svg",
+     "bytes": 436,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_guardian_amulet.svg",
+     "bytes": 328,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_hand_axe.svg",
+     "bytes": 608,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_hunting_bow.svg",
+     "bytes": 426,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_iron_helm.svg",
+     "bytes": 408,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_iron_plate.svg",
+     "bytes": 436,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_katana.svg",
+     "bytes": 810,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_leather_armor.svg",
+     "bytes": 436,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_ruby_ring.svg",
+     "bytes": 408,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_runic_blade.svg",
+     "bytes": 810,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_steel_sword.svg",
+     "bytes": 810,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_swift_boots.svg",
+     "bytes": 424,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gear_twin_dagger.svg",
+     "bytes": 607,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gem_amethyst.svg",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gem_diamond.svg",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gem_emerald.svg",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gem_onyx.svg",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gem_ruby.svg",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gem_sapphire.svg",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/gem_topaz.svg",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_antidote.svg",
+     "bytes": 771,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_ether.svg",
+     "bytes": 771,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_fish.svg",
+     "bytes": 545,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_food.svg",
+     "bytes": 464,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_herb.svg",
+     "bytes": 649,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_iron.svg",
+     "bytes": 600,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_leather.svg",
+     "bytes": 362,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_lockpick.svg",
+     "bytes": 495,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_ore.svg",
+     "bytes": 600,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_potion.svg",
+     "bytes": 771,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_relic.svg",
+     "bytes": 594,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_ruby.svg",
+     "bytes": 548,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/item_wood.svg",
+     "bytes": 595,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/loc_banditcamp.svg",
+     "bytes": 525,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/loc_cave.svg",
+     "bytes": 504,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/loc_depths.svg",
+     "bytes": 851,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/loc_mire.svg",
+     "bytes": 609,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/loc_mountains.svg",
+     "bytes": 545,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/loc_oakhaven.svg",
+     "bytes": 1050,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/loc_ruins.svg",
+     "bytes": 711,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/loc_temple.svg",
+     "bytes": 1166,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/player_archer.svg",
+     "bytes": 3240,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/player_berserker.svg",
+     "bytes": 3559,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/player_defender.svg",
+     "bytes": 3385,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/player_duelist.svg",
+     "bytes": 3918,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/player_mage.svg",
+     "bytes": 3243,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/player_swordmaster.svg",
+     "bytes": 3623,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/player_thief.svg",
+     "bytes": 3842,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/player_warrior.svg",
+     "bytes": 3623,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/race_beastkin.svg",
+     "bytes": 3560,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/race_dwarf.svg",
+     "bytes": 3453,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/race_elf.svg",
+     "bytes": 3240,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/race_halfling.svg",
+     "bytes": 3420,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/race_human.svg",
+     "bytes": 3623,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/race_orc.svg",
+     "bytes": 2503,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/race_revenant.svg",
+     "bytes": 605,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/race_tiefling.svg",
+     "bytes": 3243,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_bleed.svg",
+     "bytes": 430,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_burn.svg",
+     "bytes": 427,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_focus.svg",
+     "bytes": 408,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_mark.svg",
+     "bytes": 350,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_poison.svg",
+     "bytes": 436,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_rage.svg",
+     "bytes": 385,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_regen.svg",
+     "bytes": 434,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_shield.svg",
+     "bytes": 424,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_stun.svg",
+     "bytes": 356,
+     "type": "image"
+    },
+    {
+     "path": "files/svg/status_weaken.svg",
+     "bytes": 387,
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "slug": "drsamonline-icons",
+   "name": "drsamonline \u2014 icon and achievement set",
+   "collection": "own",
+   "path": "own/drsamonline-icons",
+   "licence": "PolyForm-Noncommercial-1.0.0",
+   "licence_url": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "licence_file": "../../LICENSE-PolyForm-Noncommercial-1.0.0.md",
+   "source": "https://github.com/drsamonline/drsamonline",
+   "author": "Dr Sohil Momin",
+   "version": "",
+   "added": "2026-12-02",
+   "tags": [
+    "svg",
+    "icons",
+    "achievements",
+    "ui",
+    "categories"
+   ],
+   "notes": "",
+   "description": "# drsamonline \u2014 icon and achievement set\n\nCategory icons used across the drsamonline apps and site \u2014 audio, business,\ndesktop, games, health, infra, kits, learning, mind and the rest \u2014 plus the\nachievement badges the profile page awards.\n\nSmall, single-path SVGs. `icons/` is for navigation and categories;\n`achievements/` is for reward badges, with the playful names kept\n(`pair-extraordinaire`, `pull-shark`, `quickdraw`, `yolo`).\n\n## Licence\n\n**PolyForm Noncommercial 1.0.0** \u2014 free for personal, educational and other noncommercial use. Commercial use needs a separate licence from the author. Full text: [LICENSE-PolyForm-Noncommercial-1.0.0.md](../../LICENSE-PolyForm-Noncommercial-1.0.0.md).\n\n**Provenance.** This art was made by the repository owner and previously lived in the source repository above, where it carried an *all-rights-reserved* notice. It is relicensed here, by the author, under PolyForm Noncommercial 1.0.0 \u2014 that grant applies to this folder only.\n\n## Contents\n\n16 files \u00b7 0.0 MB",
+   "file_count": 16,
+   "total_bytes": 7720,
+   "types": {
+    "image": 16
+   },
+   "files": [
+    {
+     "path": "files/audio.svg",
+     "bytes": 270,
+     "type": "image"
+    },
+    {
+     "path": "files/business.svg",
+     "bytes": 264,
+     "type": "image"
+    },
+    {
+     "path": "files/chce.svg",
+     "bytes": 304,
+     "type": "image"
+    },
+    {
+     "path": "files/desktop.svg",
+     "bytes": 299,
+     "type": "image"
+    },
+    {
+     "path": "files/games.svg",
+     "bytes": 436,
+     "type": "image"
+    },
+    {
+     "path": "files/health.svg",
+     "bytes": 282,
+     "type": "image"
+    },
+    {
+     "path": "files/infra.svg",
+     "bytes": 451,
+     "type": "image"
+    },
+    {
+     "path": "files/kits.svg",
+     "bytes": 303,
+     "type": "image"
+    },
+    {
+     "path": "files/learning.svg",
+     "bytes": 356,
+     "type": "image"
+    },
+    {
+     "path": "files/mind.svg",
+     "bytes": 354,
+     "type": "image"
+    },
+    {
+     "path": "files/other.svg",
+     "bytes": 315,
+     "type": "image"
+    },
+    {
+     "path": "files/pair-extraordinaire.svg",
+     "bytes": 953,
+     "type": "image"
+    },
+    {
+     "path": "files/pull-shark.svg",
+     "bytes": 953,
+     "type": "image"
+    },
+    {
+     "path": "files/quickdraw.svg",
+     "bytes": 933,
+     "type": "image"
+    },
+    {
+     "path": "files/weft.svg",
+     "bytes": 324,
+     "type": "image"
+    },
+    {
+     "path": "files/yolo.svg",
+     "bytes": 923,
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "slug": "drsamonline-project-badges",
+   "name": "drsamonline \u2014 project badge set",
+   "collection": "own",
+   "path": "own/drsamonline-project-badges",
+   "licence": "PolyForm-Noncommercial-1.0.0",
+   "licence_url": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "licence_file": "../../LICENSE-PolyForm-Noncommercial-1.0.0.md",
+   "source": "https://github.com/drsamonline/drsamonline",
+   "author": "Dr Sohil Momin",
+   "version": "",
+   "added": "2026-12-02",
+   "tags": [
+    "svg",
+    "badges",
+    "ui",
+    "icons",
+    "labels"
+   ],
+   "notes": "",
+   "description": "# drsamonline \u2014 project badge set\n\nOne SVG badge per project in the drsamonline fleet \u2014 198 of them, from\n`a2z.svg` to the latest app. Flat, single-colour-friendly, and sized to sit in a\nrow as a project index.\n\nEach file is a self-contained SVG with no external references, so you can inline\nit in HTML, use it as a CSS mask, or drop it into a game's menu as a label.\nRecolour by setting `fill` on the root element.\n\n## Licence\n\n**PolyForm Noncommercial 1.0.0** \u2014 free for personal, educational and other noncommercial use. Commercial use needs a separate licence from the author. Full text: [LICENSE-PolyForm-Noncommercial-1.0.0.md](../../LICENSE-PolyForm-Noncommercial-1.0.0.md).\n\n**Provenance.** This art was made by the repository owner and previously lived in the source repository above, where it carried an *all-rights-reserved* notice. It is relicensed here, by the author, under PolyForm Noncommercial 1.0.0 \u2014 that grant applies to this folder only.\n\n## Contents\n\n198 files \u00b7 0.1 MB",
+   "file_count": 198,
+   "total_bytes": 79782,
+   "types": {
+    "image": 198
+   },
+   "files": [
+    {
+     "path": "files/a2z.svg",
+     "bytes": 386,
+     "type": "image"
+    },
+    {
+     "path": "files/abhilekh.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/accent-oracle.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/aethelgard-games.svg",
+     "bytes": 415,
+     "type": "image"
+    },
+    {
+     "path": "files/aethelgard-rpg-engine.svg",
+     "bytes": 425,
+     "type": "image"
+    },
+    {
+     "path": "files/ai-bridge.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/all4one.svg",
+     "bytes": 394,
+     "type": "image"
+    },
+    {
+     "path": "files/ambient-sound-studio.svg",
+     "bytes": 423,
+     "type": "image"
+    },
+    {
+     "path": "files/app-argue.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/app-attention.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/app-babel.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/app-belief.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-builder.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/app-calm-room.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/app-carrier.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/app-claim.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/app-clip-loom.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/app-companion-forge.svg",
+     "bytes": 421,
+     "type": "image"
+    },
+    {
+     "path": "files/app-daily-doodle.svg",
+     "bytes": 415,
+     "type": "image"
+    },
+    {
+     "path": "files/app-decay.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/app-doc-diff.svg",
+     "bytes": 404,
+     "type": "image"
+    },
+    {
+     "path": "files/app-encrypted-case-log.svg",
+     "bytes": 427,
+     "type": "image"
+    },
+    {
+     "path": "files/app-endpoints.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/app-esoteric.svg",
+     "bytes": 404,
+     "type": "image"
+    },
+    {
+     "path": "files/app-field-kit.svg",
+     "bytes": 406,
+     "type": "image"
+    },
+    {
+     "path": "files/app-hearth.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-image-toolkit.svg",
+     "bytes": 417,
+     "type": "image"
+    },
+    {
+     "path": "files/app-jacquard.svg",
+     "bytes": 407,
+     "type": "image"
+    },
+    {
+     "path": "files/app-lantern.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/app-ledger.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-mail-merge.svg",
+     "bytes": 411,
+     "type": "image"
+    },
+    {
+     "path": "files/app-memory-palace.svg",
+     "bytes": 417,
+     "type": "image"
+    },
+    {
+     "path": "files/app-memory.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-mind-kit.svg",
+     "bytes": 404,
+     "type": "image"
+    },
+    {
+     "path": "files/app-minutes.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/app-monitor.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/app-nearby.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-nest.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/app-opd-register.svg",
+     "bytes": 415,
+     "type": "image"
+    },
+    {
+     "path": "files/app-open-when-bad.svg",
+     "bytes": 417,
+     "type": "image"
+    },
+    {
+     "path": "files/app-oracle.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-organon-reader.svg",
+     "bytes": 419,
+     "type": "image"
+    },
+    {
+     "path": "files/app-palimpsest.svg",
+     "bytes": 411,
+     "type": "image"
+    },
+    {
+     "path": "files/app-panchang.svg",
+     "bytes": 407,
+     "type": "image"
+    },
+    {
+     "path": "files/app-pantry.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-paperwork.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/app-poets-studio.svg",
+     "bytes": 415,
+     "type": "image"
+    },
+    {
+     "path": "files/app-quorum.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-rally.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/app-repair.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/app-rota.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/app-semaphore.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/app-stethoscope.svg",
+     "bytes": 413,
+     "type": "image"
+    },
+    {
+     "path": "files/app-story-engine.svg",
+     "bytes": 415,
+     "type": "image"
+    },
+    {
+     "path": "files/app-study.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/app-sundial.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/app-symbiote.svg",
+     "bytes": 407,
+     "type": "image"
+    },
+    {
+     "path": "files/app-thermals.svg",
+     "bytes": 407,
+     "type": "image"
+    },
+    {
+     "path": "files/app-voice.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/app-weft-puzzles.svg",
+     "bytes": 415,
+     "type": "image"
+    },
+    {
+     "path": "files/art-kit.svg",
+     "bytes": 394,
+     "type": "image"
+    },
+    {
+     "path": "files/astro-kit.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/audio-kit.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/audit.svg",
+     "bytes": 390,
+     "type": "image"
+    },
+    {
+     "path": "files/backup.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/base-bench.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/blinkcode-ai.svg",
+     "bytes": 404,
+     "type": "image"
+    },
+    {
+     "path": "files/blinktransfer.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/bmi-bmr-tdee-macros-fluid-calculator.svg",
+     "bytes": 456,
+     "type": "image"
+    },
+    {
+     "path": "files/boericke-repertory.svg",
+     "bytes": 419,
+     "type": "image"
+    },
+    {
+     "path": "files/book-kit.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/canteen-lan.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/case-kit.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/chalk-lan.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/cldr.svg",
+     "bytes": 388,
+     "type": "image"
+    },
+    {
+     "path": "files/cobble.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/code-kit.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/compfactory.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/compress-kit.svg",
+     "bytes": 404,
+     "type": "image"
+    },
+    {
+     "path": "files/conqueror-os.svg",
+     "bytes": 407,
+     "type": "image"
+    },
+    {
+     "path": "files/control-panel.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/corefit-md.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/corpus-extendum-vault-01.svg",
+     "bytes": 431,
+     "type": "image"
+    },
+    {
+     "path": "files/corpus-extendum.svg",
+     "bytes": 413,
+     "type": "image"
+    },
+    {
+     "path": "files/count-audio.svg",
+     "bytes": 382,
+     "type": "image"
+    },
+    {
+     "path": "files/count-business.svg",
+     "bytes": 384,
+     "type": "image"
+    },
+    {
+     "path": "files/count-chce.svg",
+     "bytes": 382,
+     "type": "image"
+    },
+    {
+     "path": "files/count-desktop.svg",
+     "bytes": 384,
+     "type": "image"
+    },
+    {
+     "path": "files/count-games.svg",
+     "bytes": 384,
+     "type": "image"
+    },
+    {
+     "path": "files/count-health.svg",
+     "bytes": 384,
+     "type": "image"
+    },
+    {
+     "path": "files/count-infra.svg",
+     "bytes": 382,
+     "type": "image"
+    },
+    {
+     "path": "files/count-kits.svg",
+     "bytes": 384,
+     "type": "image"
+    },
+    {
+     "path": "files/count-learning.svg",
+     "bytes": 384,
+     "type": "image"
+    },
+    {
+     "path": "files/count-mind.svg",
+     "bytes": 384,
+     "type": "image"
+    },
+    {
+     "path": "files/count-other.svg",
+     "bytes": 382,
+     "type": "image"
+    },
+    {
+     "path": "files/count-weft.svg",
+     "bytes": 382,
+     "type": "image"
+    },
+    {
+     "path": "files/crypto-kit.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/dance-fight.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/dashboard.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/daydoc.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/eon-commando.svg",
+     "bytes": 407,
+     "type": "image"
+    },
+    {
+     "path": "files/export-kit.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/faztest-fast-file-forge.svg",
+     "bytes": 429,
+     "type": "image"
+    },
+    {
+     "path": "files/feather.svg",
+     "bytes": 394,
+     "type": "image"
+    },
+    {
+     "path": "files/form-kit.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/frame-kit.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/game-kit.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/gentle-pediatrics-companion.svg",
+     "bytes": 437,
+     "type": "image"
+    },
+    {
+     "path": "files/hcs.svg",
+     "bytes": 386,
+     "type": "image"
+    },
+    {
+     "path": "files/heavenzip.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/helioprism.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/hellgate.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/hms.svg",
+     "bytes": 386,
+     "type": "image"
+    },
+    {
+     "path": "files/holistic.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/homoeopathic-materia-medica-repertory-json.svg",
+     "bytes": 468,
+     "type": "image"
+    },
+    {
+     "path": "files/idle-city-ages-of-growth.svg",
+     "bytes": 431,
+     "type": "image"
+    },
+    {
+     "path": "files/india.svg",
+     "bytes": 390,
+     "type": "image"
+    },
+    {
+     "path": "files/kiln.svg",
+     "bytes": 388,
+     "type": "image"
+    },
+    {
+     "path": "files/kinemorph.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/kinemotif.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/kitbox.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/kosh.svg",
+     "bytes": 388,
+     "type": "image"
+    },
+    {
+     "path": "files/lan-kit.svg",
+     "bytes": 394,
+     "type": "image"
+    },
+    {
+     "path": "files/large_globe.svg",
+     "bytes": 405,
+     "type": "image"
+    },
+    {
+     "path": "files/lexora.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/lm-kit.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/lockhtml.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/lofi-studio-pro.svg",
+     "bytes": 413,
+     "type": "image"
+    },
+    {
+     "path": "files/lumen.svg",
+     "bytes": 390,
+     "type": "image"
+    },
+    {
+     "path": "files/markdown-kit.svg",
+     "bytes": 407,
+     "type": "image"
+    },
+    {
+     "path": "files/materia-medica-builder.svg",
+     "bytes": 427,
+     "type": "image"
+    },
+    {
+     "path": "files/matneo.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/ml-kit.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/mnemosyne-companion.svg",
+     "bytes": 421,
+     "type": "image"
+    },
+    {
+     "path": "files/mood-mixer.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/motion-kit.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/music.svg",
+     "bytes": 390,
+     "type": "image"
+    },
+    {
+     "path": "files/musicgen.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/mychrome.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/neo.svg",
+     "bytes": 386,
+     "type": "image"
+    },
+    {
+     "path": "files/neon-engine.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/neon-games.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/neon-runner.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/neon-velocity.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/neonboom.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/nidhi.svg",
+     "bytes": 390,
+     "type": "image"
+    },
+    {
+     "path": "files/nodus.svg",
+     "bytes": 390,
+     "type": "image"
+    },
+    {
+     "path": "files/offline-pdf-toolkit.svg",
+     "bytes": 421,
+     "type": "image"
+    },
+    {
+     "path": "files/open-materia-medica.svg",
+     "bytes": 421,
+     "type": "image"
+    },
+    {
+     "path": "files/optical-kit.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/pico.svg",
+     "bytes": 388,
+     "type": "image"
+    },
+    {
+     "path": "files/planner-pro.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/profile-kit.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/raylib-starter.svg",
+     "bytes": 408,
+     "type": "image"
+    },
+    {
+     "path": "files/read-live-transform-app.svg",
+     "bytes": 429,
+     "type": "image"
+    },
+    {
+     "path": "files/remedy-finder.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/remedy-relationship-explorer.svg",
+     "bytes": 439,
+     "type": "image"
+    },
+    {
+     "path": "files/repertorium-publicum.svg",
+     "bytes": 423,
+     "type": "image"
+    },
+    {
+     "path": "files/repertory-kit.svg",
+     "bytes": 406,
+     "type": "image"
+    },
+    {
+     "path": "files/repertory-reader.svg",
+     "bytes": 415,
+     "type": "image"
+    },
+    {
+     "path": "files/retro-strike.svg",
+     "bytes": 404,
+     "type": "image"
+    },
+    {
+     "path": "files/saga-vn-engine.svg",
+     "bytes": 411,
+     "type": "image"
+    },
+    {
+     "path": "files/savehorse.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/scrap-and-gun.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/seance.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/search-kit.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/skills.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/skin-case-tracker.svg",
+     "bytes": 417,
+     "type": "image"
+    },
+    {
+     "path": "files/smartbill-app.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/smartnote-scheduler.svg",
+     "bytes": 421,
+     "type": "image"
+    },
+    {
+     "path": "files/smartnotes.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/smlz.svg",
+     "bytes": 388,
+     "type": "image"
+    },
+    {
+     "path": "files/sorex.svg",
+     "bytes": 390,
+     "type": "image"
+    },
+    {
+     "path": "files/sorta.svg",
+     "bytes": 390,
+     "type": "image"
+    },
+    {
+     "path": "files/srs-kit.svg",
+     "bytes": 394,
+     "type": "image"
+    },
+    {
+     "path": "files/sui.svg",
+     "bytes": 386,
+     "type": "image"
+    },
+    {
+     "path": "files/taskmeet.svg",
+     "bytes": 396,
+     "type": "image"
+    },
+    {
+     "path": "files/tessera-app.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/tessera.svg",
+     "bytes": 394,
+     "type": "image"
+    },
+    {
+     "path": "files/the-symphony-companion.svg",
+     "bytes": 427,
+     "type": "image"
+    },
+    {
+     "path": "files/the_browser.svg",
+     "bytes": 405,
+     "type": "image"
+    },
+    {
+     "path": "files/today-card.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/tokens-kit.svg",
+     "bytes": 400,
+     "type": "image"
+    },
+    {
+     "path": "files/toolworks.svg",
+     "bytes": 401,
+     "type": "image"
+    },
+    {
+     "path": "files/ttb.svg",
+     "bytes": 386,
+     "type": "image"
+    },
+    {
+     "path": "files/ui-kit.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/ultimate-windows-optimizer.svg",
+     "bytes": 436,
+     "type": "image"
+    },
+    {
+     "path": "files/unirep.svg",
+     "bytes": 392,
+     "type": "image"
+    },
+    {
+     "path": "files/unstoppable-mind-companion.svg",
+     "bytes": 435,
+     "type": "image"
+    },
+    {
+     "path": "files/volumen.svg",
+     "bytes": 394,
+     "type": "image"
+    },
+    {
+     "path": "files/web-kit.svg",
+     "bytes": 394,
+     "type": "image"
+    },
+    {
+     "path": "files/weft8-classroom.svg",
+     "bytes": 413,
+     "type": "image"
+    },
+    {
+     "path": "files/weft8-compare.svg",
+     "bytes": 409,
+     "type": "image"
+    },
+    {
+     "path": "files/weft8-hardware.svg",
+     "bytes": 411,
+     "type": "image"
+    },
+    {
+     "path": "files/weft8-kit.svg",
+     "bytes": 398,
+     "type": "image"
+    },
+    {
+     "path": "files/whispering-body-first-aid.svg",
+     "bytes": 433,
+     "type": "image"
+    },
+    {
+     "path": "files/widgets-kit.svg",
+     "bytes": 402,
+     "type": "image"
+    },
+    {
+     "path": "files/ziptastic.svg",
+     "bytes": 398,
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "slug": "hellgate-art",
+   "name": "Hellgate \u2014 key art and screens",
+   "collection": "own",
+   "path": "own/hellgate-art",
+   "licence": "PolyForm-Noncommercial-1.0.0",
+   "licence_url": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "licence_file": "../../LICENSE-PolyForm-Noncommercial-1.0.0.md",
+   "source": "https://github.com/drsamonline/Hellgate",
+   "author": "Dr Sohil Momin",
+   "version": "",
+   "added": "2026-12-02",
+   "tags": [
+    "2d",
+    "webp",
+    "svg",
+    "arena-fps",
+    "key-art",
+    "doom-like"
+   ],
+   "notes": "",
+   "description": "# Hellgate \u2014 key art and screens\n\nKey art for *Hellgate*, a Doom-style 2.5D arena shooter: title screen, arena,\nboss, class select, combat, exit, grove, intro, map, rocket, status and a mobile\nlayout \u2014 each as WebP \u2014 plus the banner and the arena map as SVG.\n\nThe game itself generates its textures at runtime, so these are presentation art\nrather than in-engine textures. They work as a splash screen, a store listing, a\nREADME banner or a reference for the game's palette: rust, ember and cold iron.\n\n## Licence\n\n**PolyForm Noncommercial 1.0.0** \u2014 free for personal, educational and other noncommercial use. Commercial use needs a separate licence from the author. Full text: [LICENSE-PolyForm-Noncommercial-1.0.0.md](../../LICENSE-PolyForm-Noncommercial-1.0.0.md).\n\n**Provenance.** This art was made by the repository owner and previously lived in the source repository above, where it carried an *all-rights-reserved* notice. It is relicensed here, by the author, under PolyForm Noncommercial 1.0.0 \u2014 that grant applies to this folder only.\n\n## Contents\n\n14 files \u00b7 0.6 MB",
+   "file_count": 14,
+   "total_bytes": 570061,
+   "types": {
+    "image": 14
+   },
+   "files": [
+    {
+     "path": "files/arena.webp",
+     "bytes": 80152,
+     "type": "image"
+    },
+    {
+     "path": "files/banner.svg",
+     "bytes": 3177,
+     "type": "image"
+    },
+    {
+     "path": "files/boss.webp",
+     "bytes": 39312,
+     "type": "image"
+    },
+    {
+     "path": "files/class.webp",
+     "bytes": 18014,
+     "type": "image"
+    },
+    {
+     "path": "files/combat.webp",
+     "bytes": 91016,
+     "type": "image"
+    },
+    {
+     "path": "files/exit.webp",
+     "bytes": 56972,
+     "type": "image"
+    },
+    {
+     "path": "files/grove.webp",
+     "bytes": 63248,
+     "type": "image"
+    },
+    {
+     "path": "files/intro.webp",
+     "bytes": 15524,
+     "type": "image"
+    },
+    {
+     "path": "files/map.svg",
+     "bytes": 6492,
+     "type": "image"
+    },
+    {
+     "path": "files/map.webp",
+     "bytes": 13896,
+     "type": "image"
+    },
+    {
+     "path": "files/mobile.webp",
+     "bytes": 56538,
+     "type": "image"
+    },
+    {
+     "path": "files/rocket.webp",
+     "bytes": 92512,
+     "type": "image"
+    },
+    {
+     "path": "files/status.webp",
+     "bytes": 14710,
+     "type": "image"
+    },
+    {
+     "path": "files/title.webp",
+     "bytes": 18498,
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "slug": "retro-strike-branding",
+   "name": "Retro Strike \u2014 branding",
+   "collection": "own",
+   "path": "own/retro-strike-branding",
+   "licence": "PolyForm-Noncommercial-1.0.0",
+   "licence_url": "https://polyformproject.org/licenses/noncommercial/1.0.0/",
+   "licence_file": "../../LICENSE-PolyForm-Noncommercial-1.0.0.md",
+   "source": "https://github.com/drsamonline/retro-strike",
+   "author": "Dr Sohil Momin",
+   "version": "",
+   "added": "2026-12-02",
+   "tags": [
+    "2d",
+    "png",
+    "logo",
+    "banner",
+    "branding",
+    "retro"
+   ],
+   "notes": "",
+   "description": "# Retro Strike \u2014 branding\n\nThe logo and banner for *Retro Strike*, a single-file retro third-person\nshooter. Two files: a square-ish logo on transparency and a wide banner for a\nrepository header or store card.\n\nThe in-game art for that project is procedural \u2014 generated by the software\nrenderer at runtime \u2014 so these two files are the whole of its static art.\n\n## Licence\n\n**PolyForm Noncommercial 1.0.0** \u2014 free for personal, educational and other noncommercial use. Commercial use needs a separate licence from the author. Full text: [LICENSE-PolyForm-Noncommercial-1.0.0.md](../../LICENSE-PolyForm-Noncommercial-1.0.0.md).\n\n**Provenance.** This art was made by the repository owner and previously lived in the source repository above, where it carried an *all-rights-reserved* notice. It is relicensed here, by the author, under PolyForm Noncommercial 1.0.0 \u2014 that grant applies to this folder only.\n\n## Contents\n\n2 files \u00b7 0.1 MB",
+   "file_count": 2,
+   "total_bytes": 62983,
+   "types": {
+    "image": 2
+   },
+   "files": [
+    {
+     "path": "files/banner.png",
+     "bytes": 60847,
+     "type": "image"
+    },
+    {
+     "path": "files/logo.png",
+     "bytes": 2136,
+     "type": "image"
+    }
+   ]
+  }
+ ]
+}
