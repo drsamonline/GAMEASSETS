@@ -1,0 +1,20 @@
+{
+ "slug": "retro-strike-branding",
+ "source_repo": "https://github.com/drsamonline/retro-strike",
+ "file_count": 2,
+ "total_bytes": 62983,
+ "files": [
+  {
+   "path": "logo.png",
+   "bytes": 2136,
+   "sha256": "3d67ba09debc95d692d151e6b59c8914d5abe9417a337124c6a96ec3c5abd2d6",
+   "origin": "retro-strike/assets/logo.png"
+  },
+  {
+   "path": "banner.png",
+   "bytes": 60847,
+   "sha256": "afb8c4b80c747817f96f3a7eba353d8ffeb910fd49f690b58d9d69b220b3877e",
+   "origin": "retro-strike/assets/banner.png"
+  }
+ ]
+}
