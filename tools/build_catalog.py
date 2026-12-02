@@ -193,6 +193,12 @@ def main():
             flat.setdefault(f["type"], []).append(
                 (e["collection"], e["slug"], e["licence"], f["path"], f["bytes"], e["path"]))
 
+    # drop stale type indexes from a previous run
+    keep = {f"{t}.md" for t in flat} | {"README.md"}
+    for stale in bt.glob("*.md"):
+        if stale.name not in keep:
+            stale.unlink()
+
     index = {}
     for t, rows in sorted(flat.items()):
         rows.sort(key=lambda r: (r[0], r[1], r[3]))
