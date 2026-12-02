@@ -7,6 +7,7 @@ in under a minute and its licence is never a guess.
 Every folder carries the licence that actually applies to the files inside it.
 Nothing here is relicensed on someone else's behalf.
 
+- **[INDEX.md](INDEX.md)** — every kit in **both** repositories on one page, with a "start from what you need" table.
 - **[CATALOG.md](CATALOG.md)** — every collection, its licence, file count and size.
 - **[by-type/](by-type/README.md)** — the same files indexed by type instead of by collection.
 - **[catalog.json](catalog.json)** — the whole catalogue as JSON, for scripts.
