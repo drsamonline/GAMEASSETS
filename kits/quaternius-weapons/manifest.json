@@ -1,0 +1,1974 @@
+{
+ "slug": "quaternius-weapons",
+ "archive": "GAMEASSETS.7z (14 volumes)",
+ "kit_folder_in_archive": "drive-download-20261202T091121Z-1-001",
+ "file_count": 393,
+ "total_bytes": 59544249,
+ "files": [
+  {
+   "path": "License.txt",
+   "bytes": 364,
+   "sha256": "83d8959f9fc56353ed571fbe2dc52e4bcd64508e2399501cd45ac2ce3df0bf8c"
+  },
+  {
+   "path": "Preview.jpg",
+   "bytes": 144988,
+   "sha256": "0a6b3df534f4723926157fb18e4ceb8eb46941f973f14af4c3ef8114a299ee04"
+  },
+  {
+   "path": "Guns/Blends/AR_1.blend",
+   "bytes": 691428,
+   "sha256": "ad792f7ad58d28e840f0f125e6e13610df30182a5d40c4097c5f29774222a52e"
+  },
+  {
+   "path": "Guns/Blends/AR_2.blend",
+   "bytes": 717800,
+   "sha256": "945ff4392debde991e6b48f89b2634b863e25dc65edfbf39efb3665e6119f912"
+  },
+  {
+   "path": "Guns/Blends/AR_3.blend",
+   "bytes": 704668,
+   "sha256": "be934b999aa28e58facd67638388d79ef7b4f64261a9e2bf85cffec92dc36bef"
+  },
+  {
+   "path": "Guns/Blends/AR_4.blend",
+   "bytes": 783620,
+   "sha256": "bc8fbe5561d44bfd78a833d4acc9b4ca22af71b3ec0b9907bae7762c9a0049e9"
+  },
+  {
+   "path": "Guns/Blends/AR_5.blend",
+   "bytes": 662100,
+   "sha256": "03234efaad3a641dbfc325b1b888709f20b829a6a08dd2aa6f29ef96f71923e9"
+  },
+  {
+   "path": "Guns/Blends/AR_6.blend",
+   "bytes": 743052,
+   "sha256": "476433e5b24fba4bc3c82af35768307df4020875e34dae322d7a494ff402fbcc"
+  },
+  {
+   "path": "Guns/Blends/Crossbow_1.blend",
+   "bytes": 689216,
+   "sha256": "8c940ad55a702e8f6b660a8d9684f674ce4f08fab4e2197eae6036531e105112"
+  },
+  {
+   "path": "Guns/Blends/Crossbow_2.blend",
+   "bytes": 648660,
+   "sha256": "81f611fb2e530ffb16cf98386e6f545a3661948b3348c42c53e10a78ce3c245d"
+  },
+  {
+   "path": "Guns/Blends/Grenade.blend",
+   "bytes": 600408,
+   "sha256": "4a8e864f4c66a22c3849826b657a292cfff6f643e8a8444b129aaca570c733b0"
+  },
+  {
+   "path": "Guns/Blends/Grenade_1.blend",
+   "bytes": 647388,
+   "sha256": "5165101aee85b67664f7e193a916e0f248e8f7ce34d66e43c6e30f76894ff373"
+  },
+  {
+   "path": "Guns/Blends/Grenade_2.blend",
+   "bytes": 685044,
+   "sha256": "5eeacd8c4a49a6ec9d04561cc389e8469e238ba0746453ff5da2aea07f98dd8d"
+  },
+  {
+   "path": "Guns/Blends/Grenade_3.blend",
+   "bytes": 708364,
+   "sha256": "8c039b71ee58eb3f7a0b271871220ad4e6877b5d1ec23dd36b13ccacf43ebb0f"
+  },
+  {
+   "path": "Guns/Blends/Pistol_1.blend",
+   "bytes": 663012,
+   "sha256": "032f4db0a6b8ae37c0e86ad71d758bf274139a2c0a7a693db85034de90fbc2f5"
+  },
+  {
+   "path": "Guns/Blends/Pistol_2.blend",
+   "bytes": 636228,
+   "sha256": "cf4835a246e3672edef8354a33294bc4aa615caa466d1c69f6bbfe02125c7844"
+  },
+  {
+   "path": "Guns/Blends/Pistol_3.blend",
+   "bytes": 675272,
+   "sha256": "7b0081321c6f6ce55a3852d92c1656bd095cdffb5879d7a6f9894b6adefd2884"
+  },
+  {
+   "path": "Guns/Blends/SMG_1.blend",
+   "bytes": 684504,
+   "sha256": "4f171a9df7374ed7f21f9a204bda2a4b01ffad8cfd999b301d8d86b60d6d2bda"
+  },
+  {
+   "path": "Guns/Blends/SMG_2.blend",
+   "bytes": 689724,
+   "sha256": "5a95e381d8aab84a9e99ffb40b64821c68550fad1e3e1232c1664888be189b50"
+  },
+  {
+   "path": "Guns/Blends/Sniper_1.blend",
+   "bytes": 754952,
+   "sha256": "f4c0c36a175874ce4d71032b6df1ebb8dd2734b64713b961940465d78300b8d5"
+  },
+  {
+   "path": "Guns/Blends/Sniper_2.blend",
+   "bytes": 673160,
+   "sha256": "37a2f6e82c46df4c380f6f3a24c370edc60e3eca7c1105b562f9bb7997c72604"
+  },
+  {
+   "path": "Guns/Blends/Sniper_3.blend",
+   "bytes": 783672,
+   "sha256": "402df1be147f1058dcf4d982e0f6add6c49020887e067d7fc66080721a4ef314"
+  },
+  {
+   "path": "Guns/FBX/AR_1.fbx",
+   "bytes": 69884,
+   "sha256": "3d2e58f6d89a9aedf2e25f769ca4c3dfd3981d0fa5ecbf0ebbd37c6c2da196b7"
+  },
+  {
+   "path": "Guns/FBX/AR_2.fbx",
+   "bytes": 87308,
+   "sha256": "ff93eca911a1897fd1882f716a52b365546e440eb12cb6335938a547f80167f0"
+  },
+  {
+   "path": "Guns/FBX/AR_3.fbx",
+   "bytes": 73436,
+   "sha256": "ea240ab675f5f5f1e7687621182c76c121b52f18894b77751e3c07267d440914"
+  },
+  {
+   "path": "Guns/FBX/AR_4.fbx",
+   "bytes": 104124,
+   "sha256": "09609c05fd6a47ab39356ab0cac1b34f428800352de6921ca0587c7c67cd03a9"
+  },
+  {
+   "path": "Guns/FBX/AR_5.fbx",
+   "bytes": 62476,
+   "sha256": "4e617da0965a21ab654bd50a8d4a6b8f671eeed285f51e0a4f6cfbe13a1b353d"
+  },
+  {
+   "path": "Guns/FBX/AR_6.fbx",
+   "bytes": 95468,
+   "sha256": "bf8291c5e4912ff7c6449f0b4db1b29ac77e6e05e63cebd3f4b742330be6b072"
+  },
+  {
+   "path": "Guns/FBX/Crossbow_1.fbx",
+   "bytes": 68716,
+   "sha256": "efd1e2663096892d7e0e85ad1ec36b1e63bfb9c70dab298a40ef81804deda39e"
+  },
+  {
+   "path": "Guns/FBX/Crossbow_2.fbx",
+   "bytes": 54124,
+   "sha256": "44a4638042edbf97c32214bca5f758fb19e636a33eb09ccb22a196ac01d32719"
+  },
+  {
+   "path": "Guns/FBX/Grenade.fbx",
+   "bytes": 32492,
+   "sha256": "499a374f47e17fdd62c278f4baa2f4a7547bee2713254b0f73904819fa7de42e"
+  },
+  {
+   "path": "Guns/FBX/Grenade_1.fbx",
+   "bytes": 47596,
+   "sha256": "4ea344438675ccd30e68452d1678e104611a1aa4b7a64eba88450555f80494b3"
+  },
+  {
+   "path": "Guns/FBX/Grenade_2.fbx",
+   "bytes": 69932,
+   "sha256": "99006c3eeccbba8f6eb09ff53a3777c211c3c2bff1e84d3545a8f7aa74aba2b9"
+  },
+  {
+   "path": "Guns/FBX/Grenade_3.fbx",
+   "bytes": 80540,
+   "sha256": "42e68086ddcf3e7eaf16e44f0ba0a3bb45792b78fde12abff9c7809a18fbcb87"
+  },
+  {
+   "path": "Guns/FBX/Pistol_1.fbx",
+   "bytes": 62188,
+   "sha256": "900e5eaf56065b2fe9870057f3ac01a74e5eba0e9d2193f05883200387c65617"
+  },
+  {
+   "path": "Guns/FBX/Pistol_2.fbx",
+   "bytes": 47564,
+   "sha256": "5e3733b1b13118da7ae43d983b8f3313331dec0273e44280391d0943ef6b8c5c"
+  },
+  {
+   "path": "Guns/FBX/Pistol_3.fbx",
+   "bytes": 63372,
+   "sha256": "9c3cfcb4cea7ac80f1da9df4241a02b854a30c6d4001a88a1df5fd117a77048d"
+  },
+  {
+   "path": "Guns/FBX/SMG_1.fbx",
+   "bytes": 68588,
+   "sha256": "bfc6d56c6de1ddfc66e634b8b7e2090432b969b99e22f97d61cecea8a8df8f3d"
+  },
+  {
+   "path": "Guns/FBX/SMG_2.fbx",
+   "bytes": 71724,
+   "sha256": "203a9ae39194f8210a5f914b20dc6b386b9ec04e3825d5dd1cb79a7a238a7b52"
+  },
+  {
+   "path": "Guns/FBX/Sniper_1.fbx",
+   "bytes": 103388,
+   "sha256": "9f72384939989bf34850f4815d9bfe42f75a0a3fd4b76f74788d16ce3974f432"
+  },
+  {
+   "path": "Guns/FBX/Sniper_2.fbx",
+   "bytes": 62060,
+   "sha256": "cf5f0a1f8017cdfac4a8d74a460d283aac8001a0c96901df5ccbed3781c23111"
+  },
+  {
+   "path": "Guns/FBX/Sniper_3.fbx",
+   "bytes": 118508,
+   "sha256": "d04f18979b09720ff15ed2ce1ba0a99170fcc490111c8dcf2fef2da98b051b46"
+  },
+  {
+   "path": "Guns/glTF/AR_1.gltf",
+   "bytes": 132735,
+   "sha256": "d544370f22d26cd64f62867c074f1b46ffec4d30107da2cddba8e8fab21013b9"
+  },
+  {
+   "path": "Guns/glTF/AR_2.gltf",
+   "bytes": 132233,
+   "sha256": "ba3bc7e13fdc9d72927fec06d5b2fd810a6a86da296f8ef993dfef339efa51e0"
+  },
+  {
+   "path": "Guns/glTF/AR_3.gltf",
+   "bytes": 141233,
+   "sha256": "219a9518274fe96505ea33aa7c4cbadcbbcf6acfcc19d5b4ecc811d5383802c3"
+  },
+  {
+   "path": "Guns/glTF/AR_4.gltf",
+   "bytes": 263978,
+   "sha256": "67cfb75b6760b0fd376bd63dedefd7226280af7833e771032bd299569d682964"
+  },
+  {
+   "path": "Guns/glTF/AR_5.gltf",
+   "bytes": 89675,
+   "sha256": "76551c3e41095640e52508e8f513411ae4db30b3f6a7ce35b8e046b4b0ce57d5"
+  },
+  {
+   "path": "Guns/glTF/AR_6.gltf",
+   "bytes": 141803,
+   "sha256": "25552b020fbb7ff5d027496c5ad06cefaabc40d2dd1144f190ccf1632ef7b72c"
+  },
+  {
+   "path": "Guns/glTF/Crossbow_1.gltf",
+   "bytes": 147891,
+   "sha256": "752fa092aa201d45bc911cef93b95cbbde63060850efa0559add307fb1efb1f2"
+  },
+  {
+   "path": "Guns/glTF/Crossbow_2.gltf",
+   "bytes": 98405,
+   "sha256": "dfd7330b3cde17da5a876d4b5cc981b0f1a7ae4b6ef88ee11a82e843f74d987a"
+  },
+  {
+   "path": "Guns/glTF/Grenade.gltf",
+   "bytes": 43638,
+   "sha256": "e245afc1691e2388efb0d0a98e8b9d8163b12b551a22e82b104b591152834ac1"
+  },
+  {
+   "path": "Guns/glTF/Grenade_1.gltf",
+   "bytes": 96663,
+   "sha256": "e159cb05d26c7f1e68cdaedd3cc68aecd2c44e11b6480fb0464bf1dac04bcbd6"
+  },
+  {
+   "path": "Guns/glTF/Grenade_2.gltf",
+   "bytes": 115686,
+   "sha256": "d04f68c677fc4d1560efffbdb90a1d3ceb2b0ba7a4c8301710e6bb8999c3d75d"
+  },
+  {
+   "path": "Guns/glTF/Grenade_3.gltf",
+   "bytes": 129804,
+   "sha256": "66a5e22c97ab5d91219e303d46cbfaee1404b56ad5b7822ce288a93e5ae48c54"
+  },
+  {
+   "path": "Guns/glTF/Pistol_1.gltf",
+   "bytes": 96543,
+   "sha256": "3f8578a7de94c9c7ec0d633b667891f399f60bfe609340b302da7f4de41b3d9b"
+  },
+  {
+   "path": "Guns/glTF/Pistol_2.gltf",
+   "bytes": 75603,
+   "sha256": "37c0858f52e7637e7c0df405f6fab7ec2e9d42fb9fd181a464381ca23eb3d6c1"
+  },
+  {
+   "path": "Guns/glTF/Pistol_3.gltf",
+   "bytes": 119927,
+   "sha256": "fd7a4982227f7cf62d35c229d4851e513333001cb7e18477ed603ff291508394"
+  },
+  {
+   "path": "Guns/glTF/SMG_1.gltf",
+   "bytes": 113544,
+   "sha256": "be12fe781fcddef679611acc50bee5ea39f9de757bbf26ac01829cbe9ab9c519"
+  },
+  {
+   "path": "Guns/glTF/SMG_2.gltf",
+   "bytes": 122986,
+   "sha256": "811410113e8ba6b86da40a4e9bb12c84d5b7d6a855fe1d735d365aba23a2ef3e"
+  },
+  {
+   "path": "Guns/glTF/Sniper_1.gltf",
+   "bytes": 168475,
+   "sha256": "6f4eff03141d3ea310592105e4f16144bb2f8e542a0d3b00b19814c04b502fa5"
+  },
+  {
+   "path": "Guns/glTF/Sniper_2.gltf",
+   "bytes": 113393,
+   "sha256": "d4862f39e5ecd41e576f61621011f38caa7f76b9f6f1bbd95035d2b5aa10e7bf"
+  },
+  {
+   "path": "Guns/glTF/Sniper_3.gltf",
+   "bytes": 192219,
+   "sha256": "98115ef6f6ef59ed573f884098964cce4ad221c574844b97b5d51de310181748"
+  },
+  {
+   "path": "Guns/OBJ/AR_1.mtl",
+   "bytes": 763,
+   "sha256": "6dc6e55ad5161aa98577006ce9120c3c746c7efec3aa970a5b05b015ca8cf070"
+  },
+  {
+   "path": "Guns/OBJ/AR_1.obj",
+   "bytes": 110478,
+   "sha256": "7d02c4c96b9824f0c9f40b6ca2e93ee4f27c6ff50826e0dc0bc9413269b05315"
+  },
+  {
+   "path": "Guns/OBJ/AR_2.mtl",
+   "bytes": 763,
+   "sha256": "1c7f3c8ffb08722708bb0967740bbc2ed2fc3c787905b0890849a0f49af22a26"
+  },
+  {
+   "path": "Guns/OBJ/AR_2.obj",
+   "bytes": 148776,
+   "sha256": "b97605d0ba7aa78e018907858b027d800952288b9d2457ac4fa16bea3350fd9b"
+  },
+  {
+   "path": "Guns/OBJ/AR_3.mtl",
+   "bytes": 763,
+   "sha256": "096882bbf4f9389eefd9f4c22b81f4c9ba4eace8e0c01cf1323b3bda33ae0c94"
+  },
+  {
+   "path": "Guns/OBJ/AR_3.obj",
+   "bytes": 117590,
+   "sha256": "57052eda3d1836120aa10dc16f445c7e9218ee244c5d52b3f6111d92967cafc2"
+  },
+  {
+   "path": "Guns/OBJ/AR_4.mtl",
+   "bytes": 763,
+   "sha256": "fdb92b295ea01556cb49a4b6bd957607912f993b2e0a6d3c312bd911cb4e67db"
+  },
+  {
+   "path": "Guns/OBJ/AR_4.obj",
+   "bytes": 205279,
+   "sha256": "cb25dbe8015f736d63dec2c84680e31190563996b2ebeb42c4a239ccc512238b"
+  },
+  {
+   "path": "Guns/OBJ/AR_5.mtl",
+   "bytes": 763,
+   "sha256": "b05f976fb53e0b460f6dfc8c8fd7141781fdca63da7344f23d626e2f80538d18"
+  },
+  {
+   "path": "Guns/OBJ/AR_5.obj",
+   "bytes": 94231,
+   "sha256": "29df2f7e0490fa05e65f4858c48ecd4bd5c7c9df0a53217e326566e5430213d1"
+  },
+  {
+   "path": "Guns/OBJ/AR_6.mtl",
+   "bytes": 763,
+   "sha256": "8d04fa139edfc381a0308bb7e7335f748657f2beffb6870d84c9aa9ac98b978b"
+  },
+  {
+   "path": "Guns/OBJ/AR_6.obj",
+   "bytes": 166281,
+   "sha256": "a257c3b3c0ff7abf8e894e6d666a52ee586a5c1c4a1b0a0775aed772d014f192"
+  },
+  {
+   "path": "Guns/OBJ/Crossbow_1.mtl",
+   "bytes": 769,
+   "sha256": "99474990ef0b7efb6fdac78c829289d57d4a07c75166d1e2dccf7a703d13b8e6"
+  },
+  {
+   "path": "Guns/OBJ/Crossbow_1.obj",
+   "bytes": 116643,
+   "sha256": "933ef6fa2af4a99e85996a85675b7f842f2bf99b42c517003fe102c94264b5a7"
+  },
+  {
+   "path": "Guns/OBJ/Crossbow_2.mtl",
+   "bytes": 769,
+   "sha256": "3ca124ecd40f37488b61c749d48ee0a4484052cfebca65470edaf3dc2dbc1ba1"
+  },
+  {
+   "path": "Guns/OBJ/Crossbow_2.obj",
+   "bytes": 85780,
+   "sha256": "078d48fe925eb1cba7f8cea37ef0441dec229157a3f2809fbc1df4b330c84793"
+  },
+  {
+   "path": "Guns/OBJ/Grenade.mtl",
+   "bytes": 766,
+   "sha256": "8c60a857e3de3760d95ace99dfe2fd4f1543ae22c47bd80d305d3088fa235291"
+  },
+  {
+   "path": "Guns/OBJ/Grenade.obj",
+   "bytes": 36543,
+   "sha256": "75e4f314e96a6cb45d9025c31e1f92461ae5b1ddb3d2f3d379a89cd880794e3c"
+  },
+  {
+   "path": "Guns/OBJ/Grenade_1.mtl",
+   "bytes": 768,
+   "sha256": "9fbef65eb84f341d5042e10bdd0ea8881a10e4945033bd28b614474f986e5f6a"
+  },
+  {
+   "path": "Guns/OBJ/Grenade_1.obj",
+   "bytes": 69148,
+   "sha256": "c63d2eeea99d7e73c1aa788db0b9dfeb06d75f33a8cf1011d673d6eb9fe5015d"
+  },
+  {
+   "path": "Guns/OBJ/Grenade_2.mtl",
+   "bytes": 768,
+   "sha256": "27a8a4868a7f3cd09e766539aebcc1c5eb2b13c3380fe07b6dc492e7f1e8e96f"
+  },
+  {
+   "path": "Guns/OBJ/Grenade_2.obj",
+   "bytes": 118083,
+   "sha256": "faad8b4bf0884f15841312c2fd7cc6cdcaeda2083710277cf1b76f44acd5fe34"
+  },
+  {
+   "path": "Guns/OBJ/Grenade_3.mtl",
+   "bytes": 768,
+   "sha256": "c7a70ff789633eecc2fa7ae725f1ef8668707a6970bc719a67c0079d8d79375e"
+  },
+  {
+   "path": "Guns/OBJ/Grenade_3.obj",
+   "bytes": 132216,
+   "sha256": "a57e0865a237337fa88a04c147a26dd83e7b79a657765077a54e26a027575973"
+  },
+  {
+   "path": "Guns/OBJ/Pistol_1.mtl",
+   "bytes": 767,
+   "sha256": "bf79a4ff454b916a5784163e11a3965a05881fd6792547fdc72454a131c18e90"
+  },
+  {
+   "path": "Guns/OBJ/Pistol_1.obj",
+   "bytes": 100688,
+   "sha256": "301811f75f80c07eeeaaa81205f1d745c97c7dfc36703ea43467a3bdd6f8ccc7"
+  },
+  {
+   "path": "Guns/OBJ/Pistol_2.mtl",
+   "bytes": 767,
+   "sha256": "8810589b7a8cf78353c70550c723be25e5412c4c3af8b389a58b548248daa316"
+  },
+  {
+   "path": "Guns/OBJ/Pistol_2.obj",
+   "bytes": 63129,
+   "sha256": "7cd3d206de92b68d804760b9a54f9a0b8fe8a491cacca346709fb5c81d1a0b9b"
+  },
+  {
+   "path": "Guns/OBJ/Pistol_3.mtl",
+   "bytes": 767,
+   "sha256": "7d693153f2f97b098d4847f134cdb752ced207843cba92a480a78219d156c4a4"
+  },
+  {
+   "path": "Guns/OBJ/Pistol_3.obj",
+   "bytes": 101080,
+   "sha256": "72e37a75ca15530d12361b987acac231aecd8e553155a55e08b4128735bc6a3b"
+  },
+  {
+   "path": "Guns/OBJ/SMG_1.mtl",
+   "bytes": 764,
+   "sha256": "6bec1655931615244c6269fcfe1eebbbc9bab3283a9f129c13a46901bd177c36"
+  },
+  {
+   "path": "Guns/OBJ/SMG_1.obj",
+   "bytes": 114184,
+   "sha256": "e65de15e6340600718486a0e4c38c637dc4808bbfec34f46dd45ff9e57d074ec"
+  },
+  {
+   "path": "Guns/OBJ/SMG_2.mtl",
+   "bytes": 764,
+   "sha256": "dc9c5a6fe1ab870ae0bb4381393505113554594d5273c4a4c713de13a9159dad"
+  },
+  {
+   "path": "Guns/OBJ/SMG_2.obj",
+   "bytes": 126759,
+   "sha256": "9633f4648b1cb2ba683e435e16c25d5c3ffa721be634a0f1c83a80dc43c3696c"
+  },
+  {
+   "path": "Guns/OBJ/Sniper_1.mtl",
+   "bytes": 767,
+   "sha256": "421c39b26f427e387cf73694a25150956da0da48c492daef26550f7f7f47d056"
+  },
+  {
+   "path": "Guns/OBJ/Sniper_1.obj",
+   "bytes": 182141,
+   "sha256": "968fe1b7c5bab650a425c6e0605e06bc059aa8df79f7697871a044c014ef73fc"
+  },
+  {
+   "path": "Guns/OBJ/Sniper_2.mtl",
+   "bytes": 767,
+   "sha256": "88a66efd16be6a300b98890b3c5084f33a2dc3bb2da12f457367e780c3c7a3a5"
+  },
+  {
+   "path": "Guns/OBJ/Sniper_2.obj",
+   "bytes": 101136,
+   "sha256": "2abc4cb5458016d363e2352d1c3481ada6a7e81908999e437f891aa153c5e15d"
+  },
+  {
+   "path": "Guns/OBJ/Sniper_3.mtl",
+   "bytes": 767,
+   "sha256": "c8de1bc807e66e08b21f71180af3ffe0b88611f8adebf70f344074a24b30a7ae"
+  },
+  {
+   "path": "Guns/OBJ/Sniper_3.obj",
+   "bytes": 215833,
+   "sha256": "2f8873e3415762640a91534cac6677a0ac4627cd67809158a6d1021fefdd7202"
+  },
+  {
+   "path": "Modular Parts/Blends/Barrel_AR_1.blend",
+   "bytes": 614484,
+   "sha256": "3f1ee157a122dbd72f0b3bbbd395b076dbb1a6af4cfe9e49381ab53660583c3b"
+  },
+  {
+   "path": "Modular Parts/Blends/Barrel_AR_3.blend",
+   "bytes": 614772,
+   "sha256": "a055ad41b1c435d972134cdaaaa9e91683889f9762085695ed945b5f8bc8ee73"
+  },
+  {
+   "path": "Modular Parts/Blends/Barrel_Grenade_1.blend",
+   "bytes": 594900,
+   "sha256": "bc10e7e559f5d846b95df9013e0ad4448ef88a82cc6dd1c1ccb8e9a5772d2f61"
+  },
+  {
+   "path": "Modular Parts/Blends/Barrel_Pistol_1.blend",
+   "bytes": 542808,
+   "sha256": "53a7fc340722d49ac0585647b5b05ffcaddf7e351a1c16e5ec7086c5ba030b8c"
+  },
+  {
+   "path": "Modular Parts/Blends/Barrel_Pistol_2.blend",
+   "bytes": 589196,
+   "sha256": "ddd2354dded51b66620603abb97a81df67c2c4d470abad2ffddf2ff616880116"
+  },
+  {
+   "path": "Modular Parts/Blends/Barrel_Single.blend",
+   "bytes": 538444,
+   "sha256": "181f26974c9bb8fb8ad1f521442d7ac39505635fb48f4bde755226e081824e03"
+  },
+  {
+   "path": "Modular Parts/Blends/Barrel_Sniper_1.blend",
+   "bytes": 546900,
+   "sha256": "24369e6bee5963314e03452e709dcb707019e18546a5867eb82d450c1fcf7202"
+  },
+  {
+   "path": "Modular Parts/Blends/Barrel_Sniper_2.blend",
+   "bytes": 526688,
+   "sha256": "ba871ec7ec13d5c2337e9f44fbc23975273deeb73a03d1af8bc39dfaf412b7e5"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_AR4.blend",
+   "bytes": 605276,
+   "sha256": "a3a65389081e4b0f1111d90205076a098a013cb9b3308feba4d817884379721e"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_AR_1.blend",
+   "bytes": 575088,
+   "sha256": "5311d74e866c1e819a5603c29a39f9279e186ebe3f166d635114884fb579b3b2"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_AR_3.blend",
+   "bytes": 592740,
+   "sha256": "328eb7e25c772fb53d506bc2607ae843ba47b1be2828ef42c8e2be8e3825c5fb"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_AR_5.blend",
+   "bytes": 580904,
+   "sha256": "8841eb9bfb36232f8125db2e51b79613ea2ff7d56d12669fc9cff513419c67dd"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_AR_6.blend",
+   "bytes": 598576,
+   "sha256": "6292d8131c82006e9d894c8e12a75a132eaec39e0800d9035f711f617af4ca20"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Crossbow_1.blend",
+   "bytes": 613064,
+   "sha256": "74a87a9800bc8dd16afc0a8d5e375b1093954182002d489b5efcbfde86d502c7"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Crossbow_2.blend",
+   "bytes": 623172,
+   "sha256": "5c9209ea97d860d716bf6b049da0838453e1fb9c68c57baab4a236c2d39ee979"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Front_Sniper_1.blend",
+   "bytes": 604064,
+   "sha256": "68fbdfe9bf75ac65f276c563786b2dc395d9468e0cf2406a9441431e8994352c"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Front_Sniper_3.blend",
+   "bytes": 589320,
+   "sha256": "e970af2f45d6ac783b62dc5bbd401ba8cafe98102e53c5f7523c5c1f46d9a1bc"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Grenade_1.blend",
+   "bytes": 578416,
+   "sha256": "750033b32b757b32cdc90d0c130767f0bc6f9f6698306898ae8d56bcd2ccdeaf"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Grenade_2.blend",
+   "bytes": 583660,
+   "sha256": "a7d3c6cb3df3083694f498128c65290206d1ccc7a118853799667f76f5fb4c22"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Grenade_3.blend",
+   "bytes": 607744,
+   "sha256": "4393d6e86db949fb3ada1cd734959d602e3ab6e00180c1ac883d44a0c81c7869"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Pistol_1.blend",
+   "bytes": 570204,
+   "sha256": "dd53634abfa3f45b571c2b312597c7d6b5b1fb36f4372609b1c97b5613fcfe44"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Pistol_2.blend",
+   "bytes": 574032,
+   "sha256": "81d916192578220f9c8db71948b8cf51f64dc42d8f09cb2c3726f1c8a28cd6c0"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Pistol_3.blend",
+   "bytes": 584196,
+   "sha256": "882a45a9cd4d8f31618862c60cbdfff6cd0264c5733fb2c80994846d701c5bf2"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_SMG_1.blend",
+   "bytes": 587292,
+   "sha256": "eaca7af31dac67ada592b5d57f8b019af8062dcc64991da9dbdd1e7f77404175"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_SMG_2.blend",
+   "bytes": 599600,
+   "sha256": "e603b81574c98a7eea8cda1446d083bd41bfcd600321a0cfae9adf7d6509b383"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Sniper_1.blend",
+   "bytes": 571884,
+   "sha256": "86f7cce773c00683e5fc0baf4c34630d3a51c442beba943afb7b8c5d62c3bcd4"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Sniper_2.blend",
+   "bytes": 596724,
+   "sha256": "ed84c5789c2d338c3a321bad4c43bb263a76933e3d200cc69dae0c097eafe114"
+  },
+  {
+   "path": "Modular Parts/Blends/Body_Sniper_3.blend",
+   "bytes": 585744,
+   "sha256": "d4a54b9378556cdf3eef0495f1beb0d375f9832f4d290485b4fa871d2368b01d"
+  },
+  {
+   "path": "Modular Parts/Blends/Cylinder_Pistol_1.blend",
+   "bytes": 576080,
+   "sha256": "625062511a2abee89a09251f047695039108f3c1b9e1039a4577e87fa9a18b62"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_AR_1.blend",
+   "bytes": 601352,
+   "sha256": "8c4367264e32e0d910fc3a79611c3cb08890b0d5615a7efab95c384be81388ec"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_AR_6.blend",
+   "bytes": 675124,
+   "sha256": "18ef7250ff96a2c954e5b6d4375306cfbe089225999d49ea483b88c3c3a6c755"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_Grenade_1.blend",
+   "bytes": 560928,
+   "sha256": "a82905c435ac8c71db6dcd404efb2d8cf2075c0d36c274dd7280fff7e15fafc1"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_Grenade_2.blend",
+   "bytes": 623612,
+   "sha256": "15e5f59dea05121f7452c2c1cf265878d0071fc6bd8e0210d3143d2c8ca9e442"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_Grenade_3.blend",
+   "bytes": 597480,
+   "sha256": "6bca0a16be5dde8e762676ca7f9722ef89ee7053c384dad48dbd412d48ac0b07"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_Pistol_1.blend",
+   "bytes": 606088,
+   "sha256": "1892351f8599b8ebcf86fbd1cd8aa0e2369b833e77669b126d401e27742f8e12"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_Pistol_2.blend",
+   "bytes": 583236,
+   "sha256": "d06fe1e38ef322a2f4bee2086840355b239884b36923596f8484ae5dea54dd0c"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_SMG_1.blend",
+   "bytes": 610652,
+   "sha256": "828db6a63c63ac58cf3966c49a6d9e630ce059712caaee365989b36985d35c5f"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_Sniper_1.blend",
+   "bytes": 604460,
+   "sha256": "1d7eca54a1c1c03ba50c3877cc91bf7135a36761ad7237de38b7c8ffe6f777fe"
+  },
+  {
+   "path": "Modular Parts/Blends/Grip_Sniper_2.blend",
+   "bytes": 566524,
+   "sha256": "823cb8530a7b1e0895bc05901e01fb6923e7b8b5082111308eda9ea015e7902a"
+  },
+  {
+   "path": "Modular Parts/Blends/Handguard_Pistol_3.blend",
+   "bytes": 574516,
+   "sha256": "a01e21eadd07d52fe94eba6d3d367c7caedea8107cfa6b6b6450a9b835324c25"
+  },
+  {
+   "path": "Modular Parts/Blends/Magazine_AR.blend",
+   "bytes": 538856,
+   "sha256": "3a894caacb7e2c8cf60ff410e243b6c19541992f19aeb0df9f713b72b79f44d1"
+  },
+  {
+   "path": "Modular Parts/Blends/Magazine_SMG_1.blend",
+   "bytes": 519320,
+   "sha256": "3df372ccfb4c13cf1d51ab9b6c7106134b98ab0266f489e0971ab23edb5dc3ba"
+  },
+  {
+   "path": "Modular Parts/Blends/Magazine_Sniper_1.blend",
+   "bytes": 518968,
+   "sha256": "dffdcc3f4d21c92e9fba868abb42f4bc005f981d425c4e5131607a9d9c0db432"
+  },
+  {
+   "path": "Modular Parts/Blends/Scope_1.blend",
+   "bytes": 591388,
+   "sha256": "790b2971731dcd1674dc4e53e55a5b51828b1bfd036622578b8d44d8e58ce2a6"
+  },
+  {
+   "path": "Modular Parts/Blends/Scope_2.blend",
+   "bytes": 596988,
+   "sha256": "eb3a7fbe4e2ce0a468cecb2b36858e0d8f6554c4282f05e9ac9d88f3d9f8b8cc"
+  },
+  {
+   "path": "Modular Parts/Blends/Sight_1.blend",
+   "bytes": 551808,
+   "sha256": "d45c675fda97df29ea510acc9658a96c36bb48936c5396797e74c0b7b7e8ece1"
+  },
+  {
+   "path": "Modular Parts/Blends/Sight_2.blend",
+   "bytes": 528488,
+   "sha256": "063980f3b023824227dd892e02dc6d1320e76c99f467c34dd760bba8640d09e2"
+  },
+  {
+   "path": "Modular Parts/Blends/Sight_3.blend",
+   "bytes": 546840,
+   "sha256": "0c93f2dc2fc436ef31758256f05a8b1c87b9eba29f71f9522e7de442f10a493f"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_2.blend",
+   "bytes": 612588,
+   "sha256": "1ab0a7d02ff5f9395a3daeb60129dc6ef80d57a8cd90425ae6e97225b4a5ca09"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_AR_1.blend",
+   "bytes": 585256,
+   "sha256": "b153c572fcce3c2a142eff32538680ddd3ddf23aee149b3d02a965566791e4df"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_AR_4.blend",
+   "bytes": 556700,
+   "sha256": "69a913f43ede9927e32598a215468727c94d66c12bbcc56e9f08d65c9a025745"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_AR_6.blend",
+   "bytes": 539948,
+   "sha256": "43f005cdfbd2a2424cfaad2c33ba06387e526b52f0edf3af9f4e3f5b42cecffd"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_Grenade_1.blend",
+   "bytes": 580408,
+   "sha256": "84074442abb312953481283a990e751b65eaeb14b72ad2ccf2a763d04387fc0c"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_Grenade_2.blend",
+   "bytes": 581628,
+   "sha256": "e977f470c650c5af5655a7d79815c01982a76166c647d5a00fb93bda53218188"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_Pistol_3.blend",
+   "bytes": 584284,
+   "sha256": "ad7bda28c01db7e14a2d6a6cea279206c2f8643128436c13b969b17336e393d1"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_SMG_1.blend",
+   "bytes": 583320,
+   "sha256": "478f55786f43e54055fd54d0202b7cd20d4edf74510d19e54ddc4f9db59b6ff0"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_Sniper_1.blend",
+   "bytes": 558168,
+   "sha256": "8c162f993f23461b0a675ef575fb8b51674a8906348a530e19990d4594172b66"
+  },
+  {
+   "path": "Modular Parts/Blends/Stock_Sniper_3.blend",
+   "bytes": 556504,
+   "sha256": "6593a05cb11127e82f3422bcdc99c13dc268fa32d02704b0ca4a018b8fd312db"
+  },
+  {
+   "path": "Modular Parts/FBX/Barrel_AR_1.fbx",
+   "bytes": 40332,
+   "sha256": "dab0ad82aa335ca0215b05b4c291581c51d05a062d80ece9013bdd60c76f4c9e"
+  },
+  {
+   "path": "Modular Parts/FBX/Barrel_AR_3.fbx",
+   "bytes": 40444,
+   "sha256": "7aae61f1b4b76ffff810619dc964977a3c52a130b7fc3fce028724540d480257"
+  },
+  {
+   "path": "Modular Parts/FBX/Barrel_Grenade_1.fbx",
+   "bytes": 31148,
+   "sha256": "f5fcc0d9b16394ddb6a0c25457ea46f17314d8d989054029c2b1a51563b6cb62"
+  },
+  {
+   "path": "Modular Parts/FBX/Barrel_Pistol_1.fbx",
+   "bytes": 23020,
+   "sha256": "dfb5fdb6055da6ca19a1fc3e45ae706e47bcd48f6b02490846d1cfe07252a047"
+  },
+  {
+   "path": "Modular Parts/FBX/Barrel_Pistol_2.fbx",
+   "bytes": 28668,
+   "sha256": "81e797e0311d91291bec64d4b715a89a7b44f8090bdf361924f3140878669926"
+  },
+  {
+   "path": "Modular Parts/FBX/Barrel_Single.fbx",
+   "bytes": 20524,
+   "sha256": "c4c8068d2ba719e314ed3301536be8a6ff82102f01b6904725aab9ad6ef770b5"
+  },
+  {
+   "path": "Modular Parts/FBX/Barrel_Sniper_1.fbx",
+   "bytes": 24412,
+   "sha256": "199e8b030f0860ddcfebdd28cea29ab8d1e32945d03abda964aac954e00c2594"
+  },
+  {
+   "path": "Modular Parts/FBX/Barrel_Sniper_2.fbx",
+   "bytes": 22204,
+   "sha256": "a506c20292c987d029d521c6da4877b910ec100047fcfd0be89eee1bdb06221b"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_AR4.fbx",
+   "bytes": 35100,
+   "sha256": "d4d8395bbc46cad2300c4f213e8972f535053d13f60ed1000a1a82a1a83a8479"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_AR_1.fbx",
+   "bytes": 23036,
+   "sha256": "edcbb0ab6122a95cdaaf178e787e5625eea5d5decbd3967d4894c09ed1c43f30"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_AR_3.fbx",
+   "bytes": 29148,
+   "sha256": "826e8a1f81b4611b8381f326cfd18cdb762999583fe029c1d23e7f4350df6486"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_AR_5.fbx",
+   "bytes": 25484,
+   "sha256": "916a329a954f291a0d254949ddf9589d91568bbc6ab99778af0d5923730e2c9f"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_AR_6.fbx",
+   "bytes": 31452,
+   "sha256": "d0a178f4db467052e8dc2483da8845412074b535bd8df070e77fd88a4cf3f8d8"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Crossbow_1.fbx",
+   "bytes": 39884,
+   "sha256": "addf5d17f2503385107b62bafca0fa3000c6a6ce2fc12232ec4a3fb63e28328c"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Crossbow_2.fbx",
+   "bytes": 44556,
+   "sha256": "67a3ca01f7db22e3c411733be67590b83f425f61546da148eb3a0965d563178b"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Front_Sniper_1.fbx",
+   "bytes": 34380,
+   "sha256": "5b8e064791fbeeaacfb156ec545f25767add0bc6dd94d2504adaed7f94b93c37"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Front_Sniper_3.fbx",
+   "bytes": 28540,
+   "sha256": "a751dce6ddd49468f4e7a02b9bb061afbd231a65ebbd996c0843cc38961f90a8"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Grenade_1.fbx",
+   "bytes": 23468,
+   "sha256": "6fbc9763a4bc61c1616d898f8e7ff0d0df96e66f989c041cf957a6179ce69a74"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Grenade_2.fbx",
+   "bytes": 27180,
+   "sha256": "ba9ed54946cfd4eee473fc2b515a4c51b65e51d546f23141ef46a56c745adfc2"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Grenade_3.fbx",
+   "bytes": 34636,
+   "sha256": "a87e6af5b7b11ebd7b8df123aef8c7338b8accbd6f59d595b85f3ac115c6b0b9"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Pistol_1.fbx",
+   "bytes": 21324,
+   "sha256": "b36f04ce9fc437159daad7712bbf6d50e6fad37f06be00a17876195bda6f664e"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Pistol_2.fbx",
+   "bytes": 22556,
+   "sha256": "93bb0919300d351a3e5b34eeddc5fcc4c28ae87bbb1a9375e2b74eef333f84db"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Pistol_3.fbx",
+   "bytes": 25404,
+   "sha256": "12a94ccc5fecde87f20607feeb8b1b18b438617db1f17b029c46cb6e5d9275f5"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_SMG_1.fbx",
+   "bytes": 29500,
+   "sha256": "f7a3eca4d496f03883f0852347ee0dec84e0cab02be246409c9144ab3f4fa005"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_SMG_2.fbx",
+   "bytes": 33836,
+   "sha256": "38eeaae3c7043091fccb4fd8136b455dbc02d933ac34441ba0b739e35fd74737"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Sniper_1.fbx",
+   "bytes": 28316,
+   "sha256": "c804e1619bd557c510e19b49aad5ad6db830f9976f5dbe4543000e2f08cc55c5"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Sniper_2.fbx",
+   "bytes": 31436,
+   "sha256": "2b47574a9d6e1a28a8ec9e1f9b3d220f5640726c2b01035c06f9163444f1727c"
+  },
+  {
+   "path": "Modular Parts/FBX/Body_Sniper_3.fbx",
+   "bytes": 28636,
+   "sha256": "2e6c767659c1db5fde830f4771de2e42b4da53784fd57b894596fed8cb97f4f5"
+  },
+  {
+   "path": "Modular Parts/FBX/Cylinder_Pistol_1.fbx",
+   "bytes": 29916,
+   "sha256": "c5a1f03d301e04f1dc564e0eade4b810b420f5cf2a5bb1e87449f6b7f486ae87"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_AR_1.fbx",
+   "bytes": 33772,
+   "sha256": "ac15c89f195e42d28f2947e2f4d0e11874b545d0469c4ce32539ff8126fa4b2d"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_AR_6.fbx",
+   "bytes": 68796,
+   "sha256": "58d8ed91b6c88095a7d924c9dd67ceb718d8230a3fc84426c2638b94aef7ad39"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_Grenade_1.fbx",
+   "bytes": 22428,
+   "sha256": "1d5952bd5daaec355fcc6056acefbca104188f7436a3d2533122f323bf7602f1"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_Grenade_2.fbx",
+   "bytes": 44460,
+   "sha256": "1cbe1d28aa16823f78a17ae43752f307cc288c71573a19eaa72d7be8da9195af"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_Grenade_3.fbx",
+   "bytes": 48156,
+   "sha256": "c41f4172b08c737c09e13a856f0212cdf780110493ea53f632c3d03cffd38532"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_Pistol_1.fbx",
+   "bytes": 37676,
+   "sha256": "661e622699418c21ff1b46085f0861db6ccd5fe933817732719ed228a7e34a72"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_Pistol_2.fbx",
+   "bytes": 26460,
+   "sha256": "cb4375a50cc24fb23419b531c9f3dd2b1f74e37ef809630acc766d7e4dc88ddf"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_SMG_1.fbx",
+   "bytes": 39196,
+   "sha256": "283e3f4811895748fd238d6bf462fa48f17b1df7340ce9fa3826c9f53a26aced"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_Sniper_1.fbx",
+   "bytes": 52268,
+   "sha256": "f46a2eb2183f66dbcc34acd8f5f214db823010eb6439ed699df1285c41e8beb0"
+  },
+  {
+   "path": "Modular Parts/FBX/Grip_Sniper_2.fbx",
+   "bytes": 32844,
+   "sha256": "2c52b7600492fb07f530804c5b430fe363e9e55e678915819122f95b23ae5284"
+  },
+  {
+   "path": "Modular Parts/FBX/Handguard_Pistol_3.fbx",
+   "bytes": 23084,
+   "sha256": "00888ffd568a9141b755df3411c22709b8eac24e5fa93bb741c795dc1516319b"
+  },
+  {
+   "path": "Modular Parts/FBX/Magazine_AR.fbx",
+   "bytes": 21516,
+   "sha256": "14b419ffb09ca3f3641b821cd794a3540f50d3b9d18750936bef315ac4a53f31"
+  },
+  {
+   "path": "Modular Parts/FBX/Magazine_SMG_1.fbx",
+   "bytes": 18460,
+   "sha256": "648abe70fb49e05b29695a51cd0797fc9d2dc57885b0424e7d60f6ec5c3a0e2e"
+  },
+  {
+   "path": "Modular Parts/FBX/Magazine_Sniper_1.fbx",
+   "bytes": 19532,
+   "sha256": "25c1cdbc82a2b69772120a9f4e7ff820ceabf58bf7532dfa173c678f81d68635"
+  },
+  {
+   "path": "Modular Parts/FBX/Scope_1.fbx",
+   "bytes": 35388,
+   "sha256": "dad1d965a5ab84db82f83f0d8b6f45d1d889d057600735da3e9e4bd0ab5157eb"
+  },
+  {
+   "path": "Modular Parts/FBX/Scope_2.fbx",
+   "bytes": 38156,
+   "sha256": "c2fd1437a579d087fa395f0db729c8b0ebf62fa97a631e19fcc1e7ce6aa1211a"
+  },
+  {
+   "path": "Modular Parts/FBX/Sight_1.fbx",
+   "bytes": 21916,
+   "sha256": "cf5e5859e1b3561984bd4cad22e292f8bf9e2efcd300b2d69878cc8a95632baa"
+  },
+  {
+   "path": "Modular Parts/FBX/Sight_2.fbx",
+   "bytes": 18348,
+   "sha256": "cc8a15c36492990437ea52ee15cea885e957f78eb56b8886f4128718114dee8e"
+  },
+  {
+   "path": "Modular Parts/FBX/Sight_3.fbx",
+   "bytes": 20460,
+   "sha256": "864dd677b86a3bd2c9579e0607a09355a2896b0e002674879c12bee3c78fcc39"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_2.fbx",
+   "bytes": 38204,
+   "sha256": "634b34c4c83efa46cbc3b4c1b808337263b605d0f50e3916b8e25cfe05b4ee8b"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_AR_1.fbx",
+   "bytes": 26108,
+   "sha256": "aafdc95afd6282b5f80a1c25e5e53ae29ad317c9c07104c18ea374f0cd2dc18b"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_AR_4.fbx",
+   "bytes": 29772,
+   "sha256": "ab73b511006f820feec21349d5db1d5f435fcb4d888ccfe44cc1966043bc5c43"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_AR_6.fbx",
+   "bytes": 21132,
+   "sha256": "ae38e123f9bd076a3f7b4646b3264d05ff2f0e850998980c2cf3c4c3827f10b3"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_Grenade_1.fbx",
+   "bytes": 23308,
+   "sha256": "dd0cdf0617e3544b74b2198c74f29c1bb1db92a37b566c950e360be2be09a54b"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_Grenade_2.fbx",
+   "bytes": 25916,
+   "sha256": "81dcf8451b1b775130b37d0bf636b90273699e8c182fa7a41b8648e33e9415b2"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_Pistol_3.fbx",
+   "bytes": 27164,
+   "sha256": "f2bc100fe4a6666d9daf280af15b4f665f8500ec953de536435285c9df344546"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_SMG_1.fbx",
+   "bytes": 24588,
+   "sha256": "b05960c306c94daae58e070a22fa67910195cd1774da8ec9606f458fb85a0ea0"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_Sniper_1.fbx",
+   "bytes": 22716,
+   "sha256": "d38357ca2bf2c082b8d339afab9d8d7e634e8d679bd4aa34dbaa95b8edea3763"
+  },
+  {
+   "path": "Modular Parts/FBX/Stock_Sniper_3.fbx",
+   "bytes": 29228,
+   "sha256": "e4523a47eb3e7f58566d5b03f6d722ac12c7abb809f0f22d76beadf09a0d1af4"
+  },
+  {
+   "path": "Modular Parts/glTF/Accessory_Pistol_1.gltf",
+   "bytes": 33318,
+   "sha256": "7b3310f13b0c4082d5f36188cca7c670b6129eafed378077943fd08f62f6135c"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_AR_1.glb",
+   "bytes": 40284,
+   "sha256": "be9309266e448a755c5c35853c82d79fc68633e9e6655f68122f93b55a3a091c"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_AR_1.gltf",
+   "bytes": 56238,
+   "sha256": "7545debfb810fd0a0ab09706ca031473e96e36c05cc77bff1e494fe6a9330f7d"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_AR_3.gltf",
+   "bytes": 58087,
+   "sha256": "d640d3107928b0a10bb85f5d35bc24b42943ab2119d9dc49bb071fdd8d804626"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_Grenade_1.gltf",
+   "bytes": 43477,
+   "sha256": "9f40d4c0118023c6c5c47482bdc8fe0194abf2aea03732ffceebda5dab7d1f67"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_Pistol_1.gltf",
+   "bytes": 19469,
+   "sha256": "1cb459b66113c842b95e85cd9427a386ec7d278c8b2c406ed8c9ebdc4117cf8a"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_Pistol_2.gltf",
+   "bytes": 30725,
+   "sha256": "ce2e3261200b1a571524e08416cce85ea2257fdfeb7d7b687d90c15304c013ea"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_Single.gltf",
+   "bytes": 15001,
+   "sha256": "434ca906fbfda827efd329a33e330cf9cf83dd532002f15c8d907f6ddc562103"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_Sniper_1.gltf",
+   "bytes": 23997,
+   "sha256": "706f3f1af287fd011b4806583939a04ab4ab8f3c1517509bc9c7efc8f7cdb5e6"
+  },
+  {
+   "path": "Modular Parts/glTF/Barrel_Sniper_2.gltf",
+   "bytes": 19005,
+   "sha256": "3e6508d6ea4aff84757ca023617c2ab996db3473024fe234ba55817f2b03a38d"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_AR4.gltf",
+   "bytes": 50502,
+   "sha256": "3eee43c80d3e678063f226dc910d99442c6c4123cbb707ab336d11d58dfa6c26"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_AR_1.gltf",
+   "bytes": 19044,
+   "sha256": "7d0854e5aee2453efd47cf3a80495cc96b1da8f6476a590d68488beacd86c97c"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_AR_3.gltf",
+   "bytes": 35977,
+   "sha256": "19d29320a33c812e96f5e07f3b6e97fdc9e0e9c750fc372c8977ab9cbb77f8ae"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_AR_5.gltf",
+   "bytes": 30186,
+   "sha256": "02f579be15b72c0166e4cdd0efeb7be255ef868aaee5c075fe069a212e904720"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_AR_6.gltf",
+   "bytes": 40196,
+   "sha256": "aa27acba277c382b21316b4bcfdf8bbcb7eef1fac9c347f67ef731505c6df8ef"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Crossbow_1.gltf",
+   "bytes": 69181,
+   "sha256": "02f2e6724d7db7cd30ea54e2e16373e1e7f18dd02996a0f301a6aa27da42048c"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Crossbow_2.gltf",
+   "bytes": 78090,
+   "sha256": "15df1799f6267c6418e40b6e601318ae854859036061ad36743c4795678ae23e"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Front_Sniper_1.gltf",
+   "bytes": 53160,
+   "sha256": "d0410907827504f5af589c8855c9197d42aa595314c562760e707cf59f8c0937"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Front_Sniper_3.gltf",
+   "bytes": 36969,
+   "sha256": "2fb51a1baf30766a3eea8cfcc94a96adc3b68d3d5fce69fd977fdb3f2403e075"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Grenade_1.gltf",
+   "bytes": 21230,
+   "sha256": "75e57dda20d26695740e52cab27d128fb61ef6f6d5f93f393a46be036a291c57"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Grenade_2.gltf",
+   "bytes": 30701,
+   "sha256": "af35eec48c06f6e1fee6827af54c4934f099916e435776f5bfbd317c9e2ff081"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Grenade_3.gltf",
+   "bytes": 53614,
+   "sha256": "754b30739d3b8de122777efab56b54ef90d19cf32228da64f9a5de150570fb91"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Pistol_1.gltf",
+   "bytes": 12701,
+   "sha256": "6225886f1546d95b47cdaff6fbba4f8f60e8f212916f83b5bc475580d16b2189"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Pistol_2.gltf",
+   "bytes": 17930,
+   "sha256": "19c56bc3ed09bfc826ee1f5e8b7a45d7a20022c34e7678801df5748139dc6251"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Pistol_3.gltf",
+   "bytes": 31119,
+   "sha256": "6ba1cc80debb842c425c8229bc83239dfa87d14dee07144d7a1b5c1e7fcc1b87"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_SMG_1.gltf",
+   "bytes": 28942,
+   "sha256": "01af72fc2d13a8e6aa08c5d0ddfd7b073db992fc6a0cc01bc02fe614e9c26331"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_SMG_2.gltf",
+   "bytes": 44372,
+   "sha256": "cab324dc13a442388c8567b5c153c0d21a1960fb3b855d420a8ef9c3f1df3597"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Sniper_1.gltf",
+   "bytes": 29888,
+   "sha256": "965d458bb35785f2f002a4f9dc5362e2fe89d5ed7a9e94e5bde054e56c4cdbcb"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Sniper_2.gltf",
+   "bytes": 42938,
+   "sha256": "2b221b29831dcb513da12153711ff67f20ddadebcc287976633c8e09d9851b59"
+  },
+  {
+   "path": "Modular Parts/glTF/Body_Sniper_3.gltf",
+   "bytes": 30754,
+   "sha256": "d32fb1cdd91b4b53cff95977f3a3afb7c76d71213c595d858fcb3abcadb2628f"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_AR_1.gltf",
+   "bytes": 40488,
+   "sha256": "81e4c666a5891762012d0e76f24abfe09b0ec6fb4c508f9fbf1b67630fc33564"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_AR_6.gltf",
+   "bytes": 82468,
+   "sha256": "fac20650bdecae63665e4e16a403e9eaccec25644f4dc0122e78b30bf1a12085"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_Grenade_1.gltf",
+   "bytes": 20808,
+   "sha256": "11fdfcf665dece1c8f4e62b43da4d9f1b6d65b571ac0b801545af7d4c47bdf80"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_Grenade_2.gltf",
+   "bytes": 54870,
+   "sha256": "a9be177a1654c2cfef905957845593fca31d5a950ab8c71ba6663be1cf6f827c"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_Grenade_3.gltf",
+   "bytes": 54098,
+   "sha256": "e6bfd4d68c6eb56fcf83e89939be999bee4a3e194bb768cc0eb1cf6d229eda09"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_Pistol_1.gltf",
+   "bytes": 41645,
+   "sha256": "5fe3b32aa2726598a6c6532823f7bf3f0a4d5059ac8ecea622272815ace4bcef"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_Pistol_2.gltf",
+   "bytes": 27217,
+   "sha256": "23a066571cf814b22ced8644890e1c85b7e3539a1de6642c4c4c77ee0a57fca8"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_SMG_1.gltf",
+   "bytes": 42523,
+   "sha256": "e7130366eadb67d488fcad368dfbe04e4a97ace91b8372e0cb5907f995de2d5e"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_Sniper_1.gltf",
+   "bytes": 56655,
+   "sha256": "d864bb4d450f06ec5807f6558734c29419cbdd2ff6bda6c8c753c6222d03cce5"
+  },
+  {
+   "path": "Modular Parts/glTF/Grip_Sniper_2.gltf",
+   "bytes": 36441,
+   "sha256": "35fb073b9b14d9fe96f17d4534526569a3fbd9ee3f0fd2a4387038c5e03ab5e0"
+  },
+  {
+   "path": "Modular Parts/glTF/Handguard_Pistol_3.gltf",
+   "bytes": 14116,
+   "sha256": "4172cf63f39013a290a1bc6a0c176de44ae9cf97351a226d591944c914f14b16"
+  },
+  {
+   "path": "Modular Parts/glTF/Magazine_AR.gltf",
+   "bytes": 13904,
+   "sha256": "e7cc5615a292cacec7d8a6b487b0b8f233a712e643210e622c7c846cfd3677af"
+  },
+  {
+   "path": "Modular Parts/glTF/Magazine_SMG_1.gltf",
+   "bytes": 12383,
+   "sha256": "ddcf4285e43106f88749377973223ad46c41c4107edabeb7ba580b66ef44797a"
+  },
+  {
+   "path": "Modular Parts/glTF/Magazine_Sniper_1.gltf",
+   "bytes": 11698,
+   "sha256": "bbab207cb0ea347d92ad33f01d56e6ae5501f94c6bf076dd3eb1071060147caa"
+  },
+  {
+   "path": "Modular Parts/glTF/Scope_1.gltf",
+   "bytes": 40801,
+   "sha256": "97f2ec7bee4f8ad932cc9dcb352860f5a477a6bdb97d48e3aa4cc03a369eec42"
+  },
+  {
+   "path": "Modular Parts/glTF/Scope_2.gltf",
+   "bytes": 44128,
+   "sha256": "39740a99d4117be43b7b1abfab2b1e6e4b95c1247462e06a0bd277156e4a681e"
+  },
+  {
+   "path": "Modular Parts/glTF/Sight_1.gltf",
+   "bytes": 21786,
+   "sha256": "d48fc02246ff4d51a6dc80ce14a0c9bb7483f037935a3f088a89b6ee2bb2fa6f"
+  },
+  {
+   "path": "Modular Parts/glTF/Sight_2.gltf",
+   "bytes": 13793,
+   "sha256": "5dce267add5fbdff9bdc598640f1687ca092238db75eea29685de624af4e3f68"
+  },
+  {
+   "path": "Modular Parts/glTF/Sight_3.gltf",
+   "bytes": 16341,
+   "sha256": "b8873a16191dc0833b69421702c43e712c06ec04a018a4e87fc3beacaf43d7ca"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_2.gltf",
+   "bytes": 53904,
+   "sha256": "e2d9d4ac7da3c9a079d6cb60d30fb22d946aa63b212df118bc803af5df3480ef"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_AR_1.gltf",
+   "bytes": 35304,
+   "sha256": "164e989dbaf4bc0ae2b417d91f0ffb2da6793d18864a6409dcb26751c1673ea4"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_AR_4.gltf",
+   "bytes": 25705,
+   "sha256": "ab2776846f0715f1b5215bebda961cc3f7107b4644103f61503e27c9a9e3d2b0"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_AR_6.gltf",
+   "bytes": 14852,
+   "sha256": "1530ac3537e3dd5fe4d988f55c90214611ceb2292e8dfb6feae7b4d5420ca44e"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_Grenade_1.gltf",
+   "bytes": 28893,
+   "sha256": "9fd182f474464bb2a4dbff9a92277a209649c8f02ade0ddbba2bbd7a5a480952"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_Grenade_2.gltf",
+   "bytes": 20631,
+   "sha256": "29b8733077e13a0e353ab405ef4f495ef1bd302397b5bfe1be8af4b48e8e1322"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_Pistol_3.gltf",
+   "bytes": 29655,
+   "sha256": "f40edf2710b6025766b8e30876ce26d893e3fe3111f4c85a5b6fd28e8cad0daa"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_SMG_1.gltf",
+   "bytes": 29979,
+   "sha256": "222c30693274f697acab676ae43dc82681fa86b2b749f8cc560286903d89ae9c"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_Sniper_1.gltf",
+   "bytes": 19136,
+   "sha256": "506c0f52fdc9f79ea71aba380b2c94c81199bd6ce3e17a455a33ffc92969db6b"
+  },
+  {
+   "path": "Modular Parts/glTF/Stock_Sniper_3.gltf",
+   "bytes": 27979,
+   "sha256": "c906158f2b2d2b0c827f49402936865fb0a9f848216f0321f9167c0452c27026"
+  },
+  {
+   "path": "Modular Parts/OBJ/Accessory_Pistol_1.mtl",
+   "bytes": 422,
+   "sha256": "fd8d1fa42b69f1ac79a77b2294db654d20fbcf286431a49649f0ea2636a0e78a"
+  },
+  {
+   "path": "Modular Parts/OBJ/Accessory_Pistol_1.obj",
+   "bytes": 29029,
+   "sha256": "1620500d8e54403bda41a53b892e7b56e691bbb3a1d292fac317b42e7e15c61a"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_AR_1.mtl",
+   "bytes": 593,
+   "sha256": "97f8b5f3260af33953076166cd67227394c2aa17a4f0cb6f2e1c0aeb4943e081"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_AR_1.obj",
+   "bytes": 42586,
+   "sha256": "67c4c9b726bb20f02e3782200986edccb5af2c6b657fade73f8da47ffc77f6b5"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_AR_3.mtl",
+   "bytes": 770,
+   "sha256": "0017db4e38efd7eef6d8858b405969dfdd01dc74f7504161e5950622552600a2"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_AR_3.obj",
+   "bytes": 43062,
+   "sha256": "e858fe3255819a6d39cad5211b15e2166203efbf6d23e169f6307b3c8bd7e670"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Grenade_1.mtl",
+   "bytes": 775,
+   "sha256": "13917a789abd23efe12e78f78b02fdd46f5b8c9fdb6672e409bfc3efa276444c"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Grenade_1.obj",
+   "bytes": 28511,
+   "sha256": "88448b5128a203925c437bca2579a0f43cff9d425d88e3be33133ade2c4fad67"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Pistol_1.mtl",
+   "bytes": 419,
+   "sha256": "79c9f3ab7eb07943ebb7599e91e6a0e12849373621ed2a80100c7f5f6c38f536"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Pistol_1.obj",
+   "bytes": 15383,
+   "sha256": "2245046dda1a67addb91a729d19f9c5b66c133396f2a4399f0081be9cca95a0c"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Pistol_2.mtl",
+   "bytes": 597,
+   "sha256": "f2ddac29ce6b3a19975e48b1488909dcae8034114ed748493be3d3ab862c39f0"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Pistol_2.obj",
+   "bytes": 22603,
+   "sha256": "d0f85082a7d94117c0a084902090a9609ce94c68ea70234e048a3d124c78369c"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Single.mtl",
+   "bytes": 417,
+   "sha256": "211bb30f365d735fe88b729108d775b4599463c1b539f9a39c7a483b17c2e55b"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Single.obj",
+   "bytes": 10823,
+   "sha256": "42b56cfd2a0cd076106ce4cfb968542e9593ff6df3bda223a4101d4e0b6c6eb1"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Sniper_1.mtl",
+   "bytes": 419,
+   "sha256": "37c432a86c72c0ce3274fda30bbd89741678c777b7aa6f2946475b7942acd557"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Sniper_1.obj",
+   "bytes": 19005,
+   "sha256": "f9d120b4e9aff61eadff05813a9f3625699371a079790333fc689da46dc9d18b"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Sniper_2.mtl",
+   "bytes": 242,
+   "sha256": "88f37ed6522e4537481b358561cc328bd4ef8a1abb03576eb2d617226eaf3768"
+  },
+  {
+   "path": "Modular Parts/OBJ/Barrel_Sniper_2.obj",
+   "bytes": 16280,
+   "sha256": "c25292a9d7efc48d118910528ad605d5f3a76452803f5ea7403483805934342e"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR4.mtl",
+   "bytes": 767,
+   "sha256": "57b151ef3b2cedfd3dc86931dc661c6be0d98c337b63bfa71341ccfd6f10d8f0"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR4.obj",
+   "bytes": 39473,
+   "sha256": "a9bc2bf9d5096bbd6a5b86d3fc38e85d92601d8c142204f7d80e78d3a83c98ea"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR_1.mtl",
+   "bytes": 591,
+   "sha256": "f089c87d2b67ebcab321e860dc6d9188f34e87c598ee4ff2bef1f17426c1bc23"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR_1.obj",
+   "bytes": 10512,
+   "sha256": "3ce13135b91ff59c313ffe244a5865fa33562bcba60db9a6d77b7f9d29fd1718"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR_3.mtl",
+   "bytes": 768,
+   "sha256": "d201e2bd11313e391c00f30c46d3cce0def9a2ac4362313853817a28ba5f5bf4"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR_3.obj",
+   "bytes": 24808,
+   "sha256": "e227abf7fbe368bd22a30fa981855b03ad33c1eafd7d995db19f8d1f476abc13"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR_5.mtl",
+   "bytes": 768,
+   "sha256": "64444fee039ed87638565b561763ca6697cd340c2951646248c41e95d60cf17b"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR_5.obj",
+   "bytes": 18662,
+   "sha256": "7993b33f650812131d5108367000b6abf9f5a8c5245bb91645ee9ad3daeb4352"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR_6.mtl",
+   "bytes": 768,
+   "sha256": "b09543cff79392a1905653154c476a22b40ea1056e65746406a0e37f96946fba"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_AR_6.obj",
+   "bytes": 29388,
+   "sha256": "1e6afb3dc860595b1bcd013674b1826e461c09580ef46bc7d4051d129ef46d9c"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Crossbow_1.mtl",
+   "bytes": 774,
+   "sha256": "53393807cd90390ecf4d6a73806523f5e00d1c9bf988b74963629fd2334e43ea"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Crossbow_1.obj",
+   "bytes": 49173,
+   "sha256": "466df02c66fc56a8ed956d8c3d0493c67beba58c1a16f625a6eac15e3c5ea805"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Crossbow_2.mtl",
+   "bytes": 774,
+   "sha256": "47e6496c50dafc9e9bf7834844d70df9ba8deb0d8bdcc63e60d848d30b3fbb5d"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Crossbow_2.obj",
+   "bytes": 61037,
+   "sha256": "2f854bcc7a695c28c761741463604e06c7df91335efaff561d7f6e2c4da0c0a3"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Front_Sniper_1.mtl",
+   "bytes": 778,
+   "sha256": "5c7d2165ce09393fdefa91869206d5286f4e8c9c58b6efb8a280bb0858c0eec4"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Front_Sniper_1.obj",
+   "bytes": 33741,
+   "sha256": "931374ad25240a869bad62a0d63f36cfb8db8e1dbdf60791ad1971f7623bcee1"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Front_Sniper_3.mtl",
+   "bytes": 778,
+   "sha256": "7e2589e59e5dd3af2eba150ea17ee15ea590bd2772638609a39f90c95babe72f"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Front_Sniper_3.obj",
+   "bytes": 22094,
+   "sha256": "e08f7fee91b6111ede4170cc342475b8274afe330d5f42821d7d50b2ef1a8040"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Grenade_1.mtl",
+   "bytes": 596,
+   "sha256": "06f81c691c2ccf0c532024bd2f6af71a274e19fdc6094f14f1ddd4d794c9dbb6"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Grenade_1.obj",
+   "bytes": 12830,
+   "sha256": "3cc0fc26c8b0d1d66a16def960a56835310969a949f9d665be636a1c2b168f56"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Grenade_2.mtl",
+   "bytes": 596,
+   "sha256": "418b8bd3fd54f61d86327f636b9ed8b997447027391e400986fe742e830b096e"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Grenade_2.obj",
+   "bytes": 16553,
+   "sha256": "2e524f8dd6949510d5b61070a24bba00102134d10517e9ef973664f39babba60"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Grenade_3.mtl",
+   "bytes": 773,
+   "sha256": "031487168549f113808c451a46c811c5b5d11ede6eb2b19ff622cc525847d68e"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Grenade_3.obj",
+   "bytes": 35778,
+   "sha256": "5097a60b8a17758dfff02aed092cab553a5baba0041974c4aed6f03fc70ea13b"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Pistol_1.mtl",
+   "bytes": 418,
+   "sha256": "a58a55fefe4f2401746456a2b927992ca41a683874782fd4bde2ec51874490bb"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Pistol_1.obj",
+   "bytes": 7013,
+   "sha256": "1800369475bc81f5bf7c5f64bc8731de5dd4915d46fbd65d04b6ebe72cbc6310"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Pistol_2.mtl",
+   "bytes": 595,
+   "sha256": "368193af9f212e013eaf5566c2e8d06c4f5afb80ffe9d773eb36b38b5c353741"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Pistol_2.obj",
+   "bytes": 9642,
+   "sha256": "f840da4cb7779a1f836021a71f784079fb5a1323ba29d0abaa46d97cdfef9da9"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Pistol_3.mtl",
+   "bytes": 595,
+   "sha256": "f085c7faea9d8918162f4f494cd7b596dd9dc77ba54104d3f3c5da0017fba416"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Pistol_3.obj",
+   "bytes": 16774,
+   "sha256": "e15aaa4d60d5d680d6e582948c5e744748953d74af420fb39edbe674ef68edfe"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_SMG_1.mtl",
+   "bytes": 592,
+   "sha256": "8e88820d190f3423681abacbd48c55faa1c4098e783ccd144cf3926ef477c9c1"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_SMG_1.obj",
+   "bytes": 22800,
+   "sha256": "fed3eb770c1306822fc7561fee62fac85f3ab4cf5fc59e9bb40cc33740e35a66"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_SMG_2.mtl",
+   "bytes": 769,
+   "sha256": "45b32552e0c9739205dea4d893ae0f942123c28c3eda74b386c194331864bb9d"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_SMG_2.obj",
+   "bytes": 35771,
+   "sha256": "b7325e285ce30f2676fca07a0713ea92096db897046f77753c80330b5b3b44c4"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Sniper_1.mtl",
+   "bytes": 595,
+   "sha256": "3758ce10a10c1e23007e2a81e3ca997758b28c1ae52b34248bb953e1440e97de"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Sniper_1.obj",
+   "bytes": 26724,
+   "sha256": "adb5e7156b21b24a7185b76c6dc1d5d08630e64e7d7f43f47f12d889c8e8571c"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Sniper_2.mtl",
+   "bytes": 772,
+   "sha256": "f8a5e38caa69420592f35ecc2b01ee06e3fb156513ec93e9aee266e3c5d6e974"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Sniper_2.obj",
+   "bytes": 28971,
+   "sha256": "d9040dec317faabe1644679f4d64767487d9f8021fe19bc087d09a876906ed4a"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Sniper_3.mtl",
+   "bytes": 595,
+   "sha256": "ce6d5328a67e2ae69aaa9669e20de2de46627e5467dddffe0f2f5918150f06d2"
+  },
+  {
+   "path": "Modular Parts/OBJ/Body_Sniper_3.obj",
+   "bytes": 24784,
+   "sha256": "f43c805a29f8858701c74d57e1000d7d74229383ea6e910fedd0b87319a56936"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_AR_1.mtl",
+   "bytes": 591,
+   "sha256": "a8d203db9982d2b5134763ac5bcb8088527c60e4fe4515dcb3759d9513ea1bde"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_AR_1.obj",
+   "bytes": 34849,
+   "sha256": "e6a4d6e12bccfd3d9196f16c052280a870519b1a2544419c18b8a4816de3d802"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_AR_6.mtl",
+   "bytes": 768,
+   "sha256": "839e0dcaf8a12023d04f46152507a278976a0f5823d01697fe9676f34c596bcb"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_AR_6.obj",
+   "bytes": 101042,
+   "sha256": "0e121673bb855886d313322d7bf98bb739cdd6da1588ffa610179bb6f68c4379"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Grenade_1.mtl",
+   "bytes": 418,
+   "sha256": "72a0e5df14a21e41d3e46fe36fc1f322c4cad31b9fd31aed5df7ee7b2d750d0b"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Grenade_1.obj",
+   "bytes": 13705,
+   "sha256": "007f5bb4ffecbfbe2e40804beb535fc7890c23546595afc5a616f496df5e12a6"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Grenade_2.mtl",
+   "bytes": 596,
+   "sha256": "17fd6a1de7ec2724af1930dbe2a14282ffcef0f3a8cebf4da65e6411297011f3"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Grenade_2.obj",
+   "bytes": 61402,
+   "sha256": "bbe53b41ea96f900aa2be76f047951390f0f8a3b64e03103cae537fd0827b794"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Grenade_3.mtl",
+   "bytes": 418,
+   "sha256": "2bbb07b2ef052266d9f0d226bbd8fe010ece6adc5ed7c181e11e592630c00e54"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Grenade_3.obj",
+   "bytes": 65546,
+   "sha256": "ba4a67a9affe6bec41073d6a2953147c3dfe11d0e4b16d986e1f4463690bb68b"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Pistol_1.mtl",
+   "bytes": 595,
+   "sha256": "cfa63d39d9c2efda62343cafd7d3aa7444a18592a236f760b2cb3800f3ba2c92"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Pistol_1.obj",
+   "bytes": 47338,
+   "sha256": "3b09f80be0eeddb2bd9153f8f86825c6d495123f6ae7224c4af4d45ed46f65b0"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Pistol_2.mtl",
+   "bytes": 595,
+   "sha256": "36c365aaf3caa839d32d7731c2d749ee1453979fb475d1d0395fcf4e5d45501e"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Pistol_2.obj",
+   "bytes": 19109,
+   "sha256": "9b1a7df3ca88aaed5188dfb09e76a3c56499c11b85df8c09230dc1567bbf9c27"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_SMG_1.mtl",
+   "bytes": 414,
+   "sha256": "43a8da85480fe79eebfe9812dbd0f586bb78c673a8a83172572f019c70899212"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_SMG_1.obj",
+   "bytes": 51350,
+   "sha256": "5cd278b21ee514729db1afcc7cfbd7148024d2893abdcec947cf5ea3e506892c"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Sniper_1.mtl",
+   "bytes": 417,
+   "sha256": "e1cfca4240f9d626079184840c85cdcd2ad8b3f70393bba00ba6599dda13b5da"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Sniper_1.obj",
+   "bytes": 70303,
+   "sha256": "f0deeccc317ec8570c3ebcf2b1e2d4bdb6eedde22e6c4a10c13c60325d051d60"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Sniper_2.mtl",
+   "bytes": 417,
+   "sha256": "36ec910d2a0e57c0fc6a8971bc527f8d3d0b9ec8bbce2e4c4d47c51af0a125e0"
+  },
+  {
+   "path": "Modular Parts/OBJ/Grip_Sniper_2.obj",
+   "bytes": 39609,
+   "sha256": "b330b00cae147d2e5b6ddd0034b880df3fe5ae46a3f347333d434eb79ef4c1e2"
+  },
+  {
+   "path": "Modular Parts/OBJ/Handguard_Pistol_3.mtl",
+   "bytes": 423,
+   "sha256": "71d29da9d0b34357b468661566cb069f0ab4504dbde671bee8e70ce4ebe1cc8f"
+  },
+  {
+   "path": "Modular Parts/OBJ/Handguard_Pistol_3.obj",
+   "bytes": 11134,
+   "sha256": "a6db6bff817cc08797aa0bc3150bf33be41d2928e86d561fa65b799354fb0389"
+  },
+  {
+   "path": "Modular Parts/OBJ/Magazine_AR.mtl",
+   "bytes": 238,
+   "sha256": "ed85460eef65bd542b632076df27538a38114bde67f2957443ef6f0cd5fede22"
+  },
+  {
+   "path": "Modular Parts/OBJ/Magazine_AR.obj",
+   "bytes": 12857,
+   "sha256": "2cd1adcd3e298df4ef42ff08bf30dcde729f396fdd2736ddba6f8b60810d6a93"
+  },
+  {
+   "path": "Modular Parts/OBJ/Magazine_SMG_1.mtl",
+   "bytes": 241,
+   "sha256": "1b1b94a9cdf9e5c226a0e88c0cf5048145805d64e8b9880a46332479161bfdab"
+  },
+  {
+   "path": "Modular Parts/OBJ/Magazine_SMG_1.obj",
+   "bytes": 7908,
+   "sha256": "819390ffce7e35116116e196b22fc572531defe3209ef3424783e2072c40b7e6"
+  },
+  {
+   "path": "Modular Parts/OBJ/Magazine_Sniper_1.mtl",
+   "bytes": 244,
+   "sha256": "64da81df8d9601080342d12eb74a2fa30f1fd662653802cd2aecd6974c2ffd1e"
+  },
+  {
+   "path": "Modular Parts/OBJ/Magazine_Sniper_1.obj",
+   "bytes": 10527,
+   "sha256": "7d1d5467fd4ac6f4a896e491775252639e6d80dc7199352738c432f8b30be798"
+  },
+  {
+   "path": "Modular Parts/OBJ/Scope_1.mtl",
+   "bytes": 766,
+   "sha256": "3f7d55abc752dcc3b56c902e4aee83706f4a40106c550dd9922b1642e4366ef7"
+  },
+  {
+   "path": "Modular Parts/OBJ/Scope_1.obj",
+   "bytes": 34308,
+   "sha256": "deba024539c7256b06dfc39974c631e730ace66dcd568f114e6987894d8de424"
+  },
+  {
+   "path": "Modular Parts/OBJ/Scope_2.mtl",
+   "bytes": 766,
+   "sha256": "4d8c45afe173193e803561bf49c0595418a7c170dc2faa562709d20c093e1c84"
+  },
+  {
+   "path": "Modular Parts/OBJ/Scope_2.obj",
+   "bytes": 41291,
+   "sha256": "738029ccb74d990ad409015285a639f4acc0bcdc5ae8b8a898c6e94c68d37dbc"
+  },
+  {
+   "path": "Modular Parts/OBJ/Sight_1.mtl",
+   "bytes": 589,
+   "sha256": "7ea442060cb31478181bc99a7754dda573ed2172c7b807cc7e51c14ed58a2cca"
+  },
+  {
+   "path": "Modular Parts/OBJ/Sight_1.obj",
+   "bytes": 13402,
+   "sha256": "44d2c727f545f856d5a6849ed5856d6fc144a2edfa1d4bb5bdaa2877d3aaa5f4"
+  },
+  {
+   "path": "Modular Parts/OBJ/Sight_2.mtl",
+   "bytes": 412,
+   "sha256": "c30612f79eda865a90826076c91f769adccbb52fbd33e4b4436693298e0763b9"
+  },
+  {
+   "path": "Modular Parts/OBJ/Sight_2.obj",
+   "bytes": 7211,
+   "sha256": "fcf2d27605f43a1d8cfbb0dc1631fc2adb4217e308100a8edc91ce84041df12e"
+  },
+  {
+   "path": "Modular Parts/OBJ/Sight_3.mtl",
+   "bytes": 589,
+   "sha256": "6d861b91f657ec98df4f5626c36a5fd84082f1f2cc0aef9b002266224c729100"
+  },
+  {
+   "path": "Modular Parts/OBJ/Sight_3.obj",
+   "bytes": 9003,
+   "sha256": "8541260f3b4418fb9b5dd0decd1edca174254d58b651610515f1c67140cf494f"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_2.mtl",
+   "bytes": 766,
+   "sha256": "99adb634780cae4cfb324b1308163d2cb807ff52969733064c6f6f17bc91ef70"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_2.obj",
+   "bytes": 50260,
+   "sha256": "3ed829a63acde59c4437f87ba428bd3534e93301266759524c118bb8edb63eaa"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_AR_1.mtl",
+   "bytes": 769,
+   "sha256": "92f4ddf686dc72c2aa48a9064ac7fce24f0b00b08e5c29c7acabe40863f35c4f"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_AR_1.obj",
+   "bytes": 19580,
+   "sha256": "583e973345d2062e9833d21def85d8acf29184c8477086138b89253a7f0ea5ee"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_AR_4.mtl",
+   "bytes": 414,
+   "sha256": "1c8477d67bf71903cacb91086fb66f7be876721132bdd2225c04615758f0c254"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_AR_4.obj",
+   "bytes": 33371,
+   "sha256": "d91097be85ecdc621f82130b38da547376c1c83922c56d320b32c6a192d57615"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_AR_6.mtl",
+   "bytes": 414,
+   "sha256": "71140b04f83c06796b292292eaca4fcc2c0b88ba1019e2d8dfeee542a3d71c31"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_AR_6.obj",
+   "bytes": 13904,
+   "sha256": "65a237e45b5c61cd59c6a1307e820cce25bc9168d8acb0504b75c0357b62b5f1"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Grenade_1.mtl",
+   "bytes": 774,
+   "sha256": "e37752eb446fb2edd3e0ac7471cc66fb2c802e271abb3fe2c4ff97dbf9139118"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Grenade_1.obj",
+   "bytes": 14184,
+   "sha256": "21fff0cfff7c290cece9d9c6bb2808304cc3396878daea761ab6de25c83572c7"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Grenade_2.mtl",
+   "bytes": 420,
+   "sha256": "5a67d9bf1d10fe420548d04e7bcaf1045b2516d4cd500d8d910e15365148fdc6"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Grenade_2.obj",
+   "bytes": 20344,
+   "sha256": "b0ceb945b4fca07058530a76629f7956b8f2db074530d5edc27832e09440c4e7"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Pistol_3.mtl",
+   "bytes": 596,
+   "sha256": "ee4152959087d78ee03c3fbf2ec7ac7627561fb7f8607f9cc707dec3a80ee257"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Pistol_3.obj",
+   "bytes": 22703,
+   "sha256": "72a5d74bf66a6b9a78d8156446bdbb160490c130e178bc7471bd89791f8d0925"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_SMG_1.mtl",
+   "bytes": 770,
+   "sha256": "dcaa6a55f471d059026b9b46e921d534e76d28d2fea0cba8289cd6a5f255a574"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_SMG_1.obj",
+   "bytes": 17831,
+   "sha256": "ecb158e4329737721deadd6f286c894d7b77351dcb7dc2dce2dd908dbe3ec6e5"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Sniper_1.mtl",
+   "bytes": 596,
+   "sha256": "30117b7f3525aeaf046e7451c5472c52db1b0a0dd5f808cfcbb8756a259db501"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Sniper_1.obj",
+   "bytes": 12141,
+   "sha256": "4b822b4844cb7a51681d68e1739c26fc101a28c4d0193fc75e806caefd282399"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Sniper_3.mtl",
+   "bytes": 418,
+   "sha256": "4eda6c7300d0758c04b40b36b69a7e6b8fb0ff6481be7cfcee84a9eb1fe70558"
+  },
+  {
+   "path": "Modular Parts/OBJ/Stock_Sniper_3.obj",
+   "bytes": 31325,
+   "sha256": "40657ed127f10732f2684cb9b0c011328a3c5d87a2c2576bb97350425e04c1b6"
+  }
+ ]
+}
