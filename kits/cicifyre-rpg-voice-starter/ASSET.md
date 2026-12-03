@@ -17,7 +17,7 @@ bytes: 9444498
 
 Ninety short vocal lines, mono 44.1 kHz WAV, from three female voices: a cutesy one, a
 medium-tone one, and a mature, tomboyish one. Thirty lines each, running the same script —
-which is what makes the kit useful, because you can cast the same spell in three different
+which is what makes the kit useful: the same spell can be cast in three different
 characters' voices without re-recording anything.
 
 ## What is in it
@@ -28,11 +28,11 @@ Spell casts: `fire`, `burn`, `hellstorm`, `water`, `aqua`, `bubbles`, `ice`, `bl
 
 Combat: `attack1–3`, `damaged1–3`, `healed1–3`, `jump1–3`.
 
-## Using it
+## Playback characteristics
 
-Every line is under a second — the pack averages 0.6 s — so it layers over a musical bed
-without fighting it. The files are mono, which is correct for positional audio; do not
-stereo-widen them.
+Every line runs under a second; the pack averages 0.6 s. That length layers over a musical
+bed without masking it. The files are mono, which is the correct format for positional
+audio; stereo widening would break the spatial mix.
 
 ## Licence
 

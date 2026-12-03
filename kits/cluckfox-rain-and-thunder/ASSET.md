@@ -21,10 +21,10 @@ than the storm — the porch pair is open and wide, the chimney pair is resonant
 
 ## Why this kit earns its space
 
-These are the only assets in the collection long enough to work as **ambience beds**
-rather than one-shots. Rain is near-stationary, so it tolerates looping in a way that
-music does not: cut anywhere and the seam is inaudible, provided you crossfade about a
-second rather than hard-cutting.
+These are the only assets in the collection long enough to work as **ambience beds** rather
+than one-shots. Rain is near-stationary and tolerates looping in a way that music does not:
+the seam is inaudible at any cut point, given a crossfade of about a second rather than a
+hard cut.
 
 | File | Length | Character |
 |---|---|---|

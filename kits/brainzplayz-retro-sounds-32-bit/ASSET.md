@@ -24,15 +24,14 @@ release plus **Update 1** (33 sounds, July 2024).
 Five variants each of `error`, `explosion`, `hurt`, `jump`, `laser`, `pickup`, `powerup`,
 `select`, `shoot`, `static`, `turnoff`, `upgrade`.
 
-The five-variant structure is the useful part. Pick one variant per family and randomise
-within the family at playback — a UI that plays `select3` every single time grates within
-minutes.
+The five-variant structure is the useful part: one variant per family, randomised within the
+family at playback, avoids the fatigue of a single `select3` repeating on every click.
 
-## Using it
+## Playback characteristics
 
-This is a complete, internally consistent UI and combat set. Do not mix it with a
-synthesised or orchestral set at the same volume: the tonal centre is different enough
-that the result sounds like two games spliced together. Choose one and use it throughout.
+This is a complete, internally consistent UI and combat set. Its tonal centre differs enough
+from a synthesised or orchestral set that running both at the same level sounds like two
+games spliced together. It works as a whole-set replacement, not as a supplement.
 
 ## Licence
 
