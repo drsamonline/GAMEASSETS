@@ -1,0 +1,34 @@
+{
+ "slug": "cluckfox-rain-and-thunder",
+ "archive": "CluckFox_-_Rain_and_Thunder.zip (1 volume)",
+ "kit_folder_in_archive": "CluckFox - Rain and Thunder",
+ "file_count": 5,
+ "total_bytes": 43060841,
+ "files": [
+  {
+   "path": "01 - CluckFox - Porch 1.flac",
+   "bytes": 14628235,
+   "sha256": "26b92d795340f5811bfba94bfca199ea2a3d9b628bf7cf22eb0c1164ab5c2416"
+  },
+  {
+   "path": "02 - CluckFox - Porch 2.flac",
+   "bytes": 10805111,
+   "sha256": "7c1a2058537b4a480c2bd928386dace6c6a6baf2e36fa5104e33d85eab970ee8"
+  },
+  {
+   "path": "03 - CluckFox - Porch 3.flac",
+   "bytes": 8856753,
+   "sha256": "08e578f5e7a217fc5850b795104302921829915dcb8aec71dd49e4f0990a950c"
+  },
+  {
+   "path": "04 - CluckFox - Chimney 1.flac",
+   "bytes": 5497297,
+   "sha256": "14e984b953e4147aa907beb56f65f17585aad804562029f9f8611763754c839a"
+  },
+  {
+   "path": "05 - CluckFox - Chimney 2.flac",
+   "bytes": 3273445,
+   "sha256": "623b5fc3063dcaec962750b0062343c5da8657492aed8fd57ac0be845893300a"
+  }
+ ]
+}
