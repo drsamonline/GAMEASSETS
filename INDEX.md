@@ -1,6 +1,6 @@
 # The library at a glance
 
-20 CC0 kits across two repositories. Everything below is free to use commercially, needs no attribution, and keeps its author's own licence file in its folder.
+23 CC0 kits across two repositories. Everything below is free to use commercially, needs no attribution, and keeps its author's own licence file in its folder.
 
 | Repository | Holds | Size |
 |---|---|---:|
@@ -31,6 +31,9 @@
 | roads, junctions and street furniture | Kenney — City Kit: Roads | [GAMEASSETS2](https://github.com/drsamonline/GAMEASSETS2/tree/main/kits/kenney-city-kit-roads) |
 | an isometric city in 2D | Kenney — Tiny City | [GAMEASSETS2](https://github.com/drsamonline/GAMEASSETS2/tree/main/kits/kenney-tiny-city) |
 | a space skybox | Kenney — Skyboxes: Space | [GAMEASSETS2](https://github.com/drsamonline/GAMEASSETS2/tree/main/kits/kenney-skyboxes-space) |
+| rain and thunder ambience beds | CluckFox — Rain and Thunder | [GAMEASSETS](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/cluckfox-rain-and-thunder) |
+| RPG spell and combat voice lines | Cici Fyre — RPG Voice Starter Pack | [GAMEASSETS](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/cicifyre-rpg-voice-starter) |
+| a retro UI and combat sound set | BrainzPlayz — Retro Sounds 32-Bit | [GAMEASSETS](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/brainzplayz-retro-sounds-32-bit) |
 
 ## GAMEASSETS — Characters, props, weapons, medieval town
 

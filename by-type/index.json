@@ -1,4 +1,1246 @@
 {
+ "audio": [
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/error1.wav",
+   "bytes": 190158,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/error2.wav",
+   "bytes": 205430,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/error3.wav",
+   "bytes": 175396,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/error4.wav",
+   "bytes": 117416,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/error5.wav",
+   "bytes": 219846,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/explosion1.wav",
+   "bytes": 44684,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/explosion2.wav",
+   "bytes": 29908,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/explosion3.wav",
+   "bytes": 53904,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/explosion4.wav",
+   "bytes": 67270,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/explosion5.wav",
+   "bytes": 38926,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/hurt1.wav",
+   "bytes": 12160,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/hurt2.wav",
+   "bytes": 8192,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/hurt3.wav",
+   "bytes": 15988,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/hurt4.wav",
+   "bytes": 8306,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/hurt5.wav",
+   "bytes": 13656,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/jump1.wav",
+   "bytes": 29742,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/jump2.wav",
+   "bytes": 16068,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/jump3.wav",
+   "bytes": 21688,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/jump4.wav",
+   "bytes": 28810,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/jump5.wav",
+   "bytes": 37054,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/laser1.wav",
+   "bytes": 16874,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/laser2.wav",
+   "bytes": 32980,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/laser3.wav",
+   "bytes": 12708,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/laser4.wav",
+   "bytes": 17202,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/laser5.wav",
+   "bytes": 24802,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/pickup1.wav",
+   "bytes": 25676,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/pickup2.wav",
+   "bytes": 21896,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/pickup3.wav",
+   "bytes": 49386,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/pickup4.wav",
+   "bytes": 46846,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/pickup5.wav",
+   "bytes": 48188,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/powerup1.wav",
+   "bytes": 47212,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/powerup2.wav",
+   "bytes": 43174,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/powerup3.wav",
+   "bytes": 45312,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/powerup4.wav",
+   "bytes": 48748,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/powerup5.wav",
+   "bytes": 31524,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/select1.wav",
+   "bytes": 10112,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/select2.wav",
+   "bytes": 10244,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/select3.wav",
+   "bytes": 9658,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/select4.wav",
+   "bytes": 3502,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/select5.wav",
+   "bytes": 7880,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/shoot1.wav",
+   "bytes": 7548,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/shoot2.wav",
+   "bytes": 14096,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/shoot3.wav",
+   "bytes": 3244,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/shoot4.wav",
+   "bytes": 4540,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/shoot5.wav",
+   "bytes": 2360,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/static1.wav",
+   "bytes": 133124,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/static2.wav",
+   "bytes": 25396,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/static3.wav",
+   "bytes": 213840,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/static4.wav",
+   "bytes": 156420,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/static5.wav",
+   "bytes": 200050,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/turnoff1.wav",
+   "bytes": 163250,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/turnoff2.wav",
+   "bytes": 102550,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/turnoff3.wav",
+   "bytes": 40244,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/turnoff4.wav",
+   "bytes": 117302,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/turnoff5.wav",
+   "bytes": 98502,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/upgrade1.wav",
+   "bytes": 21730,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/upgrade2.wav",
+   "bytes": 40584,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/upgrade3.wav",
+   "bytes": 29862,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/upgrade4.wav",
+   "bytes": 5524,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "file": "files/upgrade5.wav",
+   "bytes": 69802,
+   "dir": "kits/brainzplayz-retro-sounds-32-bit"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/aqua.wav",
+   "bytes": 113178,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/attack1.wav",
+   "bytes": 64574,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/attack2.wav",
+   "bytes": 71866,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/attack3.wav",
+   "bytes": 71866,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/blizzard.wav",
+   "bytes": 137494,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/bubbles.wav",
+   "bytes": 134814,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/burn.wav",
+   "bytes": 98838,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/corruption.wav",
+   "bytes": 205066,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/cure.wav",
+   "bytes": 100542,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/curse.wav",
+   "bytes": 93738,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/cyclone.wav",
+   "bytes": 179730,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/damaged1.wav",
+   "bytes": 50728,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/damaged2.wav",
+   "bytes": 67984,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/damaged3.wav",
+   "bytes": 57044,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/fire.wav",
+   "bytes": 119016,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/freeze.wav",
+   "bytes": 108324,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/heal.wav",
+   "bytes": 106132,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/healed1.wav",
+   "bytes": 117806,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/healed2.wav",
+   "bytes": 142110,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/healed3.wav",
+   "bytes": 142110,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/hellstorm.wav",
+   "bytes": 183710,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/hex.wav",
+   "bytes": 104918,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/ice.wav",
+   "bytes": 104918,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/jump1.wav",
+   "bytes": 58742,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/jump2.wav",
+   "bytes": 55582,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/jump3.wav",
+   "bytes": 55582,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/tornado.wav",
+   "bytes": 254642,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/twister.wav",
+   "bytes": 127770,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/water.wav",
+   "bytes": 108322,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 1/wind.wav",
+   "bytes": 97384,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/aqua.wav",
+   "bytes": 110298,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/attack1.wav",
+   "bytes": 66934,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/attack2.wav",
+   "bytes": 69502,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/attack3.wav",
+   "bytes": 59514,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/blizzard.wav",
+   "bytes": 109166,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/bubbles.wav",
+   "bytes": 109162,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/burn.wav",
+   "bytes": 92894,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/corruption.wav",
+   "bytes": 143978,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/cure.wav",
+   "bytes": 84906,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/curse.wav",
+   "bytes": 92898,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/cyclone.wav",
+   "bytes": 136842,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/damaged1.wav",
+   "bytes": 90336,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/damaged2.wav",
+   "bytes": 58092,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/damaged3.wav",
+   "bytes": 66940,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/fire.wav",
+   "bytes": 113440,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/freeze.wav",
+   "bytes": 113444,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/heal.wav",
+   "bytes": 83196,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/healed1.wav",
+   "bytes": 83202,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/healed2.wav",
+   "bytes": 94614,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/healed3.wav",
+   "bytes": 219302,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/hellstorm.wav",
+   "bytes": 161382,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/hex.wav",
+   "bytes": 98886,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/ice.wav",
+   "bytes": 83194,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/jump1.wav",
+   "bytes": 40682,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/jump2.wav",
+   "bytes": 40682,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/jump3.wav",
+   "bytes": 40682,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/tornado.wav",
+   "bytes": 140838,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/twister.wav",
+   "bytes": 118294,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/water.wav",
+   "bytes": 98890,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 2/wind.wav",
+   "bytes": 98888,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/aqua.wav",
+   "bytes": 111742,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/attack1.wav",
+   "bytes": 51570,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/attack2.wav",
+   "bytes": 62350,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/attack3.wav",
+   "bytes": 70626,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/blizzard.wav",
+   "bytes": 126294,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/bubbles.wav",
+   "bytes": 113250,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/burn.wav",
+   "bytes": 95946,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/corruption.wav",
+   "bytes": 159146,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/cure.wav",
+   "bytes": 103606,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/curse.wav",
+   "bytes": 122530,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/cyclone.wav",
+   "bytes": 189982,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/damaged1.wav",
+   "bytes": 82164,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/damaged2.wav",
+   "bytes": 66368,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/damaged3.wav",
+   "bytes": 67872,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/fire.wav",
+   "bytes": 117008,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/freeze.wav",
+   "bytes": 108236,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/heal.wav",
+   "bytes": 101464,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/healed1.wav",
+   "bytes": 115510,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/healed2.wav",
+   "bytes": 127798,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/healed3.wav",
+   "bytes": 108238,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/hellstorm.wav",
+   "bytes": 195250,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/hex.wav",
+   "bytes": 115502,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/ice.wav",
+   "bytes": 102466,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/jump1.wav",
+   "bytes": 52570,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/jump2.wav",
+   "bytes": 52570,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/jump3.wav",
+   "bytes": 57334,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/tornado.wav",
+   "bytes": 161646,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/twister.wav",
+   "bytes": 125290,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/water.wav",
+   "bytes": 120774,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/Type 3/wind.wav",
+   "bytes": 103608,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
+  {
+   "collection": "kits",
+   "entry": "cluckfox-rain-and-thunder",
+   "licence": "CC0-1.0",
+   "file": "files/01 - CluckFox - Porch 1.flac",
+   "bytes": 14628235,
+   "dir": "kits/cluckfox-rain-and-thunder"
+  },
+  {
+   "collection": "kits",
+   "entry": "cluckfox-rain-and-thunder",
+   "licence": "CC0-1.0",
+   "file": "files/02 - CluckFox - Porch 2.flac",
+   "bytes": 10805111,
+   "dir": "kits/cluckfox-rain-and-thunder"
+  },
+  {
+   "collection": "kits",
+   "entry": "cluckfox-rain-and-thunder",
+   "licence": "CC0-1.0",
+   "file": "files/03 - CluckFox - Porch 3.flac",
+   "bytes": 8856753,
+   "dir": "kits/cluckfox-rain-and-thunder"
+  },
+  {
+   "collection": "kits",
+   "entry": "cluckfox-rain-and-thunder",
+   "licence": "CC0-1.0",
+   "file": "files/04 - CluckFox - Chimney 1.flac",
+   "bytes": 5497297,
+   "dir": "kits/cluckfox-rain-and-thunder"
+  },
+  {
+   "collection": "kits",
+   "entry": "cluckfox-rain-and-thunder",
+   "licence": "CC0-1.0",
+   "file": "files/05 - CluckFox - Chimney 2.flac",
+   "bytes": 3273445,
+   "dir": "kits/cluckfox-rain-and-thunder"
+  }
+ ],
  "image": [
   {
    "collection": "kits",
@@ -31788,6 +33030,14 @@
   }
  ],
  "other": [
+  {
+   "collection": "kits",
+   "entry": "cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "file": "files/readme.txt",
+   "bytes": 180,
+   "dir": "kits/cicifyre-rpg-voice-starter"
+  },
   {
    "collection": "kits",
    "entry": "kenney-fantasy-town-kit",

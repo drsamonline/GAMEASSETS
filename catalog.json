@@ -5,11 +5,885 @@
   "own": "Original art by Dr Sohil Momin, PolyForm Noncommercial 1.0.0."
  },
  "totals": {
-  "entries": 19,
-  "files": 4980,
-  "bytes": 1243251741
+  "entries": 22,
+  "files": 5136,
+  "bytes": 1299095574
  },
  "entries": [
+  {
+   "slug": "brainzplayz-retro-sounds-32-bit",
+   "name": "BrainzPlayz \u2014 Retro Sounds 32-Bit",
+   "collection": "kits",
+   "path": "kits/brainzplayz-retro-sounds-32-bit",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "licence_file": "LICENSE",
+   "source": "https://brainzplayz.itch.io/retro-sounds-32-bit",
+   "author": "BrainzPlayz",
+   "version": "",
+   "added": "2026-12-03",
+   "tags": [
+    "audio",
+    "sfx",
+    "retro",
+    "32-bit",
+    "ui",
+    "combat",
+    "wav"
+   ],
+   "notes": "",
+   "description": "# BrainzPlayz \u2014 Retro Sounds 32-Bit\n\nSixty short effects, mono 44.1 kHz WAV, in a 32-bit console idiom rather than 8-bit\nchiptune: cleaner, more mid-range, less square-wave harshness. This folder holds the base\nrelease plus **Update 1** (33 sounds, July 2024).\n\n## What is in it\n\nFive variants each of `error`, `explosion`, `hurt`, `jump`, `laser`, `pickup`, `powerup`,\n`select`, `shoot`, `static`, `turnoff`, `upgrade`.\n\nThe five-variant structure is the useful part. Pick one variant per family and randomise\nwithin the family at playback \u2014 a UI that plays `select3` every single time grates within\nminutes.\n\n## Using it\n\nThis is a complete, internally consistent UI and combat set. Do not mix it with a\nsynthesised or orchestral set at the same volume: the tonal centre is different enough\nthat the result sounds like two games spliced together. Choose one and use it throughout.\n\n## Licence\n\n**CC0 1.0** \u2014 <https://creativecommons.org/publicdomain/zero/1.0/>\n\nThe archive carried no licence file, so the declaration and its source are transcribed in\n[`LICENSE`](LICENSE). Commercial use, modification and redistribution allowed; credit\noptional.\n\n## Contents\n\n60 files \u00b7 3.2 MB \u00b7 taken from `Retro Sounds 32-Bit - Update 1` inside the archive.\n\nSee [`manifest.json`](manifest.json) for every file with its size and SHA-256.\n\n## Source\n\n- Origin: <https://brainzplayz.itch.io/retro-sounds-32-bit>\n- Author: BrainzPlayz\n- Retrieved: 2026-12-03",
+   "file_count": 60,
+   "total_bytes": 3338494,
+   "types": {
+    "audio": 60
+   },
+   "files": [
+    {
+     "path": "files/error1.wav",
+     "bytes": 190158,
+     "type": "audio"
+    },
+    {
+     "path": "files/error2.wav",
+     "bytes": 205430,
+     "type": "audio"
+    },
+    {
+     "path": "files/error3.wav",
+     "bytes": 175396,
+     "type": "audio"
+    },
+    {
+     "path": "files/error4.wav",
+     "bytes": 117416,
+     "type": "audio"
+    },
+    {
+     "path": "files/error5.wav",
+     "bytes": 219846,
+     "type": "audio"
+    },
+    {
+     "path": "files/explosion1.wav",
+     "bytes": 44684,
+     "type": "audio"
+    },
+    {
+     "path": "files/explosion2.wav",
+     "bytes": 29908,
+     "type": "audio"
+    },
+    {
+     "path": "files/explosion3.wav",
+     "bytes": 53904,
+     "type": "audio"
+    },
+    {
+     "path": "files/explosion4.wav",
+     "bytes": 67270,
+     "type": "audio"
+    },
+    {
+     "path": "files/explosion5.wav",
+     "bytes": 38926,
+     "type": "audio"
+    },
+    {
+     "path": "files/hurt1.wav",
+     "bytes": 12160,
+     "type": "audio"
+    },
+    {
+     "path": "files/hurt2.wav",
+     "bytes": 8192,
+     "type": "audio"
+    },
+    {
+     "path": "files/hurt3.wav",
+     "bytes": 15988,
+     "type": "audio"
+    },
+    {
+     "path": "files/hurt4.wav",
+     "bytes": 8306,
+     "type": "audio"
+    },
+    {
+     "path": "files/hurt5.wav",
+     "bytes": 13656,
+     "type": "audio"
+    },
+    {
+     "path": "files/jump1.wav",
+     "bytes": 29742,
+     "type": "audio"
+    },
+    {
+     "path": "files/jump2.wav",
+     "bytes": 16068,
+     "type": "audio"
+    },
+    {
+     "path": "files/jump3.wav",
+     "bytes": 21688,
+     "type": "audio"
+    },
+    {
+     "path": "files/jump4.wav",
+     "bytes": 28810,
+     "type": "audio"
+    },
+    {
+     "path": "files/jump5.wav",
+     "bytes": 37054,
+     "type": "audio"
+    },
+    {
+     "path": "files/laser1.wav",
+     "bytes": 16874,
+     "type": "audio"
+    },
+    {
+     "path": "files/laser2.wav",
+     "bytes": 32980,
+     "type": "audio"
+    },
+    {
+     "path": "files/laser3.wav",
+     "bytes": 12708,
+     "type": "audio"
+    },
+    {
+     "path": "files/laser4.wav",
+     "bytes": 17202,
+     "type": "audio"
+    },
+    {
+     "path": "files/laser5.wav",
+     "bytes": 24802,
+     "type": "audio"
+    },
+    {
+     "path": "files/pickup1.wav",
+     "bytes": 25676,
+     "type": "audio"
+    },
+    {
+     "path": "files/pickup2.wav",
+     "bytes": 21896,
+     "type": "audio"
+    },
+    {
+     "path": "files/pickup3.wav",
+     "bytes": 49386,
+     "type": "audio"
+    },
+    {
+     "path": "files/pickup4.wav",
+     "bytes": 46846,
+     "type": "audio"
+    },
+    {
+     "path": "files/pickup5.wav",
+     "bytes": 48188,
+     "type": "audio"
+    },
+    {
+     "path": "files/powerup1.wav",
+     "bytes": 47212,
+     "type": "audio"
+    },
+    {
+     "path": "files/powerup2.wav",
+     "bytes": 43174,
+     "type": "audio"
+    },
+    {
+     "path": "files/powerup3.wav",
+     "bytes": 45312,
+     "type": "audio"
+    },
+    {
+     "path": "files/powerup4.wav",
+     "bytes": 48748,
+     "type": "audio"
+    },
+    {
+     "path": "files/powerup5.wav",
+     "bytes": 31524,
+     "type": "audio"
+    },
+    {
+     "path": "files/select1.wav",
+     "bytes": 10112,
+     "type": "audio"
+    },
+    {
+     "path": "files/select2.wav",
+     "bytes": 10244,
+     "type": "audio"
+    },
+    {
+     "path": "files/select3.wav",
+     "bytes": 9658,
+     "type": "audio"
+    },
+    {
+     "path": "files/select4.wav",
+     "bytes": 3502,
+     "type": "audio"
+    },
+    {
+     "path": "files/select5.wav",
+     "bytes": 7880,
+     "type": "audio"
+    },
+    {
+     "path": "files/shoot1.wav",
+     "bytes": 7548,
+     "type": "audio"
+    },
+    {
+     "path": "files/shoot2.wav",
+     "bytes": 14096,
+     "type": "audio"
+    },
+    {
+     "path": "files/shoot3.wav",
+     "bytes": 3244,
+     "type": "audio"
+    },
+    {
+     "path": "files/shoot4.wav",
+     "bytes": 4540,
+     "type": "audio"
+    },
+    {
+     "path": "files/shoot5.wav",
+     "bytes": 2360,
+     "type": "audio"
+    },
+    {
+     "path": "files/static1.wav",
+     "bytes": 133124,
+     "type": "audio"
+    },
+    {
+     "path": "files/static2.wav",
+     "bytes": 25396,
+     "type": "audio"
+    },
+    {
+     "path": "files/static3.wav",
+     "bytes": 213840,
+     "type": "audio"
+    },
+    {
+     "path": "files/static4.wav",
+     "bytes": 156420,
+     "type": "audio"
+    },
+    {
+     "path": "files/static5.wav",
+     "bytes": 200050,
+     "type": "audio"
+    },
+    {
+     "path": "files/turnoff1.wav",
+     "bytes": 163250,
+     "type": "audio"
+    },
+    {
+     "path": "files/turnoff2.wav",
+     "bytes": 102550,
+     "type": "audio"
+    },
+    {
+     "path": "files/turnoff3.wav",
+     "bytes": 40244,
+     "type": "audio"
+    },
+    {
+     "path": "files/turnoff4.wav",
+     "bytes": 117302,
+     "type": "audio"
+    },
+    {
+     "path": "files/turnoff5.wav",
+     "bytes": 98502,
+     "type": "audio"
+    },
+    {
+     "path": "files/upgrade1.wav",
+     "bytes": 21730,
+     "type": "audio"
+    },
+    {
+     "path": "files/upgrade2.wav",
+     "bytes": 40584,
+     "type": "audio"
+    },
+    {
+     "path": "files/upgrade3.wav",
+     "bytes": 29862,
+     "type": "audio"
+    },
+    {
+     "path": "files/upgrade4.wav",
+     "bytes": 5524,
+     "type": "audio"
+    },
+    {
+     "path": "files/upgrade5.wav",
+     "bytes": 69802,
+     "type": "audio"
+    }
+   ]
+  },
+  {
+   "slug": "cicifyre-rpg-voice-starter",
+   "name": "Cici Fyre \u2014 RPG Voice Starter Pack",
+   "collection": "kits",
+   "path": "kits/cicifyre-rpg-voice-starter",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "licence_file": "LICENSE",
+   "source": "https://cicifyre.itch.io/rpg-voice-starter-pack",
+   "author": "Cici Fyre",
+   "version": "",
+   "added": "2026-12-03",
+   "tags": [
+    "audio",
+    "voice",
+    "rpg",
+    "spells",
+    "combat",
+    "female",
+    "wav"
+   ],
+   "notes": "",
+   "description": "# Cici Fyre \u2014 RPG Voice Starter Pack\n\nNinety short vocal lines, mono 44.1 kHz WAV, from three female voices: a cutesy one, a\nmedium-tone one, and a mature, tomboyish one. Thirty lines each, running the same script \u2014\nwhich is what makes the kit useful, because you can cast the same spell in three different\ncharacters' voices without re-recording anything.\n\n## What is in it\n\nSpell casts: `fire`, `burn`, `hellstorm`, `water`, `aqua`, `bubbles`, `ice`, `blizzard`,\n`freeze`, `wind`, `cyclone`, `twister`, `tornado`, `curse`, `hex`, `corruption`, `cure`,\n`heal`.\n\nCombat: `attack1\u20133`, `damaged1\u20133`, `healed1\u20133`, `jump1\u20133`.\n\n## Using it\n\nEvery line is under a second \u2014 the pack averages 0.6 s \u2014 so it layers over a musical bed\nwithout fighting it. The files are mono, which is correct for positional audio; do not\nstereo-widen them.\n\n## Licence\n\n**CC0 1.0** \u2014 <https://creativecommons.org/publicdomain/zero/1.0/>\n\nThe archive carried no licence file, so the declaration and its source are transcribed in\n[`LICENSE`](LICENSE). Commercial use, modification and redistribution allowed; credit\noptional.\n\n## Contents\n\n91 files \u00b7 9.0 MB \u00b7 taken from `RPG Voice Starter Pack` inside the archive, folder structure preserved (`Type 1`, `Type 2`, `Type 3`).\n\nSee [`manifest.json`](manifest.json) for every file with its size and SHA-256.\n\n## Source\n\n- Origin: <https://cicifyre.itch.io/rpg-voice-starter-pack>\n- Author: Cici Fyre\n- Retrieved: 2026-12-03",
+   "file_count": 91,
+   "total_bytes": 9444498,
+   "types": {
+    "audio": 90,
+    "other": 1
+   },
+   "files": [
+    {
+     "path": "files/readme.txt",
+     "bytes": 180,
+     "type": "other"
+    },
+    {
+     "path": "files/Type 1/aqua.wav",
+     "bytes": 113178,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/attack1.wav",
+     "bytes": 64574,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/attack2.wav",
+     "bytes": 71866,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/attack3.wav",
+     "bytes": 71866,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/blizzard.wav",
+     "bytes": 137494,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/bubbles.wav",
+     "bytes": 134814,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/burn.wav",
+     "bytes": 98838,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/corruption.wav",
+     "bytes": 205066,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/cure.wav",
+     "bytes": 100542,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/curse.wav",
+     "bytes": 93738,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/cyclone.wav",
+     "bytes": 179730,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/damaged1.wav",
+     "bytes": 50728,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/damaged2.wav",
+     "bytes": 67984,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/damaged3.wav",
+     "bytes": 57044,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/fire.wav",
+     "bytes": 119016,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/freeze.wav",
+     "bytes": 108324,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/heal.wav",
+     "bytes": 106132,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/healed1.wav",
+     "bytes": 117806,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/healed2.wav",
+     "bytes": 142110,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/healed3.wav",
+     "bytes": 142110,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/hellstorm.wav",
+     "bytes": 183710,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/hex.wav",
+     "bytes": 104918,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/ice.wav",
+     "bytes": 104918,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/jump1.wav",
+     "bytes": 58742,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/jump2.wav",
+     "bytes": 55582,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/jump3.wav",
+     "bytes": 55582,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/tornado.wav",
+     "bytes": 254642,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/twister.wav",
+     "bytes": 127770,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/water.wav",
+     "bytes": 108322,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 1/wind.wav",
+     "bytes": 97384,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/aqua.wav",
+     "bytes": 110298,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/attack1.wav",
+     "bytes": 66934,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/attack2.wav",
+     "bytes": 69502,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/attack3.wav",
+     "bytes": 59514,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/blizzard.wav",
+     "bytes": 109166,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/bubbles.wav",
+     "bytes": 109162,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/burn.wav",
+     "bytes": 92894,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/corruption.wav",
+     "bytes": 143978,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/cure.wav",
+     "bytes": 84906,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/curse.wav",
+     "bytes": 92898,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/cyclone.wav",
+     "bytes": 136842,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/damaged1.wav",
+     "bytes": 90336,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/damaged2.wav",
+     "bytes": 58092,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/damaged3.wav",
+     "bytes": 66940,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/fire.wav",
+     "bytes": 113440,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/freeze.wav",
+     "bytes": 113444,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/heal.wav",
+     "bytes": 83196,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/healed1.wav",
+     "bytes": 83202,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/healed2.wav",
+     "bytes": 94614,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/healed3.wav",
+     "bytes": 219302,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/hellstorm.wav",
+     "bytes": 161382,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/hex.wav",
+     "bytes": 98886,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/ice.wav",
+     "bytes": 83194,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/jump1.wav",
+     "bytes": 40682,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/jump2.wav",
+     "bytes": 40682,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/jump3.wav",
+     "bytes": 40682,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/tornado.wav",
+     "bytes": 140838,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/twister.wav",
+     "bytes": 118294,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/water.wav",
+     "bytes": 98890,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 2/wind.wav",
+     "bytes": 98888,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/aqua.wav",
+     "bytes": 111742,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/attack1.wav",
+     "bytes": 51570,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/attack2.wav",
+     "bytes": 62350,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/attack3.wav",
+     "bytes": 70626,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/blizzard.wav",
+     "bytes": 126294,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/bubbles.wav",
+     "bytes": 113250,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/burn.wav",
+     "bytes": 95946,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/corruption.wav",
+     "bytes": 159146,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/cure.wav",
+     "bytes": 103606,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/curse.wav",
+     "bytes": 122530,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/cyclone.wav",
+     "bytes": 189982,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/damaged1.wav",
+     "bytes": 82164,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/damaged2.wav",
+     "bytes": 66368,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/damaged3.wav",
+     "bytes": 67872,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/fire.wav",
+     "bytes": 117008,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/freeze.wav",
+     "bytes": 108236,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/heal.wav",
+     "bytes": 101464,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/healed1.wav",
+     "bytes": 115510,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/healed2.wav",
+     "bytes": 127798,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/healed3.wav",
+     "bytes": 108238,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/hellstorm.wav",
+     "bytes": 195250,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/hex.wav",
+     "bytes": 115502,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/ice.wav",
+     "bytes": 102466,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/jump1.wav",
+     "bytes": 52570,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/jump2.wav",
+     "bytes": 52570,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/jump3.wav",
+     "bytes": 57334,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/tornado.wav",
+     "bytes": 161646,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/twister.wav",
+     "bytes": 125290,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/water.wav",
+     "bytes": 120774,
+     "type": "audio"
+    },
+    {
+     "path": "files/Type 3/wind.wav",
+     "bytes": 103608,
+     "type": "audio"
+    }
+   ]
+  },
+  {
+   "slug": "cluckfox-rain-and-thunder",
+   "name": "CluckFox \u2014 Rain and Thunder",
+   "collection": "kits",
+   "path": "kits/cluckfox-rain-and-thunder",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "licence_file": "LICENSE",
+   "source": "supplied archive; no distribution URL recorded inside it",
+   "author": "CluckFox",
+   "version": "",
+   "added": "2026-12-03",
+   "tags": [
+    "audio",
+    "ambience",
+    "weather",
+    "rain",
+    "thunder",
+    "flac",
+    "loop"
+   ],
+   "notes": "",
+   "description": "# CluckFox \u2014 Rain and Thunder\n\nFive long weather recordings, stereo 48 kHz FLAC, running 20 to 64 seconds. Three were\ncaptured on a porch and two inside a chimney, so what separates them is the room rather\nthan the storm \u2014 the porch pair is open and wide, the chimney pair is resonant and close.\n\n## Why this kit earns its space\n\nThese are the only assets in the collection long enough to work as **ambience beds**\nrather than one-shots. Rain is near-stationary, so it tolerates looping in a way that\nmusic does not: cut anywhere and the seam is inaudible, provided you crossfade about a\nsecond rather than hard-cutting.\n\n| File | Length | Character |\n|---|---|---|\n| `01 - CluckFox - Porch 1.flac` | 64 s | open, rain on a roof edge |\n| `02 - CluckFox - Porch 2.flac` | 48 s | heavier, thunder closer |\n| `03 - CluckFox - Porch 3.flac` | 39 s | distant storm |\n| `04 - CluckFox - Chimney 1.flac` | 32 s | resonant, indoor |\n| `05 - CluckFox - Chimney 2.flac` | 20 s | resonant, muffled |\n\n## Licence\n\n**CC0 1.0** \u2014 <https://creativecommons.org/publicdomain/zero/1.0/>\n\nPublic domain dedication: use it commercially, modify it, redistribute it, no attribution\nrequired. The author's own dedication is kept verbatim as [`LICENSE`](LICENSE) and travels\nwith the files. It reads, in full: \"To the extent possible under law, CluckFox has waived\nall copyright and related or neighboring rights to Rain and Thunder.\"\n\n## Contents\n\n5 files \u00b7 41.1 MB \u00b7 taken from `CluckFox - Rain and Thunder` inside the archive.\n\nSee [`manifest.json`](manifest.json) for every file with its size and SHA-256.\n\n## Source\n\n- Origin: supplied archive \u2014 the zip carries no distribution URL\n- Author: CluckFox\n- Retrieved: 2026-12-03",
+   "file_count": 5,
+   "total_bytes": 43060841,
+   "types": {
+    "audio": 5
+   },
+   "files": [
+    {
+     "path": "files/01 - CluckFox - Porch 1.flac",
+     "bytes": 14628235,
+     "type": "audio"
+    },
+    {
+     "path": "files/02 - CluckFox - Porch 2.flac",
+     "bytes": 10805111,
+     "type": "audio"
+    },
+    {
+     "path": "files/03 - CluckFox - Porch 3.flac",
+     "bytes": 8856753,
+     "type": "audio"
+    },
+    {
+     "path": "files/04 - CluckFox - Chimney 1.flac",
+     "bytes": 5497297,
+     "type": "audio"
+    },
+    {
+     "path": "files/05 - CluckFox - Chimney 2.flac",
+     "bytes": 3273445,
+     "type": "audio"
+    }
+   ]
+  },
   {
    "slug": "kenney-fantasy-town-kit",
    "name": "Kenney \u2014 Fantasy Town Kit",

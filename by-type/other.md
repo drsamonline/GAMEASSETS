@@ -1,11 +1,12 @@
 # Other — flat index
 
-1,006 files · 23.0 MB
+1,007 files · 23.0 MB
 
 Every file of this type across the whole repository. `dir` is the folder the file lives in; the licence shown is the one that folder carries.
 
 | File | Folder | Licence | Size |
 |---|---|---|---:|
+| `files/readme.txt` | [`kits/cicifyre-rpg-voice-starter`](../kits/cicifyre-rpg-voice-starter/ASSET.md) | CC0-1.0 | 180 B |
 | `files/License.txt` | [`kits/kenney-fantasy-town-kit`](../kits/kenney-fantasy-town-kit/ASSET.md) | CC0-1.0 | 678 B |
 | `files/Models/OBJ format/balcony-wall-fence.mtl` | [`kits/kenney-fantasy-town-kit`](../kits/kenney-fantasy-town-kit/ASSET.md) | CC0-1.0 | 98 B |
 | `files/Models/OBJ format/balcony-wall.mtl` | [`kits/kenney-fantasy-town-kit`](../kits/kenney-fantasy-town-kit/ASSET.md) | CC0-1.0 | 98 B |
