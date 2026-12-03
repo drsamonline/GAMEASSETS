@@ -1,0 +1,309 @@
+{
+ "slug": "brainzplayz-retro-sounds-32-bit",
+ "archive": "Retro_Sounds_32-Bit_-_Update_1.zip (1 volume)",
+ "kit_folder_in_archive": "Retro Sounds 32-Bit - Update 1",
+ "file_count": 60,
+ "total_bytes": 3338494,
+ "files": [
+  {
+   "path": "error1.wav",
+   "bytes": 190158,
+   "sha256": "2aec98e46fa2905d1d3173b6d1e58da254a0819c3db973b0221f9678443b110f"
+  },
+  {
+   "path": "error2.wav",
+   "bytes": 205430,
+   "sha256": "17e106d8f525d3aa22417027cc8c3a6bc27e36ce40062d2e22ad2831c536c915"
+  },
+  {
+   "path": "error3.wav",
+   "bytes": 175396,
+   "sha256": "56ab6b9e55b61e80d258a31dc70581b64368f6224dd50f15e22f6157bba3db73"
+  },
+  {
+   "path": "error4.wav",
+   "bytes": 117416,
+   "sha256": "dace4c75c0bb8b1aa7d465e67cf8158e3a6b0727e5d9654209445d9b409307f5"
+  },
+  {
+   "path": "error5.wav",
+   "bytes": 219846,
+   "sha256": "da8929e8c9981592f7409a884a8661dde9ba373eb657e2786055aa55c8237ef8"
+  },
+  {
+   "path": "explosion1.wav",
+   "bytes": 44684,
+   "sha256": "1ab634dcc27e860e8ff92abcff84981b2005e3dd0f3040d6c7b9394b54429ff2"
+  },
+  {
+   "path": "explosion2.wav",
+   "bytes": 29908,
+   "sha256": "2a1739c318d93dd61e4277331783eabad3a65c659ba792a45058a585f21ad694"
+  },
+  {
+   "path": "explosion3.wav",
+   "bytes": 53904,
+   "sha256": "df855cfe5f98c91d3da0e594bd758523cb76dfe0bffbd74cedc7fe0673bc1fcc"
+  },
+  {
+   "path": "explosion4.wav",
+   "bytes": 67270,
+   "sha256": "b957b09e0c02ca276f8d18106ecdb52c163f008a0652b3664ac1ccd7df5787c9"
+  },
+  {
+   "path": "explosion5.wav",
+   "bytes": 38926,
+   "sha256": "695540327c5dfb5894aa32cffd87719cb7a1467b74e2f59e8bdf683ca8db4a84"
+  },
+  {
+   "path": "hurt1.wav",
+   "bytes": 12160,
+   "sha256": "a0115b6e83c71dd32c836e8f914856e916ff5476d46443927128559b47c7c84e"
+  },
+  {
+   "path": "hurt2.wav",
+   "bytes": 8192,
+   "sha256": "1713ec7fa1d09579c67bdf39a85bcd0c37e9a08fb97c107dd7f0b85d7e54ce94"
+  },
+  {
+   "path": "hurt3.wav",
+   "bytes": 15988,
+   "sha256": "94d079590c72cb8b983747ac734d0f0d19ff1d51817e8acf9841a6eeca1f07bf"
+  },
+  {
+   "path": "hurt4.wav",
+   "bytes": 8306,
+   "sha256": "93466c8fe01165644c325a42a2764ecf01ba5a349eae82c7f23f520c23c45c23"
+  },
+  {
+   "path": "hurt5.wav",
+   "bytes": 13656,
+   "sha256": "1daeb9c893229a68ad35fbca29162a2d28aad88df43bab343b8cb4d392b6ea7d"
+  },
+  {
+   "path": "jump1.wav",
+   "bytes": 29742,
+   "sha256": "616236d596560e4ce60ebcf45101c6b6a22b7d544e4038be39079540e6f671fd"
+  },
+  {
+   "path": "jump2.wav",
+   "bytes": 16068,
+   "sha256": "cfb3642f9ed5ca6415b25070795e713283041bc3e4b85b0fbb72cbef48ddc593"
+  },
+  {
+   "path": "jump3.wav",
+   "bytes": 21688,
+   "sha256": "55a5e46898d4ce6648b5d179c01ef766ca7a0aab78682542f89f560e3731f3f1"
+  },
+  {
+   "path": "jump4.wav",
+   "bytes": 28810,
+   "sha256": "79228167629085e7757775f8d1cbfadc47009cb6b512b091290024e2737cc8c1"
+  },
+  {
+   "path": "jump5.wav",
+   "bytes": 37054,
+   "sha256": "513d560233a4e46543c445a7a1feca051312965005eb16a61be54c47dbc5c89a"
+  },
+  {
+   "path": "laser1.wav",
+   "bytes": 16874,
+   "sha256": "4d78a89a3ad3ddb4de2212d72a69367dc365e73f528ac28e2ebd2c5e0c0ab3fb"
+  },
+  {
+   "path": "laser2.wav",
+   "bytes": 32980,
+   "sha256": "f28b0cecec84c4b67af47d3c9a4f373b4c88eba581c7431bb93d92b3ce3a51fc"
+  },
+  {
+   "path": "laser3.wav",
+   "bytes": 12708,
+   "sha256": "f85ebb0467afef7a4833d85d6ba7fbc5443a554b957d977edbe10ab859368f69"
+  },
+  {
+   "path": "laser4.wav",
+   "bytes": 17202,
+   "sha256": "08bc1218efb9753d545387ec8ab9d86d99fed7699ad4b422abcdc831cb9c85d1"
+  },
+  {
+   "path": "laser5.wav",
+   "bytes": 24802,
+   "sha256": "9bb979a5ca0f9dbd3e316427dfc2cc263bb3abeb942d1772ac258b38ecda0a3f"
+  },
+  {
+   "path": "pickup1.wav",
+   "bytes": 25676,
+   "sha256": "25876b3b0b54296a86ad0e1378e1bc0a0b4ab366d3a079304ddedd6878135ee6"
+  },
+  {
+   "path": "pickup2.wav",
+   "bytes": 21896,
+   "sha256": "f23d5f3e1ac51a2f39d08f10bf396e3a1bcdf484c051134180a6f11672c41603"
+  },
+  {
+   "path": "pickup3.wav",
+   "bytes": 49386,
+   "sha256": "86ba8daec379d6048af9b1d15e29480b77632e20c1a2675e38ef3647eea4c81d"
+  },
+  {
+   "path": "pickup4.wav",
+   "bytes": 46846,
+   "sha256": "747a7ef0bdc11a0cf5ba8cb734814a04c82d1e72cfb6969a244154a6f00a88f1"
+  },
+  {
+   "path": "pickup5.wav",
+   "bytes": 48188,
+   "sha256": "f9700eade668a3c274515772b70ebdf04c1b761fce33b5a990e88a167d555a8b"
+  },
+  {
+   "path": "powerup1.wav",
+   "bytes": 47212,
+   "sha256": "c99a0acb3e374b42cfdf2c6c1a1bd1086b04d206142f2f74ebf526680e094ceb"
+  },
+  {
+   "path": "powerup2.wav",
+   "bytes": 43174,
+   "sha256": "b7c9341bc4788a79049f140931d88bb65e3e2b7180b6f5c25e95c9c7b5251986"
+  },
+  {
+   "path": "powerup3.wav",
+   "bytes": 45312,
+   "sha256": "e675c68e382f9e33fb0dd55fc20fb3db60b55ce8fa725cabd5619d72e859d84c"
+  },
+  {
+   "path": "powerup4.wav",
+   "bytes": 48748,
+   "sha256": "28ef03e2a3626a1fe0ee70fb58982873d145d0498fbd8be628775d0d15692bf3"
+  },
+  {
+   "path": "powerup5.wav",
+   "bytes": 31524,
+   "sha256": "6b79d7d5c84fd9e0a14d8b290ad86aa997c7359c96e2133006ef33f88b50a4e1"
+  },
+  {
+   "path": "select1.wav",
+   "bytes": 10112,
+   "sha256": "e0d2f6dd53ef6d87330f7d461ee83fc681cad5ada63308b001c994ab6ee28891"
+  },
+  {
+   "path": "select2.wav",
+   "bytes": 10244,
+   "sha256": "830645e092d830c7c070048fe045dcfe7f46bbc12375f9babc93f39fd1a8bc13"
+  },
+  {
+   "path": "select3.wav",
+   "bytes": 9658,
+   "sha256": "1d66ebd5463972e359df3adf1d34fac983cf60cf0a4f2297b0a5272bc3012e49"
+  },
+  {
+   "path": "select4.wav",
+   "bytes": 3502,
+   "sha256": "5ff4544a7bc0237711c7c6554ab96d376a2d3dc7248e73f5ccfc39f49bc33389"
+  },
+  {
+   "path": "select5.wav",
+   "bytes": 7880,
+   "sha256": "11c14277a542c62d938ac3012faabad45bd33a4797e971a33d91fdbf3f355670"
+  },
+  {
+   "path": "shoot1.wav",
+   "bytes": 7548,
+   "sha256": "ee60f0861eef02b392d9f0acf89981aa8402d0fc930319441915108dc6d841c0"
+  },
+  {
+   "path": "shoot2.wav",
+   "bytes": 14096,
+   "sha256": "b81efc37338e559c4fda1c698fb4ce8830e44a7b4b83129d3836a0000d490e45"
+  },
+  {
+   "path": "shoot3.wav",
+   "bytes": 3244,
+   "sha256": "2197773d1344a9ac95f70f5104d103bb19586f4ae3cb96d98fd50fa85392c097"
+  },
+  {
+   "path": "shoot4.wav",
+   "bytes": 4540,
+   "sha256": "ff4c361a66177fa24b85deab9eb59dede1f2e0179d218abdd94a95e31d301388"
+  },
+  {
+   "path": "shoot5.wav",
+   "bytes": 2360,
+   "sha256": "3efcef671f46cf5c570307fe924f48799c0c834b1898fee9a732cb8a714582a0"
+  },
+  {
+   "path": "static1.wav",
+   "bytes": 133124,
+   "sha256": "248141e9c7d9b520c601957b4710ec09b03c446e0c3da625990ea4732cb19014"
+  },
+  {
+   "path": "static2.wav",
+   "bytes": 25396,
+   "sha256": "776158ecc89fd9c4548f3c47b555959c3f2e3479ee56196b05bb3bd1abb6f098"
+  },
+  {
+   "path": "static3.wav",
+   "bytes": 213840,
+   "sha256": "b772496ad1132e5dad193d077adcfce7eee3d0d44dd24561c10eb4f86f058157"
+  },
+  {
+   "path": "static4.wav",
+   "bytes": 156420,
+   "sha256": "985f0f1f33a08a73f02905b68edc7afdaaff028a5f94fcefd8daa9729020774a"
+  },
+  {
+   "path": "static5.wav",
+   "bytes": 200050,
+   "sha256": "39e54d8b44d52db44352a4f9065f68c34d75aeac3fc60d454e80230973057ffc"
+  },
+  {
+   "path": "turnoff1.wav",
+   "bytes": 163250,
+   "sha256": "3f2cec64a1dbc91aca1d3b2d75b35ff1e6902191183f7ac8fd4a55f689be2715"
+  },
+  {
+   "path": "turnoff2.wav",
+   "bytes": 102550,
+   "sha256": "f779d34745afded74727aa47e8480c10b51a310734e5668d949750dd23725f61"
+  },
+  {
+   "path": "turnoff3.wav",
+   "bytes": 40244,
+   "sha256": "29ddf7558ce55903f3fb9343ea5372d14f99fd3c5bb61bbf194ac76b41706c5c"
+  },
+  {
+   "path": "turnoff4.wav",
+   "bytes": 117302,
+   "sha256": "5b1fdb54f7b7d532d30dbeac2252285a7d6a96a5dda71ba99386198c0fbbb3fd"
+  },
+  {
+   "path": "turnoff5.wav",
+   "bytes": 98502,
+   "sha256": "b9e7821e090c7ecf00599c57375322e969f8884ef1fbab83d2b770f9aaa66af3"
+  },
+  {
+   "path": "upgrade1.wav",
+   "bytes": 21730,
+   "sha256": "0acf7ffca048aebc5e0cd4554f940183756eeb48f2d8411b343ea8199246ecb7"
+  },
+  {
+   "path": "upgrade2.wav",
+   "bytes": 40584,
+   "sha256": "9255f731d12e170e115e1ef1141f853b8ebf306b7cab9720bd24f951ac7de675"
+  },
+  {
+   "path": "upgrade3.wav",
+   "bytes": 29862,
+   "sha256": "a69e31ef0047ca6c543d6560305d9d7248f641927b17177f4eef0da6ccd7ab11"
+  },
+  {
+   "path": "upgrade4.wav",
+   "bytes": 5524,
+   "sha256": "c3504012dcdea439d61de621aff0bd224f0234c89632db63ebb4d5827694bb50"
+  },
+  {
+   "path": "upgrade5.wav",
+   "bytes": 69802,
+   "sha256": "664819bb019d064f1975f696d4f8b9bb88af4a2fb7ee13d96be667e8b99b92db"
+  }
+ ]
+}
