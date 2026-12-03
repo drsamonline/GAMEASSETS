@@ -1,5 +1,11 @@
 # GAMEASSETS
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="GAMEASSETS — GAME ASSESTS COLLECTION" width="100%">
+</p>
+<!-- visual:end -->
+
 A working asset library for the games and apps I build: third-party kits collected
 from around the web, and my own art, arranged so that any single file can be found
 in under a minute and its licence is never a guess.
