@@ -1,0 +1,7 @@
+{
+  "_what": "This repository's own statement about its web surfaces, read by forge's tools/page-guard.py.",
+  "site": false,
+  "why": "An asset library, not a site: 5,217 files of third-party media (WAV, FBX, PNG) and a markdown catalogue. The only .html in the tree is a vendor package's own Overview.html carried inside kits/, so there is no page of ours to publish.",
+  "declared": "2026-12-15",
+  "by": "forge cycle (page-guard declared-no-site rule)"
+}
