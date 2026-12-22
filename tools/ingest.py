@@ -73,11 +73,27 @@ def extract(parts, dest: Path):
         import py7zr
     except ImportError:
         die("py7zr is not installed — run: pip install py7zr")
-    first = parts[0]
-    with py7zr.SevenZipFile(first, mode="r") as z:
-        names = z.getnames()
-        z.extractall(path=dest)
-    return names
+    # A split archive is one stream cut into files. py7zr opens a single file and
+    # reads its header from the front, so the volumes are joined first; handing
+    # it .001 alone fails with "next header size exceeds the archive size".
+    if len(parts) == 1:
+        with py7zr.SevenZipFile(parts[0], mode="r") as z:
+            names = z.getnames()
+            z.extractall(path=dest)
+        return names
+    joined = Path(tempfile.mkdtemp(prefix="joined-")) / (parts[0].stem + ".7z")
+    try:
+        with open(joined, "wb") as out:
+            for p in parts:
+                with open(p, "rb") as f:
+                    shutil.copyfileobj(f, out, 1 << 20)
+        with py7zr.SevenZipFile(joined, mode="r") as z:
+            names = z.getnames()
+            z.extractall(path=dest)
+        return names
+    finally:
+        joined.unlink(missing_ok=True)
+        joined.parent.rmdir()
 
 
 def find_licence(root: Path):

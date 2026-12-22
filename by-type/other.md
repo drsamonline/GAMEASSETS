@@ -1,12 +1,12 @@
 # Other — flat index
 
-1,007 files · 23.0 MB
+1,008 files · 23.0 MB
 
 Every file of this type across the whole repository. `dir` is the folder the file lives in; the licence shown is the one that folder carries.
 
 | File | Folder | Licence | Size |
 |---|---|---|---:|
-| `files/readme.txt` | [`kits/cicifyre-rpg-voice-starter`](../kits/cicifyre-rpg-voice-starter/ASSET.md) | CC0-1.0 | 180 B |
+| `files/readme.txt` | [`kits/cicifyre-rpg-voice-starter`](../kits/cicifyre-rpg-voice-starter/ASSET.md) | CC0-1.0 | 177 B |
 | `files/License.txt` | [`kits/kenney-fantasy-town-kit`](../kits/kenney-fantasy-town-kit/ASSET.md) | CC0-1.0 | 678 B |
 | `files/Models/OBJ format/balcony-wall-fence.mtl` | [`kits/kenney-fantasy-town-kit`](../kits/kenney-fantasy-town-kit/ASSET.md) | CC0-1.0 | 98 B |
 | `files/Models/OBJ format/balcony-wall.mtl` | [`kits/kenney-fantasy-town-kit`](../kits/kenney-fantasy-town-kit/ASSET.md) | CC0-1.0 | 98 B |
@@ -1013,3 +1013,4 @@ Every file of this type across the whole repository. `dir` is the folder the fil
 | `files/Modular Parts/OBJ/Stock_SMG_1.mtl` | [`kits/quaternius-weapons`](../kits/quaternius-weapons/ASSET.md) | CC0-1.0 | 770 B |
 | `files/Modular Parts/OBJ/Stock_Sniper_1.mtl` | [`kits/quaternius-weapons`](../kits/quaternius-weapons/ASSET.md) | CC0-1.0 | 596 B |
 | `files/Modular Parts/OBJ/Stock_Sniper_3.mtl` | [`kits/quaternius-weapons`](../kits/quaternius-weapons/ASSET.md) | CC0-1.0 | 418 B |
+| `files/2. Flipbooks/Misc/Looks like something Ize would make/Dedicated to Ize.txt` | [`kits/texture-pack-fx`](../kits/texture-pack-fx/ASSET.md) | UNVERIFIED — no licence file in the archive; supplied by the repository owner | 20 B |

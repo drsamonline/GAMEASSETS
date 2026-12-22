@@ -21,6 +21,7 @@
 | crates, anvils, barrels and clutter | Quaternius — Fantasy Props MegaKit | [GAMEASSETS](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/quaternius-fantasy-props-megakit) |
 | a medieval street to walk down | Quaternius — Medieval Village MegaKit | [GAMEASSETS](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/quaternius-medieval-village-megakit) |
 | a stylised town in 3D | Kenney — Fantasy Town Kit | [GAMEASSETS](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/kenney-fantasy-town-kit) |
+| an effect sprite: a ring, a hit, a splat, a snowflake | Texture Pack — effects, flipbooks, beams | [GAMEASSETS](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/texture-pack-fx) |
 | 2D side-scrolling plane art | Kenney — Scribble Planes | [GAMEASSETS](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/kenney-scribble-planes) |
 | a forest, rocks and ground cover | Quaternius — Ultimate Nature | [GAMEASSETS2](https://github.com/drsamonline/GAMEASSETS2/tree/main/kits/quaternius-ultimate-nature) |
 | a lighter, rounder nature set | Quaternius — Stylized Nature MegaKit | [GAMEASSETS2](https://github.com/drsamonline/GAMEASSETS2/tree/main/kits/quaternius-stylized-nature-megakit) |
@@ -37,10 +38,11 @@
 
 ## GAMEASSETS — Characters, props, weapons, medieval town
 
-11 kits · 1225 MB
+12 kits · 2014 MB
 
 | Kit | What it is | Files | Size | Licence |
 |---|---|---:|---:|---|
+| [Texture Pack — effects, flipbooks, beams](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/texture-pack-fx) | Effect textures in four categories: single-frame sprites, flipbooks, beams and trails, and a stylised 4K set | 1983 | 789 MB | UNVERIFIED |
 | [Kenney — Fantasy Town Kit](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/kenney-fantasy-town-kit) | A modular medieval town: walls, balconies, banners, carts, blades, roofs and the | 847 | 11 MB | CC0-1.0 |
 | [Kenney — Scribble Planes](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/kenney-scribble-planes) | Side-scrolling aircraft shooter art in a loose, hand-drawn style: planes, ammo, | 342 | 1 MB | CC0-1.0 |
 | [Quaternius — Animals](https://github.com/drsamonline/GAMEASSETS/tree/main/kits/quaternius-animals) | Farm and woodland animals: alpaca, bull, cow, deer, donkey, fox, horse and a white | 63 | 129 MB | CC0-1.0 |
